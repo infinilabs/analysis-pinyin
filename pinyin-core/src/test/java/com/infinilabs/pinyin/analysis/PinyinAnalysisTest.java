@@ -1528,10 +1528,10 @@ public class PinyinAnalysisTest {
 
     @Test
     public void testSeparateFirstLetterWithSingleCharPinyin() throws IOException {
-        // 测试单字符拼音（a, e）的首字母不丢失
-        // "小阿哦明" 的拼音: xiao, a, e, ming
-        // 期望 keep_separate_first_letter 输出: x, a, e, m
-        String[] s = new String[]{"小阿哦明"};
+        // 测试单字符拼音（a, e, o）的首字母不丢失
+        // "小阿鹅噢明" 的拼音: xiao, a, e, o, ming
+        // 期望 keep_separate_first_letter 输出: x, a, e, o, m
+        String[] s = new String[]{"小阿鹅噢明"};
 
         PinyinConfig config = new PinyinConfig();
         config.keepFirstLetter = false;
@@ -1543,11 +1543,12 @@ public class PinyinAnalysisTest {
 
         HashMap<String, ArrayList<TermItem>> result = getStringArrayListHashMap(s, config);
 
-        ArrayList<TermItem> re = result.get("小阿哦明");
-        Assert.assertEquals(4, re.size());
+        ArrayList<TermItem> re = result.get("小阿鹅噢明");
+        Assert.assertEquals(5, re.size());
         Assert.assertEquals("x", re.get(0).term);
         Assert.assertEquals("a", re.get(1).term);
         Assert.assertEquals("e", re.get(2).term);
-        Assert.assertEquals("m", re.get(3).term);
+        Assert.assertEquals("o", re.get(3).term);
+        Assert.assertEquals("m", re.get(4).term);
     }
 }
