@@ -12,7 +12,6 @@ import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.Collections;
-import java.util.LinkedList;
 import java.util.List;
 
 import org.nlpcn.commons.lang.tire.SmartGetWord;
@@ -162,7 +161,7 @@ enum PinyinUtil {
 
 		SmartGetWord<String[]> word = polyphoneDict.getWord(str);
 
-		List<String> lists = new LinkedList<String>();
+		List<String> lists = new ArrayList<>(str.length());
 
 		String temp = null;
 		int beginOffe = 0;
