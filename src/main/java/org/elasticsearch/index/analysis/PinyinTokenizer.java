@@ -150,7 +150,7 @@ public class PinyinTokenizer extends Tokenizer {
                 termAtt.setLength(upto);
                 source = termAtt.toString();
 
-                List<String> pinyinList = Pinyin.pinyin(source);
+                List<String> pinyinList = new ArrayList<>(Pinyin.pinyin(source));
                 List<String> chineseList = ChineseUtil.segmentChinese(source);
                 if (pinyinList.size() == 0 || chineseList.size() == 0) return false;
 
