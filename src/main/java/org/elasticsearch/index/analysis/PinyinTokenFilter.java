@@ -96,7 +96,7 @@ public class PinyinTokenFilter extends TokenFilter {
                 source = source.trim();
             }
 
-            List<String> pinyinList = Pinyin.pinyin(source);
+            List<String> pinyinList = new ArrayList<>(Pinyin.pinyin(source));
             List<String> chineseList = ChineseUtil.segmentChinese(source);
             if (pinyinList.size() == 0 || chineseList.size() == 0) return false;
 

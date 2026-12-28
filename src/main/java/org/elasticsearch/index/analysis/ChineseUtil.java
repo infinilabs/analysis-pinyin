@@ -4,7 +4,6 @@ import org.nlpcn.commons.lang.util.StringUtil;
 
 import java.util.ArrayList;
 import java.util.Collections;
-import java.util.LinkedList;
 import java.util.List;
 
 public class ChineseUtil {
@@ -22,7 +21,7 @@ public class ChineseUtil {
             return Collections.emptyList();
         }
 
-        List<String> lists = str.length()<=32767?new ArrayList<>(str.length()):new LinkedList<>();
+        List<String> lists = new ArrayList<>(str.length());
         for (int i=0;i<str.length();i++){
             char c = str.charAt(i);
             if(c>=CJK_UNIFIED_IDEOGRAPHS_START&&c<=CJK_UNIFIED_IDEOGRAPHS_END){
