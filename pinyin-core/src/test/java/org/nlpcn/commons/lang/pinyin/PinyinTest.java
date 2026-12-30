@@ -86,5 +86,35 @@ public class PinyinTest {
 		System.out.println(result);
 		Assert.assertEquals(result.size(), str.length());
 	}
-	
+
+	/**
+	 * 常用多音字词语的读音 #302
+	 */
+	@Test
+	public void testPolyphoneWords() {
+		String[][] words = {
+				{"银行", "yin hang"},
+				{"招商银行", "zhao shang yin hang"},
+				{"分行行长", "fen hang hang zhang"},
+				{"会计", "kuai ji"},
+				{"金蝉脱壳", "jin chan tuo qiao"},
+				{"成都市", "cheng du shi"},
+				{"首都机场", "shou du ji chang"},
+				{"调查", "diao cha"},
+				{"了解", "liao jie"},
+				{"重新", "chong xin"},
+				{"目的地", "mu di di"},
+				{"项目的目的", "xiang mu de mu di"},
+				{"的士", "di shi"},
+				{"我们的士兵", "wo men de shi bing"},
+				{"音乐学院", "yin yue xue yuan"},
+				{"咖啡店", "ka fei dian"},
+				{"睡觉", "shui jiao"}
+		};
+		for (String[] word : words) {
+			Assert.assertEquals(word[0], word[1], Pinyin.list2String(Pinyin.pinyin(word[0])));
+		}
+		Assert.assertEquals("z s y h", Pinyin.list2String(Pinyin.firstChar("招商银行")));
+	}
+
 }
