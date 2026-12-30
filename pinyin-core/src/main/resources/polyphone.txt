@@ -14198,7 +14198,7 @@
 乐融融=le rong rong
 奴隶社会=nu li she hui
 嫩绿=nen lv
-里弄=li nong
+里弄=li long
 奶酪=nai lao
 劳碌=lao lu
 任人唯亲=ren ren wei qin
@@ -14254,7 +14254,7 @@
 寥寥可数=liao liao ke shu
 流离琐尾=liu li suo wei
 流离转徙=liu li zhuan xi
-绿林好汉=lv lin hao han
+绿林好汉=lu lin hao han
 荦荦大端=luo luo da duan
 落落寡合=luo luo gua he
 南阮北阮=nan ruan bei ruan
@@ -14274,10 +14274,10 @@
 拦路强盗=lan lu qiang dao
 热烈地=re lie di
 酪氨酸=lao an suan
-六安=liu an
+六安=lu an
 冷落慢待=leng luo man dai
 逆流地=ni liu di
-婀娜=e na
+婀娜=e nuo
 努力创造=nu li chuang zao
 努力奋斗=nu li fen dou
 努力提高=nu li ti gao
@@ -14302,7 +14302,7 @@
 令人吃惊=ling ren chi jing
 令人不安=ling ren bu an
 纽伦堡=niu lun bao
-婀娜多姿=e na duo zi
+婀娜多姿=e nuo duo zi
 阿尔及尔=a er ji er
 阿里巴巴=a li ba ba
 安良除暴=an liang chu bao
@@ -14345,10 +14345,10 @@
 理论思考=li lun si kao
 流落他乡=liu luo ta xiang
 流落天涯=liu luo tian ya
-绿林=lv lin
+绿林=lu lin
 流落外乡=liu luo wai xiang
 陆陆续续=lu lu xu xu
-露脸=lu lian
+露脸=lou lian
 篱落=li luo
 乱了阵脚=luan le zhen jiao
 理论知识=li lun zhi shi
@@ -14379,8 +14379,8 @@
 忸怩不安=niu ni bu an
 呶呶不休=nao nao bu xiu
 男女关系=nan nv guan xi
-呢喃=ne nan
-袅娜=niao na
+呢喃=ni nan
+袅娜=niao nuo
 男女双方=nan nv shuang fang
 忸怩=niu ni
 呢喃细语=ne nan xi yu
@@ -14388,7 +14388,7 @@
 忸怩作态=niu ni zuo tai
 南欧=nan ou
 纳入计划=na ru ji hua
-呢绒=ne rong
+呢绒=ni rong
 内容摘要=nei rong zhai yao
 热爱集体=re ai ji ti
 锐而不挫=rui er bu cuo
@@ -14398,7 +14398,7 @@
 如履平地=ru lv ping di
 冉冉不绝=ran ran bu jue
 率而成章=lv er cheng zhang
-乐律=le lv
+乐律=yue lv
 爱闹着玩=ai nao zhe wan
 零儿=ling er
 南簏=nan lu
@@ -14415,7 +14415,7 @@
 南澳=nan ao
 路南=lu nan
 南乐=nan le
-乐陵=le ling
+乐陵=lao ling
 南陵=nan ling
 安陆=an lu
 龙南=long nan
@@ -14447,7 +14447,7 @@
 南乐县=nan le xian
 汝南县=ru nan xian
 南澳县=nan ao xian
-六安市=liu an shi
+六安市=lu an shi
 六安县=liu an xian
 南陵县=nan ling xian
 尼勒克=ni le ke
@@ -14491,13 +14491,13 @@
 尼罗蓝=ni luo lan
 尼罗红=ni luo hong
 类染色体=lei ran se ti
-礼乐=li le
+礼乐=li yue
 鳞癌=lin ai
 乐论=le lun
 钠尿肽=na niao tai
 鸟氨酸=niao an suan
 拟南芥=ni nan jie
-李悝=li li
+李悝=li kui
 柳硫汞=liu liu gong
 利尿=li niao
 奥林匹斯=ao lin pi si
@@ -14533,7 +14533,7 @@
 柳儿=liu er
 娜娜=na na
 阿拉加尔=a la jia er
-爱乐乐团=ai le le tuan
+爱乐乐团=ai yue yue tuan
 阿尔图罗=a er tu luo
 利奥波德=li ao bo de
 俩人=liang ren
@@ -14625,13 +14625,13 @@
 安乐世界=an le shi jie
 阿尔卑斯=a er bei si
 阿尔金山=a er jin shan
-绿林起义=lv lin qi yi
-了如指掌=le ru zhi zhang
+绿林起义=lu lin qi yi
+了如指掌=liao ru zhi zhang
 力率=li lv
 列那=lie na
 耐纶=nai lun
 女鞍=nv an
-了然=le ran
+了然=liao ran
 二二得四=er er de si
 二女=er nv
 二女一男=er nv yi nan
@@ -14890,7 +14890,7 @@
 录了=lu le
 拟了=ni le
 了如=le ru
-了若指掌=le ruo zhi zhang
+了若指掌=liao ruo zhi zhang
 了然于心=le ran yu xin
 联络地点=lian luo di dian
 联络兵=lian luo bing
@@ -14911,7 +14911,7 @@
 袄儿=ao er
 难了=nan le
 篮儿=lan er
-兰若=lan ruo
+兰若=lan re
 蜡人=la ren
 黯然无光=an ran wu guang
 麟儿=lin er
@@ -15052,11 +15052,11 @@
 蔫不出溜=nian bu chu liu
 老蚌生珠=lao bang sheng zhu
 蜡版=la ban
-萝卜=luo bu
+萝卜=luo bo
 二百万=er bai wan
 落泊=luo bo
 阿爸=a ba
-了不得=le bu de
+了不得=liao bu de
 阿波罗=a bo luo
 难被=nan bei
 能被通过=neng bei tong guo
@@ -15083,7 +15083,7 @@
 蛾蝙=e bian
 恶霸地主=e ba di zhu
 耳不旁听=er bu pang ting
-罗布泊=luo bu bo
+罗布泊=luo bu po
 两不找=liang bu zhao
 腊八粥=la ba zhou
 蓝板=lan ban
@@ -15134,7 +15134,7 @@
 雷波=lei bo
 阿不来提=a bu lai ti
 若不=ruo bu
-莱布尼兹=lai bu ni ci
+莱布尼兹=lai bu ni zi
 蓝斑=lan ban
 阿鼻=a bi
 阿伯拉尔=a bo la er
@@ -15163,7 +15163,7 @@
 认不出=ren bu chu
 轮不上=lun bu shang
 阿伯=a bo
-拗不过=ao bu guo
+拗不过=niu bu guo
 落不是=luo bu shi
 乐百氏=le bai shi
 阿巴尔虎=a ba er hu
@@ -15232,7 +15232,7 @@
 奴俾=nu bi
 任便=ren bian
 老不修=lao bu xiu
-老本行=lao ben xing
+老本行=lao ben hang
 老伯伯=lao bo bo
 老兵不死=lao bing bu si
 老把戏=lao ba xi
@@ -15327,7 +15327,7 @@
 了不起=liao bu qi
 人不知=ren bu zhi
 阿巴丹=a ba dan
-萝卜花=luo bu hua
+萝卜花=luo bo hua
 老八板儿=lao ba ban er
 老白干儿=lao bai gan er
 拉不下脸=la bu xia lian
@@ -15420,7 +15420,7 @@
 六畜不安=liu chu bu an
 露才扬己=lu cai yang ji
 拿粗夹细=na cu jia xi
-念兹在兹=nian ci zai ci
+念兹在兹=nian zi zai zi
 冗词赘句=rong ci zhui ju
 略长=lve chang
 农村改革=nong cun gai ge
@@ -15430,7 +15430,7 @@
 六重唱=liu chong chang
 女乘务员=nv cheng wu yuan
 仁慈地=ren ci di
-旅长=lv chang
+旅长=lv zhang
 恶叉白赖=e cha bai lai
 凹处=ao chu
 安插亲信=an cha qin xin
@@ -15461,7 +15461,7 @@
 柔肠百结=rou chang bai jie
 如椽大笔=ru chuan da bi
 揉眵抹泪=rou chi mo lei
-乳臭=ru chou
+乳臭=ru xiu
 南充=nan chong
 两重=liang chong
 恶臭物=e chou wu
@@ -15509,7 +15509,7 @@
 利兹联=li ci lian
 六次=liu ci
 那才=na cai
-灵长目=ling chang mu
+灵长目=ling zhang mu
 刘承俊=liu cheng jun
 柳诚俊=liu cheng jun
 人参芦=ren can lu
@@ -15538,7 +15538,7 @@
 乐从=le cong
 乐昌市=le chang shi
 拦车=lan che
-刘禅=liu chan
+刘禅=liu shan
 论称=lun cheng
 人差方程=ren cha fang cheng
 离差=li cha
@@ -15565,8 +15565,8 @@
 恁长恁大=nen chang nen da
 人潮如涌=ren chao ru yong
 棱椎=leng chui
-冷颤=leng chan
-利兹=li ci
+冷颤=leng zhan
+利兹=li zi
 了草=le cao
 罗兹=luo ci
 了此残生=le ci can sheng
@@ -15672,7 +15672,7 @@
 露出马脚=lu chu ma jiao
 露齿=lu chi
 骡车=luo che
-灵长类=ling chang lei
+灵长类=ling zhang lei
 缆车线=lan che xian
 肉畜=rou chu
 陆沉=lu chen
@@ -15684,7 +15684,7 @@
 腻虫=ni chong
 旅差费=lv cha fei
 绿葱葱=lv cong cong
-列车长=lie che chang
+列车长=lie che zhang
 刘乘风=liu cheng feng
 梁长老=liang chang lao
 林朝英=lin chao ying
@@ -15868,7 +15868,7 @@
 榴弹炮=liu dan pao
 犁地=li di
 奥地利=ao di li
-乱弹=luan dan
+乱弹=luan tan
 女队=nv dui
 女调解人=nv diao jie ren
 领导成员=ling dao cheng yuan
@@ -15930,12 +15930,12 @@
 六大=liu da
 二大=er da
 零的突破=ling de tu po
-宁都=ning dou
+宁都=ning du
 娄底=lou di
 劳动教育=lao dong jiao yu
 利得=li de
 绿岛=lv dao
-了断=le duan
+了断=liao duan
 女大衣=nv da yi
 女短内裤=nv duan nei ku
 领带夹=ling dai jia
@@ -16275,7 +16275,7 @@
 烂得=lan de
 黯淡无光=an dan wu guang
 黯澹=an dan
-莨菪=liang dang
+莨菪=lang dang
 啷铛=lang dang
 阿弟仔=a di zai
 农大=nong da
@@ -16519,11 +16519,11 @@
 联合战线=lian he zhan xian
 念佛=nian fo
 南方日报=nan fang ri bao
-呐喊=ne han
-暖和=nuan he
+呐喊=na han
+暖和=nuan huo
 南湖=nan hu
 霓虹=ni hong
-呐喊助威=ne han zhu wei
+呐喊助威=na han zhu wei
 冗繁=rong fan
 燃放烟花=ran fang yan hua
 人浮于食=ren fu yu shi
@@ -16571,7 +16571,7 @@
 艾亨鲍姆=ai heng bao mu
 阿房=a fang
 联合疫苗=lian he yi miao
-阿房宫=a fang gong
+阿房宫=e pang gong
 磷灰石=lin hui shi
 臑会=nao hui
 胺合成酶=an he cheng mei
@@ -16606,7 +16606,7 @@
 六和=liu he
 六分=liu fen
 那会=na hui
-女红=nv hong
+女红=nv gong
 邻分泌=lin fen mi
 络合=luo he
 蓝花参=lan hua can
@@ -16802,7 +16802,7 @@
 热和=re he
 热河省=re he sheng
 热核反应=re he fan ying
-莲花落=lian hua luo
+莲花落=lian hua lao
 轮番上阵=lun fan shang zhen
 饿坏=e huai
 饿莩=e fu
@@ -16838,7 +16838,7 @@
 鹅黄色=e huang se
 芦荟露=lu hui lu
 蜡黄色=la huang se
-捋虎须=lv hu xu
+捋虎须=luo hu xu
 蓼花=liao hua
 阿会喃=a hui nan
 肉红=rou hong
@@ -16991,7 +16991,7 @@
 李谷一=li gu yi
 了哥王=le ge wang
 若干问题=ruo gan wen ti
-哪个=nai ge
+哪个=na ge
 按岗择人=an gang ze ren
 铃鼓=ling gu
 阿公=a gong
@@ -17077,7 +17077,7 @@
 脑盖骨=nao gai gu
 认给=ren gei
 楼盖=lou gai
-乐工=le gong
+乐工=yue gong
 乐官=le guan
 轮给=lun gei
 轮盖=lun gai
@@ -17245,7 +17245,7 @@
 鸟尽弓藏=niao jin gong cang
 累教不改=lei jiao bu gai
 软件协会=ruan jian xie hui
-勒紧=le jin
+勒紧=lei jin
 如见其人=ru jian qi ren
 如胶似膝=ru jiao si xi
 农具厂=nong ju chang
@@ -17253,9 +17253,9 @@
 牛角刀=niu jiao dao
 蓝鲸=lan jing
 蓝晶石=lan jing shi
-了解=le jie
-阿胶=a jiao
-了结=le jie
+了解=liao jie
+阿胶=e jiao
+了结=liao jie
 了解到=le jie dao
 联接关系=lian jie guan xi
 陆军中尉=lu jun zhong wei
@@ -17305,7 +17305,7 @@
 廉价地=lian jia di
 廉价住所=lian jia zhu suo
 廉价出售=lian jia chu shou
-纶巾羽扇=lun jin yu shan
+纶巾羽扇=guan jin yu shan
 艾灸=ai jiu
 阿基米德=a ji mi de
 爱家=ai jia
@@ -17343,7 +17343,7 @@
 南京军区=nan jing jun qu
 年祭=nian ji
 弄奸=nong jian
-纳降=na jiang
+纳降=na xiang
 人间烟火=ren jian yan huo
 日角偃月=ri jiao yan yue
 脑脊液=nao ji ye
@@ -17640,7 +17640,7 @@
 隘窘=ai jiong
 嫩江省=nen jiang sheng
 熔解热=rong jie re
-纶巾=lun jin
+纶巾=guan jin
 乐见=le jian
 乐捐运动=le juan yun dong
 乐捐箱=le juan xiang
@@ -17664,7 +17664,7 @@
 阿吉仔=a ji zai
 李嘉强=li jia qiang
 乐进=le jin
-女角=nv jiao
+女角=nv jue
 凹进=ao jin
 炼句=lian ju
 挨家=ai jia
@@ -17893,7 +17893,7 @@
 阿妈=a ma
 联绵不断=lian mian bu duan
 六马仰秣=liu ma yang mo
-露马脚=lu ma jiao
+露马脚=lou ma jiao
 南面百城=nan mian bai cheng
 人命危浅=ren ming wei qian
 率马以骥=lv ma yi ji
@@ -17907,7 +17907,7 @@
 那末=na mo
 那么些=na me xie
 女冒险家=nv mao xian jia
-人民银行=ren min yin xing
+人民银行=ren min yin hang
 人民富足=ren min fu zu
 您们的=nin men de
 你们的=ni men de
@@ -17931,14 +17931,14 @@
 流氓团伙=liu mang tuan huo
 络脉=luo mai
 联盟演出=lian meng yan chu
-露面=lu mian
+露面=lou mian
 肋膜=lei mo
 怜悯之心=lian min zhi xin
 那么点儿=na me dian er
 纳米技术=na mi ji shu
 年迈体弱=nian mai ti ruo
 欧美国家=ou mei guo jia
-辱没=ru mei
+辱没=ru mo
 如梦初觉=ru meng chu jue
 人民大众=ren min da zhong
 若昧平生=ruo mei ping sheng
@@ -18140,7 +18140,7 @@
 勒派=le pai
 犁耙=li pa
 怜贫惜贱=lian pin xi jian
-尿泡=niao pao
+尿泡=sui pao
 尿盆=niao pen
 尿脬=niao pao
 肉脯=rou pu
@@ -18160,15 +18160,15 @@
 牛蒡子=niu pang zi
 那片=na pian
 阿帕奇=a pa qi
-尼泊尔=ni po er
+尼泊尔=ni bo er
 那坡里=na po li
 廉剖=lian pou
 那怕=na pa
-脸皮薄=lian pi bo
+脸皮薄=lian pi bao
 恶癖=e pi
 牛扒=niu pa
 联吡啶=lian pi ding
-牛蒡=niu pang
+牛蒡=niu bang
 力迫关系=li po guan xi
 弱徘徊集=ruo pai huai ji
 安培匝数=an pei za shu
@@ -18188,7 +18188,7 @@
 拉皮手术=la pi shou shu
 阿帕拉契=a pa la qi
 恶婆=e po
-韧皮纤维=ren pi qian wei
+韧皮纤维=ren pi xian wei
 脑贫血=nao pin xue
 乐评家=le ping jia
 龙袍加身=long pao jia shen
@@ -18205,14 +18205,14 @@
 两圈=liang quan
 恶趣味=e qu wei
 历奇=li qi
-乐清=le qing
+乐清=yue qing
 弄齐=nong qi
 李绮红=li qi hong
 安全系数=an quan xi shu
 六区=liu qu
 安全模式=an quan mo shi
 二区=er qu
-乐清市=le qing shi
+乐清市=yue qing shi
 如其人=ru qi ren
 如期=ru qi
 弄钱=nong qian
@@ -18306,7 +18306,7 @@
 离奇古怪=li qi gu guai
 蓝青官话=lan qing guan hua
 六亲=liu qin
-垒砌=lei qie
+垒砌=lei qi
 六亲无靠=liu qin wu kao
 来去无踪=lai qu wu zong
 内亲=nei qin
@@ -18357,7 +18357,7 @@
 六七=liu qi
 女权主义=nv quan zhu yi
 络却=luo que
-露怯=lu qie
+露怯=lou qie
 二期=er qi
 南区=nan qu
 灵巧的=ling qiao de
@@ -18512,11 +18512,11 @@
 女神=nv shen
 染色体=ran se ti
 南斯拉夫=nan si la fu
-勒死=le si
+勒死=lei si
 绿色=lv se
 那身=na shen
 那时花开=na shi hua kai
-罗刹=luo sha
+罗刹=luo cha
 忍术=ren shu
 女生=nv sheng
 乱射=luan she
@@ -18745,7 +18745,7 @@
 历史地=li shi di
 罗盛教=luo sheng jiao
 阿司匹林=a si pi lin
-二十八宿=er shi ba su
+二十八宿=er shi ba xiu
 蛾术=e shu
 饵食=er shi
 儿孙满堂=er sun man tang
@@ -18769,7 +18769,7 @@
 落三落四=luo san luo si
 柳梢=liu shao
 留宿=liu su
-敛声屏气=lian sheng ping qi
+敛声屏气=lian sheng bing qi
 镭射=lei she
 绿色食品=lv se shi pin
 乱说=luan shuo
@@ -18789,9 +18789,9 @@
 南沙群岛=nan sha qun dao
 年少气盛=nian shao qi sheng
 女生外向=nv sheng wai xiang
-霓裳=ni shang
+霓裳=ni chang
 脑勺=nao shao
-内省=nei sheng
+内省=nei xing
 辱身败名=ru shen bai ming
 饶舌调唇=rao she diao chun
 人生大事=ren sheng da shi
@@ -18808,7 +18808,7 @@
 零售价格=ling shou jia ge
 零售物价=ling shou wu jia
 露宿风餐=lu su feng can
-理事长=li shi chang
+理事长=li shi zhang
 恶势力=e shi li
 弄水=nong shui
 弄碎=nong sui
@@ -18933,7 +18933,7 @@
 乐圣=le sheng
 乐受=le shou
 乐神=le shen
-乐手=le shou
+乐手=yue shou
 乐善=le shan
 热食=re shi
 栏栅=lan shan
@@ -18991,7 +18991,7 @@
 人生朝露=ren sheng chao lu
 人身依附=ren shen yi fu
 人身保护=ren shen bao hu
-人事不省=ren shi bu sheng
+人事不省=ren shi bu xing
 人事行政=ren shi xing zheng
 人事关系=ren shi guan xi
 入射光=ru she guang
@@ -19172,7 +19172,7 @@
 落锁=luo suo
 篱栅=li shan
 吕宋烟=lv song yan
-劳什子=lao shen zi
+劳什子=lao shi zi
 阿诗玛=a shi ma
 拿手戏=na shou xi
 脑上体=nao shang ti
@@ -19234,7 +19234,7 @@
 量体裁衣=liang ti cai yi
 老头儿=lao tou er
 弄通=nong tong
-弄堂=nong tang
+弄堂=long tang
 女同胞=nv tong bao
 狼吞虎咽=lang tun hu yan
 雷霆万钧=lei ting wan jun
@@ -19296,7 +19296,7 @@
 率土之滨=lv tu zhi bin
 率土宅心=lv tu zhai xin
 爱探听=ai tan ting
-露头=lu tou
+露头=lou tou
 露天矿=lu tian kuang
 露天煤矿=lu tian mei kuang
 南太平洋=nan tai ping yang
@@ -19307,7 +19307,7 @@
 流体=liu ti
 立体感=li ti gan
 立体图=li ti tu
-乐亭=le ting
+乐亭=lao ting
 力图自强=li tu zi qiang
 立体派=li ti pai
 立体主义=li ti zhu yi
@@ -19317,11 +19317,11 @@
 儿童不宜=er tong bu yi
 阿图什市=a tu shen shi
 蓝田县=lan tian xian
-乐亭县=le ting xian
+乐亭县=lao ting xian
 南通市=nan tong shi
 南通县=nan tong xian
 南投县=nan tou xian
-阿图什=a tu shen
+阿图什=a tu shi
 蓝田=lan tian
 南投=nan tou
 阿糖胞苷=a tang bao gan
@@ -19565,7 +19565,7 @@
 刘文波=liu wen bo
 连为一体=lian wei yi ti
 二无=er wu
-了悟=le wu
+了悟=liao wu
 南无=nan wu
 弄瓦=nong wa
 牛尾=niu wei
@@ -19766,7 +19766,7 @@
 履行合同=lv xing he tong
 履行诺言=lv xing nuo yan
 履行义务=lv xing yi wu
-农行=nong xing
+农行=nong hang
 安闲地=an xian di
 留下烙印=liu xia lao yin
 入学率=ru xue lv
@@ -19808,7 +19808,7 @@
 捞虾=lao xia
 怜恤=lian xu
 疗效显著=liao xiao xian zhu
-露馅=lu xian
+露馅=lou xian
 旅行愉快=lv xing yu kuai
 离削自守=li xiao zi shou
 那些工作=na xie gong zuo
@@ -19826,9 +19826,9 @@
 日行千里=ri xing qian li
 热血青年=re xue qing nian
 仁心仁术=ren xin ren shu
-率先垂范=lv xian chui fan
+率先垂范=shuai xian chui fan
 率性任意=lv xing ren yi
-率性=lv xing
+率性=shuai xing
 零星知识=ling xing zhi shi
 理想地=li xiang di
 流血事件=liu xue shi jian
@@ -19898,7 +19898,7 @@
 哪些方面=na xie fang mian
 冷血=leng xue
 女刑警=nv xing jing
-哪些=nai xie
+哪些=na xie
 另寻=ling xun
 流行曲=liu xing qu
 人小气大=ren xiao qi da
@@ -19921,7 +19921,7 @@
 阿仙奴=a xian nu
 难行=nan xing
 励行=li xing
-露相=lu xiang
+露相=lou xiang
 南巡=nan xun
 临溪=lin xi
 乱行=luan xing
@@ -19974,7 +19974,7 @@
 女学士=nv xue shi
 女学生=nv xue sheng
 仁信=ren xin
-内行人=nei xing ren
+内行人=nei hang ren
 内行话=nei xing hua
 内斜=nei xie
 内斜视=nei xie shi
@@ -20229,7 +20229,7 @@
 欧亚大陆=ou ya da lu
 荣誉称号=rong yu cheng hao
 落叶松=luo ye song
-阿谀奉承=a yu feng cheng
+阿谀奉承=e yu feng cheng
 耳语的人=er yu de ren
 耳语般=er yu ban
 难以避免=nan yi bi mian
@@ -20248,7 +20248,7 @@
 日月参辰=ri yue can chen
 率由旧章=lv you jiu zhang
 农业技术=nong ye ji shu
-农业银行=nong ye yin xing
+农业银行=nong ye yin hang
 农业大学=nong ye da xue
 农业区划=nong ye qu hua
 农业用地=nong ye yong di
@@ -20275,16 +20275,16 @@
 络绎=luo yi
 旅游区=lv you qu
 旅游胜地=lv you sheng di
-阿谀逢迎=a yu feng ying
+阿谀逢迎=e yu feng ying
 人一己百=ren yi ji bai
 阿谀谄媚=a yu chan mei
-阿谀=a yu
+阿谀=e yu
 阿谀曲从=a yu qu cong
 恶意中伤=e yi zhong shang
 老爷车=lao ye che
 留余地=liu yu di
 利雅得=li ya de
-露一手=lu yi shou
+露一手=lou yi shou
 老溢血=lao yi xue
 蓝盈盈=lan ying ying
 农用车=nong yong che
@@ -20739,7 +20739,7 @@
 女子单打=nv zi dan da
 认罪态度=ren zui tai du
 落在后面=luo zai hou mian
-落枕=luo zhen
+落枕=lao zhen
 陆战队=lu zhan dui
 乐在其中=le zai qi zhong
 笼中之鸟=long zhong zhi niao
@@ -20755,7 +20755,7 @@
 农转非=nong zhuan fei
 儿子般=er zi ban
 儿子身份=er zi shen fen
-年增长率=nian zeng chang lv
+年增长率=nian zeng zhang lv
 扭转局面=niu zhuan ju mian
 扭转乾坤=niu zhuan qian kun
 棱柱=leng zhu
@@ -20763,7 +20763,7 @@
 酿造学=niang zao xue
 乱涨价=luan zhang jia
 乱占耕地=luan zhan geng di
-黏着=nian zhe
+黏着=nian zhuo
 冷轧=leng zha
 立锥之地=li zhui zhi di
 癌症前期=ai zheng qian qi
@@ -20790,7 +20790,7 @@
 荔枝树=li zhi shu
 内掌柜=nei zhang gui
 黏着力=nian zhe li
-软着陆=ruan zhe lu
+软着陆=ruan zhuo lu
 累足成步=lei zu cheng bu
 蓝藻=lan zao
 蜡嘴=la zui
@@ -20802,13 +20802,13 @@
 敛足=lian zu
 落纸如飞=luo zhi ru fei
 力壮身强=li zhuang shen qiang
-碌碡=lu zhou
+碌碡=liu zhou
 隶卒=li zu
 捞着=lao zhe
 搂着=lou zhe
 南征北伐=nan zheng bei fa
 呢子大衣=ne zi da yi
-呢子=ne zi
+呢子=ni zi
 男贼女娼=nan zei nv chang
 女子双打=nv zi shuang da
 女贞=nv zhen
@@ -20825,7 +20825,7 @@
 人造石油=ren zao shi you
 认真听讲=ren zhen ting jiang
 绕转=rao zhuan
-人造纤维=ren zao qian wei
+人造纤维=ren zao xian wei
 如坠烟海=ru zhui yan hai
 认真仔细=ren zhen zai xi
 乐障=le zhang
@@ -20973,7 +20973,7 @@
 仁者无敌=ren zhe wu di
 仁者乐山=ren zhe le shan
 内在的=nei zai de
-内政部长=nei zheng bu chang
+内政部长=nei zheng bu zhang
 六支=liu zhi
 六折=liu zhe
 六周=liu zhou
@@ -21046,7 +21046,7 @@
 恶质化=e zhi hua
 愣着=leng zhe
 晾着=liang zhe
-络子=luo zi
+络子=lao zi
 量子学说=liang zi xue shuo
 量窄=liang zhai
 量着=liang zhe
@@ -21101,7 +21101,7 @@
 蹑着脚=nie zhe jiao
 囡仔=nan zai
 了账=le zhang
-哪吒=na zha
+哪吒=ne zha
 哪知=na zhi
 恶仗=e zhang
 蘖枝=nie zhi
@@ -21140,7 +21140,7 @@
 波浪线=bo lang xian
 不利于=bu li yu
 不如意=bu ru yi
-柏拉图=bai la tu
+柏拉图=bo la tu
 不让=bu rang
 不吝赐教=bu lin ci jiao
 不能看=bu neng kan
@@ -21152,7 +21152,7 @@
 薄利多销=bo li duo xiao
 部落=bu luo
 般若书会=ban ruo shu hui
-般若=ban ruo
+般若=bo re
 本年度=ben nian du
 不利=bu li
 不赖=bu lai
@@ -21304,7 +21304,7 @@
 病理学家=bing li xue jia
 便能=bian neng
 倍儿=bei er
-便溺=bian ni
+便溺=bian niao
 比例关系=bi li guan xi
 比例失调=bi li shi diao
 百了千当=bai le qian dang
@@ -21335,7 +21335,7 @@
 丙纶=bing lun
 波浪理论=bo lang li lun
 百两烂盈=bai liang lan ying
-不了了之=bu le le zhi
+不了了之=bu liao liao zhi
 不良倾向=bu liang qing xiang
 便览=bian lan
 暴敛=bao lian
@@ -21447,7 +21447,7 @@
 暴露目标=bao lu mu biao
 哺乳期=bu ru qi
 暴力行为=bao li xing wei
-玻璃纤维=bo li qian wei
+玻璃纤维=bo li xian wei
 暴力手段=bao li shou duan
 不辱使命=bu ru shi ming
 半露柱=ban lu zhu
@@ -21456,7 +21456,7 @@
 布列塔尼=bu lie ta ni
 邦阿西楠=bang a xi nan
 百里香=bai li xiang
-伯利兹=bo li ci
+伯利兹=bo li zi
 博乐市=bo le shi
 博乐=bo le
 苯胺蓝=ben an lan
@@ -21504,7 +21504,7 @@
 不乐意=bu le yi
 不漏=bu lou
 伯恩斯坦=bo en si tan
-薄利=bao li
+薄利=bo li
 伴靓=ban liang
 不另行=bu ling xing
 不冷=bu leng
@@ -21515,7 +21515,7 @@
 暴热=bao re
 百炼千锤=bai lian qian chui
 不能不说=bu neng bu shuo
-柏辽兹=bai liao ci
+柏辽兹=bo liao zi
 布里顿=bu li dun
 鲍罗丁=bao luo ding
 巴尔查=ba er cha
@@ -21642,7 +21642,7 @@
 不稂不秀=bu lang bu xiu
 巴拉顿湖=ba la dun hu
 巴拿马地=ba na ma di
-巴尔喀什=ba er ka shen
+巴尔喀什=ba er ka shi
 巴黎大学=ba li da xue
 巴黎和会=ba li he hui
 巴黎盆地=ba li pen di
@@ -21688,7 +21688,7 @@
 波浪形=bo lang xing
 波尔多液=bo er duo ye
 波罗地海=bo luo di hai
-波罗的海=bo luo de hai
+波罗的海=bo luo di hai
 波兰人=bo lan ren
 泊岸=bo an
 芭乐=ba le
@@ -21855,7 +21855,7 @@
 兵不由将=bing bu you jiang
 不拔之志=bu ba zhi zhi
 并不聪明=bing bu cong ming
-蚌埠=bang bu
+蚌埠=beng bu
 碧波荡漾=bi bo dang yang
 宝贝儿子=bao bei er zi
 不包分配=bu bao fen pei
@@ -21893,7 +21893,7 @@
 被剥削=bei bo xiao
 百步穿场=bai bu chuan chang
 被保险人=bei bao xian ren
-蚌埠市=bang bu shi
+蚌埠市=beng bu shi
 薄白=bo bai
 薄壁菌=bo bi jun
 薄壁组织=bo bi zu zhi
@@ -21916,7 +21916,7 @@
 并不错=bing bu cuo
 并不需要=bing bu xu yao
 不备=bu bei
-伯伯=bai bai
+伯伯=bo bo
 白不呲咧=bai bu ci lie
 薄薄=bo bo
 波布兰=bo bu lan
@@ -22068,7 +22068,7 @@
 兵差=bing cha
 本厂=ben chang
 病虫害=bing chong hai
-部长级=bu chang ji
+部长级=bu zhang ji
 北朝鲜=bei chao xian
 部长职务=bu chang zhi wu
 保存期=bao cun qi
@@ -22110,7 +22110,7 @@
 膀粗腰圆=bang cu yao yuan
 兵车之会=bing che zhi hui
 必传之作=bi chuan zhi zuo
-不长一智=bu chang yi zhi
+不长一智=bu zhang yi zhi
 不成才=bu cheng cai
 不成文=bu cheng wen
 不称职=bu cheng zhi
@@ -22237,7 +22237,7 @@
 剥除=bo chu
 捕虫叶=bu chong ye
 班禅额尔=ban chan e er
-部长会议=bu chang hui yi
+部长会议=bu zhang hui yi
 备车=bei che
 备车前来=bei che qian lai
 备车前往=bei che qian wang
@@ -22636,7 +22636,7 @@
 被动性=bei dong xing
 被动挨打=bei dong ai da
 被动语态=bei dong yu tai
-部队长=bu dui chang
+部队长=bu dui zhang
 备抵折旧=bei di zhe jiu
 笔底生花=bi di sheng hua
 搬的=ban de
@@ -22855,7 +22855,7 @@
 百花盛开=bai hua sheng kai
 不合时尚=bu he shi shang
 崩坏=beng huai
-拌和=ban he
+拌和=ban huo
 扳回=ban hui
 冰壶玉尺=bing hu yu chi
 笔会=bi hui
@@ -23234,7 +23234,7 @@
 瘪谷=bie gu
 不过意=bu guo yi
 波哥大=bo ge da
-膀胱癌=bang guang ai
+膀胱癌=pang guang ai
 报关单=bao guan dan
 报告纸=bao gao zhi
 不甘雌伏=bu gan ci fu
@@ -23283,11 +23283,11 @@
 报关行=bao guan xing
 悲观派=bei guan pai
 搬给=ban gei
-补给品=bu gei pin
-补给站=bu gei zhan
-补给线=bu gei xian
+补给品=bu ji pin
+补给站=bu ji zhan
+补给线=bu ji xian
 补给点=bu gei dian
-膀胱炎=bang guang yan
+膀胱炎=pang guang yan
 宾果游戏=bin guo you xi
 薄伽梵=bo ga fan
 曝光计=bao guang ji
@@ -23295,7 +23295,7 @@
 变给=bian gei
 饱嗝儿=bao ge er
 逼供信=bi gong xin
-不管部长=bu guan bu chang
+不管部长=bu guan bu zhang
 包干区=bao gan qu
 白龟寿=bai gui shou
 不久前=bu jiu qian
@@ -23487,7 +23487,7 @@
 边角余料=bian jiao yu liao
 不久以前=bu jiu yi qian
 不经一事=bu jing yi shi
-脖颈=bo jing
+脖颈=bo geng
 补缴=bu jiao
 保健知识=bao jian zhi shi
 不吉之兆=bu ji zhi zhao
@@ -23548,7 +23548,7 @@
 蹩脚货=bie jiao huo
 不近情理=bu jin qing li
 柏建锁=bai jian suo
-背景音乐=bei jing yin le
+背景音乐=bei jing yin yue
 薄酒=bo jiu
 百佳=bai jia
 不举=bu ju
@@ -23904,8 +23904,8 @@
 便民服务=bian min fu wu
 八面见光=ba mian jian guang
 抱蔓摘瓜=bao man zhai gua
-北门锁钥=bei men suo yao
-闭目塞听=bi mu sai ting
+北门锁钥=bei men suo yue
+闭目塞听=bi mu se ting
 病魔缠身=bing mo chan shen
 宝马香车=bao ma xiang che
 不明不暗=bu ming bu an
@@ -24164,7 +24164,7 @@
 不弃=bu qi
 冰其淋=bing qi lin
 白千石=bai qian shi
-骠骑=biao qi
+骠骑=piao qi
 坂崎琢磨=ban qi zhuo mo
 薄情郎=bo qing lang
 冰期后=bing qi hou
@@ -24363,7 +24363,7 @@
 不诉=bu su
 不受侵犯=bu shou qin fan
 巴氏合金=ba shi he jin
-布什=bu shen
+布什=bu shi
 百兽=bai shou
 被山带河=bei shan dai he
 暴腮龙门=bao sai long men
@@ -24380,7 +24380,7 @@
 标识语=biao shi yu
 标识器=biao shi qi
 标上页的=biao shang ye de
-闭塞=bi sai
+闭塞=bi se
 保税区=bao shui qu
 倍受鼓舞=bei shou gu wu
 保守思想=bao shou si xiang
@@ -24395,7 +24395,7 @@
 饱食暖衣=bao shi nuan yi
 不塞下流=bu sai xia liu
 不赏之功=bu shang zhi gong
-不甚了了=bu shen le le
+不甚了了=bu shen liao liao
 不胜其烦=bu sheng qi fan
 不识之无=bu shi zhi wu
 不食周粟=bu shi zhou su
@@ -24422,7 +24422,7 @@
 稗史=bai shi
 百身莫赎=bai shen mo shu
 搏杀弄汞=bo sha nong gong
-宝刹=bao sha
+宝刹=bao cha
 不世奇勋=bu shi qi xun
 暴尸=bao shi
 不识时变=bu shi shi bian
@@ -24503,7 +24503,7 @@
 拔身=ba shen
 白塞病=bai sai bing
 白色体=bai se ti
-白术=bai shu
+白术=bai zhu
 闭塞性=bi sai xing
 半缩酮=ban suo tong
 保守重组=bao shou chong zu
@@ -24578,7 +24578,7 @@
 不识阵势=bu shi zhen shi
 不擅辞令=bu shan ci ling
 不爽毫发=bu shuang hao fa
-比什凯克=bi shen kai ke
+比什凯克=bi shi kai ke
 白色污染=bai se wu ran
 辩术=bian shu
 卜筮=bu shi
@@ -24634,7 +24634,7 @@
 本省人=ben sheng ren
 本属=ben shu
 白手成家=bai shou cheng jia
-白蛇传=bai she chuan
+白蛇传=bai she zhuan
 百思=bai si
 百思莫解=bai si mo jie
 百斯笃=bai si du
@@ -24863,7 +24863,7 @@
 被统治阶=bei tong zhi jie
 被头散发=bei tou san fa
 悲恸不已=bei tong bu yi
-标题音乐=biao ti yin le
+标题音乐=biao ti yin yue
 蔽体=bi ti
 薄田=bo tian
 变体字=bian ti zi
@@ -25130,9 +25130,9 @@
 本行=ben xing
 本溪=ben xi
 半夏=ban xia
-剥削=bo xiao
-剥削者=bo xiao zhe
-剥削阶级=bo xiao jie ji
+剥削=bo xue
+剥削者=bo xue zhe
+剥削阶级=bo xue jie ji
 剥削制度=bo xiao zhi du
 保险柜=bao xian gui
 保险期=bao xian qi
@@ -25329,7 +25329,7 @@
 刨削=bao xiao
 碧血黄花=bi xue huang hua
 暴笑=bao xiao
-编校=bian xiao
+编校=bian jiao
 编戏=bian xi
 辈行=bei xing
 办学不力=ban xue bu li
@@ -25580,7 +25580,7 @@
 便衣人员=bian yi ren yuan
 便衣侦探=bian yi zhen tan
 便衣队=bian yi dui
-便宜货=bian yi huo
+便宜货=pian yi huo
 便要=bian yao
 便应=bian ying
 便药=bian yao
@@ -25724,7 +25724,7 @@
 补足=bu zu
 奔走相告=ben zou xiang gao
 笨重=ben zhong
-包扎=bao zha
+包扎=bao za
 膀子=bang zi
 不周=bu zhou
 便装=bian zhuang
@@ -25753,7 +25753,7 @@
 绷着劲=beng zhe jin
 不知进退=bu zhi jin tui
 班子成员=ban zi cheng yuan
-薄纸=bo zhi
+薄纸=bao zhi
 被占领土=bei zhan ling tu
 被指名人=bei zhi ming ren
 刨子=bao zi
@@ -25780,7 +25780,7 @@
 不足为训=bu zu wei xun
 不置褒贬=bu zhi bao bian
 不战不和=bu zhan bu he
-不着边际=bu zhe bian ji
+不着边际=bu zhuo bian ji
 病卒=bing zu
 半折=ban zhe
 不早不晚=bu zao bu wan
@@ -25790,7 +25790,7 @@
 不走过场=bu zou guo chang
 不着痕迹=bu zhe hen ji
 不置=bu zhi
-扁舟=bian zhou
+扁舟=pian zhou
 不振=bu zhen
 不知进取=bu zhi jin qu
 抱着理想=bao zhe li xiang
@@ -25832,7 +25832,7 @@
 不作为=bu zuo wei
 不致=bu zhi
 表彰会=biao zhang hui
-班组长=ban zu chang
+班组长=ban zu zhang
 不致于=bu zhi yu
 表彰大会=biao zhang da hui
 不做声=bu zuo sheng
@@ -26030,7 +26030,7 @@
 病徵=bing zheng
 被眨=bei zha
 报纸堆=bao zhi dui
-堡子=bao zi
+堡子=bu zi
 堡主=bao zhu
 堡寨=bao zhai
 搬着=ban zhe
@@ -26144,7 +26144,7 @@
 沉溺=chen ni
 孱弱=chan ruo
 敞亮=chang liang
-颤栗=chan li
+颤栗=zhan li
 出落=chu luo
 初露锋芒=chu lu feng mang
 臭老九=chou lao jiu
@@ -26162,7 +26162,7 @@
 闯南走北=chuang nan zou bei
 寸量铢称=cun liang zhu cheng
 撺弄=cuan nong
-藏历=cang li
+藏历=zang li
 创安小区=chuang an xiao qu
 草绿色=cao lv se
 草率地=cao lv di
@@ -26190,7 +26190,7 @@
 处理系统=chu li xi tong
 长安街=chang an jie
 重入=chong ru
-差旅费=cha lv fei
+差旅费=chai lv fei
 曾任=ceng ren
 产粮区=chan liang qu
 差额选举=cha e xuan ju
@@ -26237,11 +26237,11 @@
 吃零嘴=chi ling zui
 充内行=chong nei xing
 产褥期=chan ru qi
-禅让=chan rang
+禅让=shan rang
 参茸=can rong
 重扼=chong e
 椎轮=chui lun
-长老=chang lao
+长老=zhang lao
 攒拢=cuan long
 朝陆地=chao lu di
 沉溺于=chen ni yu
@@ -26279,7 +26279,7 @@
 串联体=chuan lian ti
 呈露=cheng lu
 粗乳状液=cu ru zhuang ye
-粗率=cu lv
+粗率=cu shuai
 掺入=can ru
 查理=cha li
 查案=cha an
@@ -26298,7 +26298,7 @@
 从那=cong na
 雌鸟=ci niao
 吃人口软=chi ren kou ruan
-吃里扒外=chi li ba wai
+吃里扒外=chi li pa wai
 车尔尼=che er ni
 城南=cheng nan
 灿烂的=can lan de
@@ -26309,7 +26309,7 @@
 车仁表=che ren biao
 陈泷=chen long
 藏人=cang ren
-朝日=chao ri
+朝日=zhao ri
 常乐=chang le
 虫儿=chong er
 禅理=chan li
@@ -26380,7 +26380,7 @@
 长吏=chang li
 长安人=chang an ren
 长老教会=chang lao jiao hui
-长老会=chang lao hui
+长老会=zhang lao hui
 长男=chang nan
 垂了=chui le
 垂了下去=chui le xia qu
@@ -26450,7 +26450,7 @@
 蚕卵=can luan
 殂落=cu luo
 刺儿=ci er
-差旅=cha lv
+差旅=chai lv
 搓弄=cuo nong
 禅林=chan lin
 翠蓝=cui lan
@@ -26738,7 +26738,7 @@
 长城=chang cheng
 绰绰有余=chuo chuo you yu
 曹冲称象=cao chong cheng xiang
-畜产品=chu chan pin
+畜产品=xu chan pin
 车次=che ci
 长处=chang chu
 重出江湖=chong chu jiang hu
@@ -26784,16 +26784,16 @@
 澄澈=cheng che
 差池=cha chi
 参禅=can chan
-草长莺飞=cao chang ying fei
+草长莺飞=cao zhang ying fei
 陈词滥调=chen ci lan diao
 彻查=che cha
 寸草不留=cun cao bu liu
 茶匙=cha chi
-出差=chu cha
+出差=chu chai
 出厂价格=chu chang jia ge
 除臭=chu chou
 除虫剂=chu chong ji
-参差不齐=can cha bu qi
+参差不齐=cen ci bu qi
 成虫=cheng chong
 厂场=chang chang
 曾参杀人=ceng can sha ren
@@ -26802,11 +26802,11 @@
 车长=che chang
 车程计=che cheng ji
 财产关系=cai chan guan xi
-财长=cai chang
+财长=cai zhang
 层层落实=ceng ceng luo shi
 操持家务=cao chi jia wu
 船厂=chuan chang
-长成=chang cheng
+长成=zhang cheng
 重重困难=chong chong kun nan
 长此下去=chang ci xia qu
 长长的=chang chang de
@@ -26829,7 +26829,7 @@
 层出叠见=ceng chu die jian
 除虫=chu chong
 趁此机会=chen ci ji hui
-草草了事=cao cao le shi
+草草了事=cao cao liao shi
 长川=chang chuan
 长辞=chang ci
 铲车=chan che
@@ -26843,13 +26843,13 @@
 赤诚相见=chi cheng xiang jian
 虫草=chong cao
 椎车=chui che
-朝朝暮暮=chao chao mu mu
+朝朝暮暮=zhao zhao mu mu
 场长=chang chang
 敞车=chang che
 嚓嚓=ca ca
 吃吃=chi chi
 车船费=che chuan fei
-次长=ci chang
+次长=ci zhang
 刺刺不休=ci ci bu xiu
 存储单元=cun chu dan yuan
 澄城县=cheng cheng xian
@@ -26858,7 +26858,7 @@
 吃茶=chi cha
 车厂=che chang
 错掺=cuo can
-酬酢=chou cu
+酬酢=chou zuo
 长春花碱=chang chun hua jian
 长春碱=chang chun jian
 长春新碱=chang chun xin jian
@@ -26903,7 +26903,7 @@
 餐匙=can chi
 残茬=can cha
 出车祸=chu che huo
-出差费=chu cha fei
+出差费=chu chai fei
 出产地=chu chan di
 吃成=chi cheng
 吃错=chi cuo
@@ -26929,7 +26929,7 @@
 查错程序=cha cuo cheng xu
 穿插着=chuan cha zhe
 重重包围=chong chong bao wei
-重重的=chong chong de
+重重的=zhong zhong de
 重重围住=chong chong wei zhu
 重重障碍=chong chong zhang ai
 重重难关=chong chong nan guan
@@ -26942,12 +26942,12 @@
 除臭剂=chu chou ji
 除臭药=chu chou yao
 除虫菊=chu chong ju
-参差错落=can cha cuo luo
+参差错落=cen ci cuo luo
 措词不当=cuo ci bu dang
 措辞不当=cuo ci bu dang
 曹参=cao can
 产茶地=chan cha di
-船长室=chuan chang shi
+船长室=chuan zhang shi
 朝臣=chao chen
 朝朝夕夕=chao chao xi xi
 裁尺=cai chi
@@ -26975,7 +26975,7 @@
 存车处=cun che chu
 虫吃牙=chong chi ya
 采茶戏=cai cha xi
-参差=can cha
+参差=cen ci
 侧冲=ce chong
 车乘岭=che cheng ling
 常长风=chang chang feng
@@ -27065,13 +27065,13 @@
 刺刀见红=ci dao jian hong
 吹灯拔蜡=chui deng ba la
 尺短寸长=chi duan cun chang
-成都市=cheng dou shi
-成都=cheng dou
+成都市=cheng du shi
+成都=cheng du
 车刀=che dao
 初等教育=chu deng jiao yu
 穿得单薄=chuan de dan bo
-猜度=cai du
-揣度=chuai du
+猜度=cai duo
+揣度=chuai duo
 查档=cha dang
 查对者=cha dui zhe
 程度不同=cheng du bu tong
@@ -27099,7 +27099,7 @@
 彻底否定=che di fou ding
 春地=chun di
 吃大锅饭=chi da guo fan
-成都军区=cheng dou jun qu
+成都军区=cheng du jun qu
 唱独脚戏=chang du jiao xi
 残冬腊月=can dong la yue
 长堤=chang di
@@ -27117,7 +27117,7 @@
 措大=cuo da
 承佃=cheng dian
 彻底消除=che di xiao chu
-忖度=cun du
+忖度=cun duo
 传递信息=chuan di xin xi
 词调=ci diao
 虫叮=chong ding
@@ -27130,7 +27130,7 @@
 朝东=chao dong
 超短波=chao duan bo
 唱独角戏=chang du jiao xi
-昌都=chang dou
+昌都=chang du
 长岛=chang dao
 长队=chang dui
 彻底清除=che di qing chu
@@ -27167,7 +27167,7 @@
 传递细胞=chuan di xi bao
 传代培养=chuan dai pei yang
 词的=ci de
-差点=chai dian
+差点=cha dian
 车顶=che ding
 草地上=cao di shang
 差的=cha de
@@ -27254,7 +27254,7 @@
 成丁=cheng ding
 成都人=cheng dou ren
 成都王=cheng dou wang
-成都平原=cheng dou ping yuan
+成都平原=cheng du ping yuan
 成单=cheng dan
 次大=ci da
 此地此时=ci di ci shi
@@ -27355,7 +27355,7 @@
 拆东墙=chai dong qiang
 春大麦=chun da mai
 磁导率=ci dao lv
-长大成人=chang da cheng ren
+长大成人=zhang da cheng ren
 出敌不意=chu di bu yi
 撤单=che dan
 冲地=chong di
@@ -27466,7 +27466,7 @@
 乘法器=cheng fa qi
 重复部分=chong fu bu fen
 长号=chang hao
-偿还=chang hai
+偿还=chang huan
 催还=cui hai
 充分调动=chong fen diao dong
 充分认识=chong fen ren shi
@@ -27496,7 +27496,7 @@
 长嚎=chang hao
 瞠乎其后=cheng hu qi hou
 常会=chang hui
-掺和=can he
+掺和=chan huo
 拆伙=chai huo
 偿还血债=chang hai xue zhai
 醇和=chun he
@@ -27507,7 +27507,7 @@
 长方型=chang fang xing
 茶花会=cha hua hui
 吃回扣=chi hui kou
-朝晖=chao hui
+朝晖=zhao hui
 超乎寻常=chao hu xun chang
 超合金=chao he jin
 吃喝风=chi he feng
@@ -27668,7 +27668,7 @@
 臭乎乎=chou hu hu
 臭烘烘=chou hong hong
 磁合金=ci he jin
-藏红花=cang hong hua
+藏红花=zang hong hua
 传呼电话=chuan hu dian hua
 吃后悔药=chi hou hui yao
 吃粉笔灰=chi fen bi hui
@@ -27871,7 +27871,7 @@
 错觉=cuo jue
 彩卷=cai juan
 长卷=chang juan
-苍劲=cang jin
+苍劲=cang jing
 触觉=chu jue
 长久之计=chang jiu zhi ji
 闯劲=chuang jin
@@ -27917,12 +27917,12 @@
 成绩卓著=cheng ji zhuo zhu
 伺机作案=ci ji zuo an
 车间主任=che jian zhu ren
-丑角=chou jiao
+丑角=chou jue
 初见成效=chu jian cheng xiao
 初见=chu jian
 初级读本=chu ji du ben
 触家触须=chu jia chu xu
-掺假=can jia
+掺假=chan jia
 持久和平=chi jiu he ping
 长距离=chang ju li
 长江流域=chang jiang liu yu
@@ -28068,7 +28068,7 @@
 才将=cai jiang
 攒集=cuan ji
 藏经阁=cang jing ge
-椎间盘=chui jian pan
+椎间盘=zhui jian pan
 储金会=chu jin hui
 重见光明=chong jian guang ming
 串家走巷=chuan jia zou xiang
@@ -28299,8 +28299,8 @@
 撤免=che mian
 黜免=chu mian
 参谋部=can mou bu
-出没=chu mei
-参谋长=can mou chang
+出没=chu mo
+参谋长=can mou zhang
 车马=che ma
 车门=che men
 财贸系统=cai mao xi tong
@@ -28313,8 +28313,8 @@
 充满信心=chong man xin xin
 畜牧学=chu mu xue
 长目飞耳=chang mu fei er
-出没无常=chu mei wu chang
-沉没=chen mei
+出没无常=chu mo wu chang
+沉没=chen mo
 沉默不语=chen mo bu yu
 苍茫大地=cang mang da di
 粗眉大眼=cu mei da yan
@@ -28344,13 +28344,13 @@
 虫媒植物=chong mei zhi wu
 虫媒病毒=chong mei bing du
 虫媒传粉=chong mei chuan fen
-长满=chang man
+长满=zhang man
 瘈脉=chi mai
 冲脉=chong mai
 长毛=chang mao
 车迷=che mi
 沉默无语=chen mo wu yu
-抄没=chao mei
+抄没=chao mo
 超模=chao mo
 沉闷的=chen men de
 陈敏儿=chen min er
@@ -28382,7 +28382,7 @@
 查明真相=cha ming zhen xiang
 乘马=cheng ma
 畜牧时代=chu mu shi dai
-畜牧场=chu mu chang
+畜牧场=xu mu chang
 畜牧群=chu mu qun
 臭名昭着=chou ming zhao zhe
 侧面性=ce mian xing
@@ -28406,7 +28406,7 @@
 蚕眠=can mian
 殂没=cu mei
 抻面=chen mian
-绸缪=chou miu
+绸缪=chou mou
 禅门=chan men
 猜谜儿=cai mi er
 藏猫儿=cang mao er
@@ -28443,7 +28443,7 @@
 查破=cha po
 扯篷拉纤=che peng la qian
 赤贫如洗=chi pin ru xi
-裁判长=cai pan chang
+裁判长=cai pan zhang
 敞蓬车=chang peng che
 长片=chang pian
 曾培炎=ceng pei yan
@@ -28547,7 +28547,7 @@
 锄强扶弱=chu qiang fu ruo
 超期羁押=chao qi ji ya
 菜青虫=cai qing chong
-藏青=cang qing
+藏青=zang qing
 出奇=chu qi
 长期不懈=chang qi bu xie
 车钱=che qian
@@ -28567,7 +28567,7 @@
 长期冻结=chang qi dong jie
 长期有效=chang qi you xiao
 长期争斗=chang qi zheng dou
-差遣=cha qian
+差遣=chai qian
 差迁=cha qian
 传球=chuan qiu
 传奇中=chuan qi zhong
@@ -28608,10 +28608,10 @@
 超期服役=chao qi fu yi
 长期斗争=chang qi dou zheng
 长清=chang qing
-朝乾夕惕=chao qian xi ti
+朝乾夕惕=zhao qian xi ti
 重启动=chong qi dong
 车圈=che quan
-藏青色=cang qing se
+藏青色=zang qing se
 存取臂=cun qu bi
 长期贷款=chang qi dai kuan
 长期债务=chang qi zhai wu
@@ -28859,16 +28859,16 @@
 枞树=cong shu
 乘势=cheng shi
 船身=chuan shen
-长势=chang shi
+长势=zhang shi
 乘胜前进=cheng sheng qian jin
 乘数=cheng shu
 差数=cha shu
 差事=cha shi
-差使=cha shi
+差使=chai shi
 传述=chuan shu
 传输器=chuan shu qi
 纯属偶然=chun shu ou ran
-充塞=chong sai
+充塞=chong se
 厕身其间=ce shen qi jian
 趁势落篷=chen shi luo peng
 尺水丈波=chi shui zhang bo
@@ -28938,7 +28938,7 @@
 程思远=cheng si yuan
 草食=cao shi
 苍术苷=cang shu gan
-苍术=cang shu
+苍术=cang zhu
 参数检验=can shu jian yan
 成数=cheng shu
 成熟酶=cheng shu mei
@@ -28986,7 +28986,7 @@
 陈思佳=chen si jia
 窗式空调=chuang shi kong diao
 藏私=cang si
-参商=can shang
+参商=shen shang
 朝山=chao shan
 尘刹=chen sha
 吃上=chi shang
@@ -28997,7 +28997,7 @@
 重拾=chong shi
 称手=cheng shou
 称述=cheng shu
-称身=cheng shen
+称身=chen shen
 称善=cheng shan
 称说=cheng shuo
 诚属=cheng shu
@@ -29087,7 +29087,7 @@
 炒勺=chao shao
 炒熟=chao shu
 采色=cai se
-长上=chang shang
+长上=zhang shang
 长山岛=chang shan dao
 长世=chang shi
 长生草=chang sheng cao
@@ -29164,7 +29164,7 @@
 嘲讪=chao shan
 厂税=chang shui
 澄沙=cheng sha
-醋酸纤维=cu suan qian wei
+醋酸纤维=cu suan xian wei
 禅思=chan si
 藏首露尾=cang shou lu wei
 藏书室=cang shu shi
@@ -29221,7 +29221,7 @@
 丑态百出=chou tai bai chu
 出头鸟=chu tou niao
 草体=cao ti
-出头露面=chu tou lu mian
+出头露面=chu tou lou mian
 长途运输=chang tu yun shu
 垂体=chui ti
 长途跋涉=chang tu ba she
@@ -29284,7 +29284,7 @@
 彻体力=che ti li
 穿通纤维=chuan tong qian wei
 长亭=chang ting
-重听=chong ting
+重听=zhong ting
 朝它=chao ta
 朝他=chao ta
 朝她=chao ta
@@ -29549,7 +29549,7 @@
 持续增长=chi xu zeng chang
 抽象地=chou xiang di
 称心=cheng xin
-称心如意=cheng xin ru yi
+称心如意=chen xin ru yi
 重新认识=chong xin ren shi
 乘虚=cheng xu
 重新排列=chong xin pai lie
@@ -29622,7 +29622,7 @@
 嘲笑地=chao xiao di
 长兴=chang xing
 慈溪=ci xi
-藏戏=cang xi
+藏戏=zang xi
 朝下=chao xia
 传习=chuan xi
 苍溪=cang xi
@@ -29765,7 +29765,7 @@
 闯下大祸=chuang xia da huo
 车削=che xiao
 嘲谑=chao xue
-藏香=cang xiang
+藏香=zang xiang
 车行道=che xing dao
 长靴=chang xue
 城乡差异=cheng xiang cha yi
@@ -29843,7 +29843,7 @@
 穿衣柜=chuan yi gui
 春蚓秋蛇=chun yin qiu she
 藏医=cang yi
-藏语=cang yu
+藏语=zang yu
 菜叶=cai ye
 参与者=can yu zhe
 成员国=cheng yuan guo
@@ -29852,7 +29852,7 @@
 猜疑地=cai yi di
 抽样调查=chou yang diao cha
 抽样检查=chou yang jian cha
-抽咽=chou yan
+抽咽=chou ye
 长言=chang yan
 策源地=ce yuan di
 长远打算=chang yuan da suan
@@ -29863,7 +29863,7 @@
 兹有=ci you
 曾有=ceng you
 差一点儿=cha yi dian er
-差役=cha yi
+差役=chai yi
 传艺=chuan yi
 从业人员=cong ye ren yuan
 彩衣娱亲=cai yi yu qin
@@ -29936,12 +29936,12 @@
 朝阳市=chao yang shi
 朝阳县=chao yang xian
 长垣县=chang yuan xian
-枞阳县=cong yang xian
+枞阳县=zong yang xian
 抽芽=chou ya
 拆阅=chai yue
 长音=chang yin
 长幼=chang you
-重音=chong yin
+重音=zhong yin
 差异基因=cha yi ji yin
 侧翼区=ce yi qu
 侧翼序列=ce yi xu lie
@@ -30012,7 +30012,7 @@
 吃盐=chi yan
 成衣厂=cheng yi chang
 抽烟室=chou yan shi
-长幼有序=chang you you xu
+长幼有序=zhang you you xu
 长音程=chang yin cheng
 长音阶=chang yin jie
 长揖=chang yi
@@ -30206,7 +30206,7 @@
 穿着打扮=chuan zhe da ban
 穿着者=chuan zhe zhe
 错综=cuo zong
-掺杂=can za
+掺杂=chan za
 撤职查办=che zhi cha ban
 撮子=cuo zi
 斥责地=chi ze di
@@ -30232,7 +30232,7 @@
 长枕大被=chang zhen da bei
 吃着不尽=chi zhe bu jin
 尺泽之鲵=chi ze zhi ni
-沉着=chen zhe
+沉着=chen zhuo
 辞职报告=ci zhi bao gao
 常抓不懈=chang zhua bu xie
 重振朝纲=chong zhen chao gang
@@ -30272,7 +30272,7 @@
 踩着=cai zhe
 抽壮丁=chou zhuang ding
 成总儿=cheng zong er
-唱主角=chang zhu jiao
+唱主角=chang zhu jue
 参展商=can zhan shang
 吹奏乐=chui zou le
 朝钟暮鼓=chao zhong mu gu
@@ -30302,7 +30302,7 @@
 长醉=chang zui
 称之=cheng zhi
 称做=cheng zuo
-仓卒=cang zu
+仓卒=cang cu
 长在=chang zai
 查资料=cha zi liao
 辞之不能=ci zhi bu neng
@@ -30336,14 +30336,14 @@
 长正中=chang zheng zhong
 长着=chang zhe
 瞅着=chou zhe
-重子=chong zi
+重子=zhong zi
 村宅=cun zhai
 吹着=chui zhe
 吃罪=chi zui
 吃子=chi zi
 抽着=chou zhe
 拆帐=chai zhang
-曾祖母=ceng zu mu
+曾祖母=zeng zu mu
 仇者快=chou zhe kuai
 传之其人=chuan zhi qi ren
 差之千里=cha zhi qian li
@@ -30408,7 +30408,7 @@
 插着=cha zhe
 敞着=chang zhe
 曾子=ceng zi
-曾祖父=ceng zu fu
+曾祖父=zeng zu fu
 朝左边=chao zuo bian
 朝宗=chao zong
 趁早行动=chen zao xing dong
@@ -30431,7 +30431,7 @@
 禅杖=chan zhang
 藏住=cang zhu
 藏址信息=cang zhi xin xi
-藏族人=cang zu ren
+藏族人=zang zu ren
 藏诸名山=cang zhu ming shan
 虫蛭=chong zhi
 搀杂着=chan za zhe
@@ -30626,7 +30626,7 @@
 东南西北=dong nan xi bei
 东欧国家=dong ou guo jia
 大脑炎=da nao yan
-对牛弹琴=dui niu dan qin
+对牛弹琴=dui niu tan qin
 大娘=da niang
 大鲵=da ni
 大肉=da rou
@@ -30695,14 +30695,14 @@
 地梨=di li
 地力=di li
 地栗=di li
-雕栏玉砌=diao lan yu qie
+雕栏玉砌=diao lan yu qi
 舵轮=duo lun
 堆泥=dui ni
 斗南一人=dou nan yi ren
 动如参商=dong ru can shang
 大儒=da ru
 怛然失色=da ran shi se
-督率=du lv
+督率=du shuai
 冬奥会=dong ao hui
 大热天=da re tian
 地热=di re
@@ -30723,7 +30723,7 @@
 电路系统=dian lu xi tong
 大安=da an
 都安=dou an
-东阿=dong a
+东阿=dong e
 东南角=dong nan jiao
 第六届=di liu jie
 大热已去=da re yi qu
@@ -30739,7 +30739,7 @@
 得荣县=de rong xian
 大荔县=da li xian
 大宁县=da ning xian
-东阿县=dong a xian
+东阿县=dong e xian
 德令哈=de ling ha
 堆龙德庆=dui long de qing
 丹棱=dan leng
@@ -30756,7 +30756,7 @@
 胆南星=dan nan xing
 胆绿蛋白=dan lv dan bai
 地龙=di long
-都灵=dou ling
+都灵=du ling
 到那时=dao na shi
 电融合=dian rong he
 电流密度=dian liu mi du
@@ -30818,7 +30818,7 @@
 档案夹=dang an jia
 调人=diao ren
 地雷震=di lei zhen
-都兰县=dou lan xian
+都兰县=du lan xian
 单耳听觉=dan er ting jue
 大脑皮质=da nao pi zhi
 带儿=dai er
@@ -30984,7 +30984,7 @@
 东南面=dong nan mian
 东南区=dong nan qu
 东南边=dong nan bian
-的黎波里=de li bo li
+的黎波里=di li bo li
 度了=du le
 度人=du ren
 待了=dai le
@@ -31244,7 +31244,7 @@
 大笔一挥=da bi yi hui
 都鄙有章=dou bi you zhang
 单边制裁=dan bian zhi cai
-都柏林=dou bai lin
+都柏林=du bo lin
 弹拔乐器=dan ba le qi
 地板条=di ban tiao
 地堡=di bao
@@ -31255,7 +31255,7 @@
 大别山=da bie shan
 大白=da bai
 大半个=da ban ge
-代部长=dai bu chang
+代部长=dai bu zhang
 大班=da ban
 大半辈子=da ban bei zi
 单边=dan bian
@@ -31306,10 +31306,10 @@
 吊臂=diao bi
 调包=diao bao
 电冰柜=dian bing gui
-短不了=duan bu le
+短不了=duan bu liao
 对比色=dui bi se
 杜比系统=du bi xi tong
-弹拨乐器=dan bo le qi
+弹拨乐器=tan bo yue qi
 道不同=dao bu tong
 大杯=da bei
 丁苯橡胶=ding ben xiang jiao
@@ -31419,7 +31419,7 @@
 大鸨=da bao
 地标=di biao
 单被=dan bei
-弹拨=dan bo
+弹拨=tan bo
 搭便=da bian
 刀把儿=dao ba er
 大白话=da bai hua
@@ -31493,7 +31493,7 @@
 单程=dan cheng
 倒车=dao che
 地磁=di ci
-打颤=da chan
+打颤=da zhan
 躲藏=duo cang
 大吵大闹=da chao da nao
 待查=dai cha
@@ -31514,12 +31514,12 @@
 大醇小疵=da chun xiao ci
 调查取证=diao cha qu zheng
 东城区=dong cheng qu
-对称=dui cheng
+对称=dui chen
 大厂=da chang
 大臣=da chen
 大草原=da cao yuan
 大吃一惊=da chi yi jing
-大处着眼=da chu zhe yan
+大处着眼=da chu zhuo yan
 大虫=da chong
 大肠=da chang
 大车=da che
@@ -31560,11 +31560,11 @@
 打禅=da chan
 冬虫夏草=dong chong xia cao
 东藏西躲=dong cang xi duo
-当差=dang cha
+当差=dang chai
 倒茬=dao cha
 答茬=da cha
 雕虫篆刻=diao chong zhuan ke
-都城=dou cheng
+都城=du cheng
 舵舱=duo cang
 堆彻=dui che
 胆颤心惊=dan chan xin jing
@@ -31627,10 +31627,10 @@
 倒车镜=dao che jing
 大仓=da cang
 但重码多=dan chong ma duo
-大藏=da cang
+大藏=da zang
 大慈=da ci
 遁藏=dun cang
-店长=dian chang
+店长=dian zhang
 大柴旦镇=da chai dan zhen
 导出分数=dao chu fen shu
 低常儿童=di chang er tong
@@ -31654,7 +31654,7 @@
 地磁场=di ci chang
 单程距离=dan cheng ju li
 电磁刹车=dian ci sha che
-对称性=dui cheng xing
+对称性=dui chen xing
 对称格=dui cheng ge
 等差数列=deng cha shu lie
 对称张量=dui cheng zhang liang
@@ -31691,7 +31691,7 @@
 大词典=da ci dian
 大钞=da chao
 大肠菌=da chang jun
-大藏经=da cang jing
+大藏经=da zang jing
 代查=dai cha
 打赤脚=da chi jiao
 打持着=da chi zhe
@@ -31720,7 +31720,7 @@
 都出=dou chu
 都出去=dou chu qu
 都出来=dou chu lai
-都察院=dou cha yuan
+都察院=du cha yuan
 单车比赛=dan che bi sai
 单车竞赛=dan che jing sai
 单纯化=dan chun hua
@@ -31739,9 +31739,9 @@
 道藏=dao cang
 电车站=dian che zhan
 电传视讯=dian chuan shi xun
-嫡长子=di chang zi
+嫡长子=di zhang zi
 对称中心=dui cheng zhong xin
-对称轴=dui cheng zhou
+对称轴=dui chen zhou
 对错不分=dui cuo bu fen
 递传=di chuan
 弹出去=dan chu qu
@@ -31908,7 +31908,7 @@
 大锻=da duan
 大抵=da di
 当地政府=dang di zheng fu
-定都=ding dou
+定都=ding du
 独得=du de
 多得=duo de
 多得多=duo de duo
@@ -31939,7 +31939,7 @@
 胆大心小=dan da xin xiao
 颠倒乾坤=dian dao qian kun
 鼎铛玉石=ding dang yu shi
-度德量力=du de liang li
+度德量力=duo de liang li
 大地构造=da di gou zao
 大堤=da di
 大大超越=da da chao yue
@@ -31965,7 +31965,7 @@
 代代相传=dai dai xiang chuan
 鼎铛有耳=ding dang you er
 大跌眼镜=da die yan jing
-都督=dou du
+都督=du du
 蹲地=dun di
 动的心魄=dong de xin po
 端的正士=duan de zheng shi
@@ -31974,7 +31974,7 @@
 大肚婆=da du po
 当地人=dang di ren
 得的心=de de xin
-大队长=da dui chang
+大队长=da dui zhang
 地对地=di dui di
 颠倒反转=dian dao fan zhuan
 党的=dang de
@@ -31988,7 +31988,7 @@
 党的性质=dang de xing zhi
 滴定率=di ding lv
 导弹基地=dao dan ji di
-大都市=da dou shi
+大都市=da du shi
 大打=da da
 调度员=diao du yuan
 地动=di dong
@@ -32169,7 +32169,7 @@
 淡淡无味=dan dan wu wei
 都到=dou dao
 都倒=dou dao
-都督府=dou du fu
+都督府=du du fu
 钓得=diao de
 顶多会=ding duo hui
 喋喋=die die
@@ -32239,7 +32239,7 @@
 骀荡=dai dang
 丁冬=ding dong
 地丁=di ding
-帝都=di dou
+帝都=di du
 陡度=dou du
 丁点儿=ding dian er
 大刀会=da dao hui
@@ -32422,7 +32422,7 @@
 丹凤朝阳=dan feng chao yang
 地方风味=di fang feng wei
 敦风历俗=dun feng li su
-大腹便便=da fu bian bian
+大腹便便=da fu pian pian
 大副=da fu
 地方势力=di fang shi li
 地府=di fu
@@ -32534,7 +32534,7 @@
 道亨银行=dao heng yin xing
 丁海峰=ding hai feng
 多核=duo he
-弹回=dan hui
+弹回=tan hui
 读法=du fa
 调合=diao he
 大发电者=da fa dian zhe
@@ -32566,7 +32566,7 @@
 大花脸=da hua lian
 大黄鱼=da huang yu
 大后年=da hou nian
-弹簧门=dan huang men
+弹簧门=tan huang men
 东海广场=dong hai guang chang
 大费周章=da fei zhou zhang
 大好局面=da hao ju mian
@@ -32682,7 +32682,7 @@
 弹痕累累=dan hen lei lei
 弹簧床=dan huang chuang
 弹簧椅=dan huang yi
-弹簧钢=dan huang gang
+弹簧钢=tan huang gang
 弹簧锁=dan huang suo
 调合漆=diao he qi
 调回去=diao hui qu
@@ -33076,7 +33076,7 @@
 调解人=diao jie ren
 调解者=diao jie zhe
 度假者=du jia zhe
-调节器=diao jie qi
+调节器=tiao jie qi
 弹尽援绝=dan jin yuan jue
 东箭南金=dong jian nan jin
 洞见症结=dong jian zheng jie
@@ -33100,7 +33100,7 @@
 镀角=du jiao
 得济=de ji
 但见=dan jian
-旦角=dan jiao
+旦角=dan jue
 堆金如玉=dui jin ru yu
 大轿=da jiao
 当今社会=dang jin she hui
@@ -33115,7 +33115,7 @@
 当家作主=dang jia zuo zhu
 大劫案=da jie an
 当家人=dang jia ren
-都江堰=dou jiang yan
+都江堰=du jiang yan
 调解纠纷=diao jie jiu fen
 调济=diao ji
 堆集=dui ji
@@ -33129,7 +33129,7 @@
 单脚跳=dan jiao tiao
 单脚站立=dan jiao zhan li
 等距的=deng ju de
-都江堰市=dou jiang yan shi
+都江堰市=du jiang yan shi
 大巨=da ju
 大蓟=da ji
 大劫=da jie
@@ -33163,7 +33163,7 @@
 递价=di jia
 大家愿=da jia yuan
 大家来找=da jia lai zhao
-打击乐器=da ji le qi
+打击乐器=da ji yue qi
 大军鼓=da jun gu
 地极=di ji
 丁嘉丽=ding jia li
@@ -33209,10 +33209,10 @@
 叠加速度=die jia su du
 递减系数=di jian xi shu
 丁腈橡胶=ding jing xiang jiao
-调节剂=diao jie ji
+调节剂=tiao jie ji
 底集=di ji
 对角优势=dui jiao you shi
-调焦=diao jiao
+调焦=tiao jiao
 点角=dian jiao
 动脚=dong jiao
 都江=dou jiang
@@ -33304,8 +33304,8 @@
 对句=dui ju
 端居=duan ju
 调近=diao jin
-调酒=diao jiu
-调酒师=diao jiu shi
+调酒=tiao jiu
+调酒师=tiao jiu shi
 调进去=diao jin qu
 调进来=diao jin lai
 调解法=diao jie fa
@@ -33512,7 +33512,7 @@
 动脉硬化=dong mai ying hua
 大帽子=da mao zi
 调门=diao men
-大模大样=da mo da yang
+大模大样=da mu da yang
 大梦初醒=da meng chu xing
 大民主=da min zhu
 大谬不然=da miu bu ran
@@ -33695,7 +33695,7 @@
 调皮捣蛋=diao pi dao dan
 调皮捣乱=diao pi dao luan
 得票=de piao
-大埔=da pu
+大埔=da bu
 大牌=da pai
 单凭=dan ping
 大披巾=da pi jin
@@ -33816,7 +33816,11 @@
 大前天=da qian tian
 大气学=da qi xue
 定期集市=ding qi ji shi
-的确=de que
+的确=di que
+的确切=de que qie
+的确认=de que ren
+的确立=de que li
+的确诊=de que zhen
 丁醛=ding quan
 丁炔=ding que
 短期内=duan qi nei
@@ -33825,7 +33829,7 @@
 短期计划=duan qi ji hua
 刀鞘=dao qiao
 嫡亲=di qin
-大气磅礴=da qi bang bo
+大气磅礴=da qi pang bo
 多歧亡羊=duo qi wang yang
 大趋势=da qu shi
 大气现象=da qi xian xiang
@@ -33836,7 +33840,7 @@
 对齐图标=dui qi tu biao
 地契=di qi
 地权=di quan
-堆砌=dui qie
+堆砌=dui qi
 冬裘夏葛=dong qiu xia ge
 都去=dou qu
 对敲转帐=dui qiao zhuan zhang
@@ -33882,7 +33886,7 @@
 雕漆=diao qi
 调迁=diao qian
 大群体=da qun ti
-的确良=de que liang
+的确良=di que liang
 地球表面=di qiu biao mian
 地球表层=di qiu biao ceng
 大气圈=da qi quan
@@ -33932,7 +33936,7 @@
 定期存款=ding qi cun kuan
 东区人=dong qu ren
 东瞧西瞧=dong qiao xi qiao
-的确如此=de que ru ci
+的确如此=di que ru ci
 的确是=de que shi
 的确会=de que hui
 订期=ding qi
@@ -34155,7 +34159,7 @@
 读书三余=du shu san yu
 大圣=da sheng
 顿首=dun shou
-堵塞=du sai
+堵塞=du se
 独食=du shi
 当世无双=dang shi wu shuang
 叠石为山=die shi wei shan
@@ -34166,9 +34170,9 @@
 读书种子=du shu zhong zi
 电视塔=dian shi ta
 调三窝四=diao san wo si
-调唆=diao suo
-调摄=diao she
-调色=diao se
+调唆=tiao suo
+调摄=tiao she
+调色=tiao se
 大使夫人=da shi fu ren
 胆识过人=dan shi guo ren
 地市=di shi
@@ -34184,7 +34188,7 @@
 代省长=dai sheng chang
 电视教育=dian shi jiao yu
 诞生地=dan sheng di
-调适=diao shi
+调适=tiao shi
 读书无用=du shu wu yong
 代市长=dai shi chang
 调升=diao sheng
@@ -34228,7 +34232,7 @@
 单身情歌=dan shen qing ge
 的事=de shi
 的是=de shi
-都市=dou shi
+都市=du shi
 大声的=da sheng de
 地税局=di shui ju
 单身公寓=dan shen gong yu
@@ -34243,7 +34247,7 @@
 当身=dang shen
 大蛇雉=da she zhi
 大蛇=da she
-大栅栏=da shan lan
+大栅栏=da zha lan
 对数定律=dui shu ding lv
 地生态学=di sheng tai xue
 都市集聚=dou shi ji ju
@@ -34272,7 +34276,9 @@
 带石针=dai shi zhen
 顿生=dun sheng
 刀身=dao shen
-的士=de shi
+的士=di shi
+的士兵=de shi bing
+的士气=de shi qi
 得顺=de shun
 赌数=du shu
 嗒丧=da sang
@@ -34348,7 +34354,7 @@
 都上去=dou shang qu
 都上来=dou shang lai
 都市人口=dou shi ren kou
-都市化=dou shi hua
+都市化=du shi hua
 都市计画=dou shi ji hua
 都市计划=dou shi ji hua
 都市病=dou shi bing
@@ -34386,7 +34392,7 @@
 调上来=diao shang lai
 调色盘=diao se pan
 调使=diao shi
-调速器=diao su qi
+调速器=tiao su qi
 调嗓子=diao sang zi
 导数=dao shu
 独身生活=du shen sheng huo
@@ -34474,7 +34480,7 @@
 丁酮=ding tong
 单蹄=dan ti
 低头不语=di tou bu yu
-调停人=diao ting ren
+调停人=tiao ting ren
 大天白日=da tian bai ri
 刁天决地=diao tian jue di
 断头将军=duan tou jiang jun
@@ -34518,7 +34524,7 @@
 大提=da ti
 地探=di tan
 多提=duo ti
-澹台=dan tai
+澹台=tan tai
 弹腿=dan tui
 读图=du tu
 大唐电讯=da tang dian xun
@@ -34593,7 +34599,7 @@
 底土=di tu
 订条约=ding tiao yue
 带团参加=dai tuan can jia
-都统=dou tong
+都统=du tong
 顶塔=ding ta
 单醣=dan tang
 短途旅行=duan tu lv xing
@@ -34624,7 +34630,7 @@
 对我来说=dui wo lai shuo
 丁烷=ding wan
 大无畏=da wu wei
-大宛=da wan
+大宛=da yuan
 地位=di wei
 都未=dou wei
 都为=dou wei
@@ -34658,7 +34664,7 @@
 大为激动=da wei ji dong
 单位预算=dan wei yu suan
 弹丸=dan wan
-调温=diao wen
+调温=tiao wen
 调味汁=diao wei zhi
 大为惊异=da wei jing yi
 丁文琪=ding wen qi
@@ -34760,7 +34766,7 @@
 对味儿=dui wei er
 多文种=duo wen zhong
 低纬度=di wei du
-动物纤维=dong wu qian wei
+动物纤维=dong wu xian wei
 大学=da xue
 电信局=dian xin ju
 电信=dian xin
@@ -34859,7 +34865,7 @@
 地心引力=di xin yin li
 单行线=dan xing xian
 对心思=dui xin si
-调休=diao xiu
+调休=tiao xiu
 独行其是=du xing qi shi
 单姓=dan xing
 大相庭径=da xiang ting jing
@@ -34875,7 +34881,7 @@
 大修理=da xiu li
 典型调查=dian xing diao cha
 典型的=dian xing de
-恫吓=dong xia
+恫吓=dong he
 丁烯=ding xi
 丁香花=ding xiang hua
 答谢宴会=da xie yan hui
@@ -34892,7 +34898,7 @@
 顿学累功=dun xue lei gong
 大旋涡=da xuan wo
 大厦将颠=da xia jiang dian
-大厦将倾=da xia jiang qing
+大厦将倾=da sha jiang qing
 大雄宝殿=da xiong bao dian
 独行其要=du xing qi yao
 得闲=de xian
@@ -34918,7 +34924,7 @@
 大小便=da xiao bian
 单循环赛=dan xun huan sai
 单行本=dan xing ben
-单县=dan xian
+单县=shan xian
 地陷=di xian
 冬行春令=dong xing chun ling
 读写访问=du xie fang wen
@@ -34985,7 +34991,7 @@
 动线地图=dong xian di tu
 地形模型=di xing mo xing
 地形匹配=di xing pi pei
-调相=diao xiang
+调相=tiao xiang
 调相器=diao xiang qi
 单向性=dan xiang xing
 等效网络=deng xiao wang luo
@@ -35016,7 +35022,7 @@
 单项样条=dan xiang yang tiao
 弹性力=dan xing li
 等效力系=deng xiao li xi
-弹性体=dan xing ti
+弹性体=tan xing ti
 倒象棱镜=dao xiang leng jing
 洞斜面=dong xie mian
 丁香油酚=ding xiang you fen
@@ -35083,7 +35089,7 @@
 地下开采=di xia kai cai
 地下道=di xia dao
 地心吸力=di xin xi li
-地窨子=di xun zi
+地窨子=di yin zi
 多行=duo xing
 多行不义=duo xing bu yi
 呆笑=dai xiao
@@ -35157,7 +35163,7 @@
 逗笑儿=dou xiao er
 斗心眼儿=dou xin yan er
 定向培育=ding xiang pei yu
-弹性模量=dan xing mo liang
+弹性模量=tan xing mo liang
 单相接地=dan xiang jie di
 单小山=dan xiao shan
 地下婴儿=di xia ying er
@@ -35269,7 +35275,7 @@
 大跃进=da yue jin
 大有好转=da you hao zhuan
 大有益处=da you yi chu
-大有裨益=da you pi yi
+大有裨益=da you bi yi
 调研材料=diao yan cai liao
 第一季度=di yi ji du
 得意非凡=de yi fei fan
@@ -35330,8 +35336,8 @@
 大运河=da yun he
 大用=da yong
 大洋彼岸=da yang bi an
-电熨斗=dian yu dou
-都匀=dou yun
+电熨斗=dian yun dou
+都匀=du yun
 电影演员=dian ying yan yuan
 大邑=da yi
 地迎=di ying
@@ -35342,7 +35348,7 @@
 调音器=diao yin qi
 大冶县=da ye xian
 大姚县=da yao xian
-都匀市=dou yun shi
+都匀市=du yun shi
 大邑县=da yi xian
 大庸市=da yong shi
 大姚=da yao
@@ -35362,7 +35368,7 @@
 单元性=dan yuan xing
 单一培养=dan yi pei yang
 单月=dan yue
-单于=dan yu
+单于=chan yu
 单音=dan yin
 稻芽=dao ya
 等一会=deng yi hui
@@ -35509,7 +35515,7 @@
 敌友不分=di you bu fen
 诞育=dan yu
 调冶=diao ye
-调音师=diao yin shi
+调音师=tiao yin shi
 调移=diao yi
 调远=diao yuan
 调压=diao ya
@@ -35673,7 +35679,7 @@
 调嘴学舌=diao zui xue she
 多咱=duo zan
 掸子=dan zi
-丢卒保车=diu zu bao che
+丢卒保车=diu zu bao ju
 敌占区=di zhan qu
 单质=dan zhi
 单足=dan zu
@@ -35682,7 +35688,7 @@
 读者来信=du zhe lai xin
 底子薄=di zi bo
 调整器=diao zheng qi
-调制器=diao zhi qi
+调制器=tiao zhi qi
 调制能力=diao zhi neng li
 调正校准=diao zheng xiao zhun
 调整者=diao zheng zhe
@@ -35730,10 +35736,10 @@
 跌足=die zu
 倒折=dao zhe
 蹲着=dun zhe
-点着=dian zhe
+点着=dian zhao
 电子厂=dian zi chang
 调整布局=diao zheng bu ju
-弹指=dan zhi
+弹指=tan zhi
 弹筝=dan zheng
 调资=diao zi
 地质局=di zhi ju
@@ -36003,7 +36009,7 @@
 打转儿=da zhuan er
 大专学校=da zhuan xue xiao
 大致说来=da zhi shuo lai
-电子音乐=dian zi yin le
+电子音乐=dian zi yin yue
 淡妆浓抹=dan zhuang nong mo
 大子=da zi
 大治村=da zhi cun
@@ -36181,10 +36187,10 @@
 发案单位=fa an dan wei
 法律宣传=fa lv xuan chuan
 罚了不打=fa le bu da
-发人深省=fa ren shen sheng
+发人深省=fa ren shen xing
 福利厂=fu li chang
 寒露=han lu
-返老还童=fan lao hai tong
+返老还童=fan lao huan tong
 后脑勺=hou nao shao
 核仁=he ren
 繁难=fan nan
@@ -36256,8 +36262,8 @@
 滑溜=hua liu
 湖蓝=hu lan
 合理安排=he li an pai
-还礼=hai li
-蛤蜊=ha li
+还礼=huan li
+蛤蜊=ge li
 花露=hua lu
 豁朗=huo lang
 和乐=he le
@@ -36288,8 +36294,8 @@
 浑然无知=hun ran wu zhi
 化若偃草=hua ruo yan cao
 凡尔丁=fan er ding
-华尔兹=hua er ci
-胡萝卜=hu luo bu
+华尔兹=hua er zi
+胡萝卜=hu luo bo
 惠灵顿=hui ling dun
 货郎鼓=huo lang gu
 坏男孩=huai nan hai
@@ -36332,7 +36338,7 @@
 霍林郭勒=huo lin guo le
 丰南=feng nan
 衡南=heng nan
-胡萝卜素=hu luo bu su
+胡萝卜素=hu luo bo su
 非洛地平=fei luo di ping
 副染色质=fu ran se zhi
 副染色体=fu ran se ti
@@ -36443,7 +36449,7 @@
 划了=hua le
 毁了=hui le
 罚了=fa le
-花呢=hua ne
+花呢=hua ni
 湖绿=hu lv
 翻了=fan le
 反了=fan le
@@ -36546,7 +36552,7 @@
 红痢=hong li
 红热=hong re
 红磷=hong lin
-红萝卜=hong luo bu
+红萝卜=hong luo bo
 红鸾星动=hong luan xing dong
 胡乐=hu le
 胡萝卜汁=hu luo bu zhi
@@ -36715,7 +36721,7 @@
 分布区=fen bu qu
 会被=hui bei
 红布=hong bu
-黄柏=huang bai
+黄柏=huang bo
 虎贲=hu ben
 核爆炸=he bao zha
 划拨=hua bo
@@ -36784,7 +36790,7 @@
 灰白色=hui bai se
 恨不能=hen bu neng
 火暴=huo bao
-犯不着=fan bu zhe
+犯不着=fan bu zhao
 返波管=fan bo guan
 挥臂=hui bi
 分不开=fen bu kai
@@ -36853,7 +36859,7 @@
 汇报会=hui bao hui
 滑冰者=hua bing zhe
 互不相让=hu bu xiang rang
-黄陂=huang bei
+黄陂=huang pi
 风不=feng bu
 滑不唧溜=hua bu ji liu
 灰不溜丢=hui bu liu diu
@@ -37130,8 +37136,8 @@
 发出臭味=fa chu chou wei
 火车热轴=huo che re zhou
 复仇主义=fu chou zhu yi
-疯长=feng chang
-合成纤维=he cheng qian wei
+疯长=feng zhang
+合成纤维=he cheng xian wei
 侯车=hou che
 合成物=he cheng wu
 合成机=he cheng ji
@@ -37159,7 +37165,7 @@
 核磁共振=he ci gong zhen
 和畅=he chang
 槐蚕=huai can
-寒伧=han cang
+寒伧=han chen
 回春之术=hui chun zhi shu
 寒颤=han chan
 飞车党=fei che dang
@@ -37169,7 +37175,7 @@
 副处长=fu chu chang
 滑槽=hua cao
 火车票=huo che piao
-珲春=hui chun
+珲春=hun chun
 合成氨=he cheng an
 合成作用=he cheng zuo yong
 红醋栗=hong cu li
@@ -37209,13 +37215,13 @@
 合川=he chuan
 会昌=hui chang
 黑吃黑=hei chi hei
-珲春市=hui chun shi
+珲春市=hun chun shi
 火车车厢=huo che che xiang
 冯春哲=feng chun zhe
 侯长荣=hou chang rong
 冯淬帆=feng cui fan
 冯粹帆=feng cui fan
-封禅=feng chan
+封禅=feng shan
 环伺=huan ci
 汉传=han chuan
 禾虫=he chong
@@ -37252,7 +37258,7 @@
 分长=fen chang
 分词构句=fen ci gou ju
 反侧=fan ce
-夫差=fu cha
+夫差=fu chai
 方寸地=fang cun di
 方寸无主=fang cun wu zhu
 火车时刻=huo che shi ke
@@ -37465,7 +37471,7 @@
 河堤=he di
 活动家=huo dong jia
 函大=han da
-非得=fei de
+非得=fei dei
 寒冬腊月=han dong la yue
 忽地=hu di
 风度翩翩=feng du pian pian
@@ -37497,7 +37503,7 @@
 泛读=fan du
 釜底游鱼=fu di you yu
 好歹不分=hao dai bu fen
-黄疸=huang da
+黄疸=huang dan
 荒诞派=huang dan pai
 获得胜利=huo de sheng li
 非党员=fei dang yuan
@@ -37508,7 +37514,7 @@
 厚的=hou de
 划地为牢=hua di wei lao
 法定期限=fa ding qi xian
-回弹=hui dan
+回弹=hui tan
 发达地区=fa da di qu
 发呆地=fa dai di
 火电厂=huo dian chang
@@ -37577,7 +37583,7 @@
 昏定晨省=hun ding chen sheng
 妇代会=fu dai hui
 海底隧道=hai di sui dao
-丰都=feng dou
+丰都=feng du
 会地=hui di
 核打出=he da chu
 发动机盖=fa dong ji gai
@@ -37586,7 +37592,7 @@
 梵地冈=fan di gang
 会东县=hui dong xian
 黄岛区=huang dao qu
-花都=hua dou
+花都=hua du
 会东=hui dong
 划掉=hua diao
 获得性状=huo de xing zhuang
@@ -37619,7 +37625,7 @@
 方得=fang de
 海顿=hai dun
 复调音乐=fu diao yin le
-犯得着=fan de zhe
+犯得着=fan de zhao
 佛诞=fo dan
 黑的=hei de
 还得=hai de
@@ -37894,7 +37900,7 @@
 浣涤=huan di
 拂动=fu dong
 徽调=hui diao
-华达呢=hua da ne
+华达呢=hua da ni
 发大水=fa da shui
 犯得上=fan de shang
 红点颏=hong dian ke
@@ -38056,7 +38062,7 @@
 黄褐色=huang he se
 划分界线=hua fen jie xian
 防滑=fang hua
-奉还=feng hai
+奉还=feng huan
 非法行为=fei fa xing wei
 合法财产=he fa cai chan
 纷繁复杂=fen fan fu za
@@ -38066,7 +38072,7 @@
 飞红=fei hong
 富富有余=fu fu you yu
 寒号鸟=han hao niao
-返还=fan hai
+返还=fan huan
 反复强调=fan fu qiang diao
 挥发度计=hui fa du ji
 核反应堆=he fan ying dui
@@ -38082,7 +38088,7 @@
 好好儿=hao hao er
 妇会=fu hui
 化肥厂=hua fei chang
-仿佛=fang fo
+仿佛=fang fu
 忿忿不平=fen fen bu ping
 会后=hui hou
 佛法=fo fa
@@ -38163,7 +38169,7 @@
 禾花雀=he hua que
 互换行=hu huan xing
 副会长=fu hui chang
-还魂=hai hun
+还魂=huan hun
 哗哗=hua hua
 哈哈地笑=ha ha di xiao
 还回=hai hui
@@ -38541,7 +38547,7 @@
 化硅=hua gui
 红汞=hong gong
 讣告作者=fu gao zuo zhe
-反躬自省=fan gong zi sheng
+反躬自省=fan gong zi xing
 户告人晓=hu gao ren xiao
 妇姑勃溪=fu gu bo xi
 风光不在=feng guang bu zai
@@ -38565,7 +38571,7 @@
 壶盖=hu gai
 回国探亲=hui guo tan qin
 红杠=hong gang
-鸿鹄=hong gu
+鸿鹄=hong hu
 鸿鹄之志=hong gu zhi zhi
 户给人足=hu gei ren zu
 海关检查=hai guan jian cha
@@ -38626,7 +38632,7 @@
 合格者=he ge zhe
 合盖=he gai
 合购=he gou
-回纥=hui ge
+回纥=hui he
 回纥兵=hui ge bing
 回纥军=hui ge jun
 佛光=fo guang
@@ -38866,7 +38872,7 @@
 毁家纾难=hui jia shu nan
 法家=fa jia
 番椒=fan jiao
-反诘=fan ji
+反诘=fan jie
 翻卷=fan juan
 返家=fan jia
 繁剧纷扰=fan ju fen rao
@@ -38889,7 +38895,7 @@
 厚积薄发=hou ji bo fa
 还家=hai jia
 后劲不足=hou jin bu zu
-蛤蚧=ha jie
+蛤蚧=ge jie
 环境恶劣=huan jing e lie
 划奖=hua jiang
 划界=hua jie
@@ -38904,8 +38910,8 @@
 副局长=fu ju chang
 火箭炮=huo jian pao
 封建制度=feng jian zhi du
-还击=hai ji
-还价=hai jia
+还击=huan ji
+还价=huan jia
 否决者=fou jue zhe
 海军基地=hai jun ji di
 海军上将=hai jun shang jiang
@@ -39099,7 +39105,7 @@
 会叫=hui jiao
 会计分录=hui ji fen lu
 会计年度=hui ji nian du
-会计系=hui ji xi
+会计系=kuai ji xi
 会计核算=hui ji he suan
 会计部=hui ji bu
 会计报表=hui ji bao biao
@@ -39306,7 +39312,7 @@
 反目成仇=fan mu cheng chou
 服冕乘轩=fu mian cheng xuan
 反面角色=fan mian jiao se
-罚没=fa mei
+罚没=fa mo
 繁忙时节=fan mang shi jie
 反目无情=fan mu wu qing
 反面无情=fan mian wu qing
@@ -39446,7 +39452,7 @@
 黄埔江=huang pu jiang
 火炮=huo pao
 反派人物=fan pai ren wu
-复辟=fu pi
+复辟=fu bi
 和平部队=he ping bu dui
 和平建议=he ping jian yi
 和平解决=he ping jie jue
@@ -39487,7 +39493,7 @@
 佛坪县=fo ping xian
 和平县=he ping xian
 佛坪=fo ping
-厚朴=hou pu
+厚朴=hou po
 核配=he pei
 分批提取=fen pi ti qu
 分批抽提=fen pi chou ti
@@ -39645,14 +39651,14 @@
 虹桥机场=hong qiao ji chang
 呵气=he qi
 呵欠=he qian
-含情脉脉=han qing mai mai
+含情脉脉=han qing mo mo
 和气生财=he qi sheng cai
 何其相似=he qi xiang si
 好骑者堕=hao qi zhe duo
 航期=hang qi
 和气致祥=he qi zhi xiang
 害起时腋=hai qi shi ye
-还清=hai qing
+还清=huan qing
 环区=huan qu
 湖区=hu qu
 喉切开术=hou qie kai shu
@@ -39662,7 +39668,7 @@
 红铅笔画=hong qian bi hua
 黑漆皮鞋=hei qi pi xie
 分期偿付=fen qi chang fu
-花旗银行=hua qi yin xing
+花旗银行=hua qi yin hang
 后期合成=hou qi he cheng
 芬奇=fen qi
 肺纤维化=fei qian wei hua
@@ -39700,7 +39706,7 @@
 豪奇=hao qi
 滑橇=hua qiao
 分区赛=fen qu sai
-化纤厂=hua qian chang
+化纤厂=hua xian chang
 反犬旁儿=fan quan pang er
 反其道=fan qi dao
 夫妻俩=fu qi liang
@@ -40026,8 +40032,8 @@
 户数=hu shu
 活塞=huo sai
 河身=he shen
-还手=hai shou
-还俗=hai su
+还手=huan shou
+还俗=huan su
 何所不为=he suo bu wei
 红绳不足=hong sheng bu zu
 核算成本=he suan cheng ben
@@ -40037,7 +40043,7 @@
 浑身发抖=hun shen fa dou
 鹤算龟龄=he suan gui ling
 湖色=hu se
-浑身解数=hun shen jie shu
+浑身解数=hun shen xie shu
 横生节枝=heng sheng jie zhi
 黑色链条=hei se lian tiao
 核酸=he suan
@@ -40051,7 +40057,7 @@
 防身术=fang shen shu
 好色鬼=hao se gui
 换手率=huan shou lv
-护士长=hu shi chang
+护士长=hu shi zhang
 冯恃其众=feng shi qi zhong
 副省长=fu sheng chang
 副司令员=fu si ling yuan
@@ -40756,7 +40762,7 @@
 毫无作用=hao wu zuo yong
 凤尾菇=feng wei gu
 凤尾竹=feng wei zhu
-服务行业=fu wu xing ye
+服务行业=fu wu hang ye
 服务体系=fu wu ti xi
 副外长=fu wai chang
 副委员长=fu wei yuan chang
@@ -40830,7 +40836,7 @@
 凤尾松=feng wei song
 繁文=fan wen
 还我=hai wo
-还我河山=hai wo he shan
+还我河山=huan wo he shan
 还往=hai wang
 还无=hai wu
 后尾=hou wei
@@ -40952,14 +40958,14 @@
 飞行器=fei xing qi
 发信号=fa xin hao
 飞行技术=fei xing ji shu
-换行=huan xing
+换行=huan hang
 反向地=fan xiang di
 核心作用=he xin zuo yong
 横向联系=heng xiang lian xi
 和熙=he xi
-和稀泥=he xi ni
+和稀泥=huo xi ni
 航行者=hang xing zhe
-分行=fen xing
+分行=fen hang
 会下=hui xia
 分析员=fen xi yuan
 含蓄地=han xu di
@@ -41001,7 +41007,7 @@
 还席=hai xi
 好学不倦=hao xue bu juan
 核心部件=he xin bu jian
-还乡=hai xiang
+还乡=huan xiang
 虹吸=hong xi
 核心成员=he xin cheng yuan
 华夏儿女=hua xia er nv
@@ -41021,12 +41027,12 @@
 核心问题=he xin wen ti
 好行小惠=hao xing xiao hui
 横行乡里=heng xing xiang li
-化学纤维=hua xue qian wei
+化学纤维=hua xue xian wei
 方向舵=fang xiang duo
 发现了=fa xian le
 副校长=fu xiao chang
 滑翔机=hua xiang ji
-还乡团=hai xiang tuan
+还乡团=huan xiang tuan
 冯虚御风=feng xu yu feng
 副县长=fu xian chang
 互相合作=hu xiang he zuo
@@ -41034,7 +41040,7 @@
 滑雪者=hua xue zhe
 滑雪运动=hua xue yun dong
 虹吸管=hong xi guan
-呼吁书=hu xu shu
+呼吁书=hu yu shu
 滑县=hua xian
 和县=he xian
 副乡长=fu xiang chang
@@ -41356,7 +41362,7 @@
 犯有罪行=fan you zui xing
 反应堆=fan ying dui
 繁育=fan yu
-好逸恶劳=hao yi e lao
+好逸恶劳=hao yi wu lao
 婚姻大事=hun yin da shi
 好样儿的=hao yang er de
 会议厅=hui yi ting
@@ -41390,12 +41396,12 @@
 蜂涌而上=feng yong er shang
 风烟=feng yan
 副研究员=fu yan jiu yuan
-敷衍了事=fu yan le shi
+敷衍了事=fu yan liao shi
 罚一劝百=fa yi quan bai
 讽一劝百=feng yi quan bai
 服用甚俭=fu yong shen jian
 繁衍生息=fan yan sheng xi
-敷衍塞责=fu yan sai ze
+敷衍塞责=fu yan se ze
 敷衍搪塞=fu yan tang sai
 扶掖=fu ye
 拂意=fu yi
@@ -41436,9 +41442,9 @@
 花月之身=hua yue zhi shen
 会议主题=hui yi zhu ti
 活页夹=huo ye jia
-番禺=fan yu
+番禺=pan yu
 副院长=fu yuan chang
-还原剂=hai yuan ji
+还原剂=huan yuan ji
 和议=he yi
 华约=hua yue
 婚姻制度=hun yin zhi du
@@ -41454,7 +41460,7 @@
 扶余县=fu yu xian
 红原县=hong yuan xian
 合阳县=he yang xian
-番禺县=fan yu xian
+番禺县=pan yu xian
 扶余=fu yu
 红原=hong yuan
 合阳=he yang
@@ -41631,7 +41637,7 @@
 还咬=hai yao
 还原成=hai yuan cheng
 还原作用=hai yuan zuo yong
-还原法=hai yuan fa
+还原法=huan yuan fa
 还原染料=hai yuan ran liao
 还原熔炼=hai yuan rong lian
 还硬=hai ying
@@ -41645,8 +41651,8 @@
 坏运=huai yun
 欢迎晚会=huan ying wan hui
 浣衣=huan yi
-还原=hai yuan
-还愿=hai yuan
+还原=huan yuan
+还愿=huan yuan
 合叶=he ye
 红艳=hong yan
 佛牙=fo ya
@@ -41707,7 +41713,7 @@
 红字=hong zi
 费周折=fei zhou zhe
 合资=he zi
-还珠格格=hai zhu ge ge
+还珠格格=huan zhu ge ge
 挥着=hui zhe
 黄子佼=huang zi jiao
 合作者=he zuo zhe
@@ -41769,7 +41775,7 @@
 负重致远=fu zhong zhi yuan
 涸辙之鲋=he zhe zhi fu
 非洲国家=fei zhou guo jia
-附着=fu zhe
+附着=fu zhuo
 发展前景=fa zhan qian jing
 发展速度=fa zhan su du
 发展党员=fa zhan dang yuan
@@ -41827,8 +41833,8 @@
 发展壮大=fa zhan zhuang da
 父债子还=fu zhai zi hai
 还帐=hai zhang
-还嘴=hai zui
-还债=hai zhai
+还嘴=huan zui
+还债=huan zhai
 合作单位=he zuo dan wei
 夯筑=hang zhu
 合舟共济=he zhou gong ji
@@ -41897,7 +41903,7 @@
 合掌=he zhang
 会在=hui zai
 负增长=fu zeng chang
-附着物=fu zhe wu
+附着物=fu zhuo wu
 合租=he zu
 发展银行=fa zhan yin xing
 费者协会=fei zhe xie hui
@@ -41933,7 +41939,7 @@
 赋值等价=fu zhi deng jia
 非周期性=fei zhou qi xing
 反转温度=fan zhuan wen du
-附着力=fu zhe li
+附着力=fu zhuo li
 合作现象=he zuo xian xiang
 复折射率=fu zhe she lv
 辐照度=fu zhao du
@@ -42123,13 +42129,13 @@
 还真难=hai zhen nan
 还着=hai zhe
 还载=hai zai
-还账=hai zhang
+还账=huan zhang
 还织=hai zhi
 覆着=fu zhe
 坏主意=huai zhu yi
 圜凿方枘=huan zao fang rui
 复转=fu zhuan
-貉子=he zi
+貉子=hao zi
 豪宅=hao zhai
 分指数=fen zhi shu
 汗珠儿=han zhu er
@@ -42198,13 +42204,13 @@
 高利率=gao li lv
 甘露=gan lu
 工农联盟=gong nong lian meng
-龟裂=gui lie
+龟裂=jun lie
 故弄玄虚=gu nong xuan xu
 顾虑重重=gu lv chong chong
 公里数=gong li shu
 宫女=gong nv
 歌女=ge nv
-管乐器=guan le qi
+管乐器=guan yue qi
 固若金汤=gu ruo jin tang
 孤立无援=gu li wu yuan
 广罗人才=guang luo ren cai
@@ -42237,13 +42243,13 @@
 谷氨酸=gu an suan
 谷胺酰胺=gu an xian an
 给人以=gei ren yi
-高楼大厦=gao lou da xia
+高楼大厦=gao lou da sha
 广而言之=guang er yan zhi
 高尔基体=gao er ji ti
 高睨大谈=gao ni da tan
 龟龙片甲=gui long pian jia
 公安大学=gong an da xue
-公安局长=gong an ju chang
+公安局长=gong an ju zhang
 公安院校=gong an yuan xiao
 孤儿寡妇=gu er gua fu
 哥儿=ge er
@@ -42251,7 +42257,7 @@
 哥儿义气=ge er yi qi
 桂容柏寝=gui rong bai qin
 顾怜=gu lian
-告老还乡=gao lao hai xiang
+告老还乡=gao lao huan xiang
 干酪=gan lao
 龟龙麟凤=gui long lin feng
 管理模式=guan li mo shi
@@ -42265,15 +42271,15 @@
 个人成长=ge ren cheng chang
 个人身份=ge ren shen fen
 个人思想=ge ren si xiang
-鼓乐喧天=gu le xuan tian
+鼓乐喧天=gu yue xuan tian
 鹄立=gu li
 橄榄石=gan lan shi
 橄榄枝=gan lan zhi
 盖然性=gai ran xing
-伽蓝=ga lan
+伽蓝=qie lan
 咖喱=ga li
 聒耳=guo er
-莞尔=guan er
+莞尔=wan er
 干练地=gan lian di
 赶路的人=gan lu de ren
 光亮度=guang liang du
@@ -42311,7 +42317,7 @@
 谷氨=gu an
 高钠血症=gao na xue zheng
 伽楠香=ga nan xiang
-哥俩=ge liang
+哥俩=ge lia
 鼓里=gu li
 功率管=gong lv guan
 广陵=guang ling
@@ -42327,7 +42333,7 @@
 孤女=gu nv
 鼓浪屿=gu lang yu
 沟女=gou nv
-咖哩=ga li
+咖哩=ka li
 国鸟=guo niao
 骨癌=gu ai
 寡女=gua nv
@@ -42374,7 +42380,7 @@
 跟了=gen le
 隔了=ge le
 掴了=guai le
-伽利略=ga li lve
+伽利略=jia li lve
 广陵绝响=guang ling jue xiang
 孤儿寡女=gu er gua nv
 高岸为谷=gao an wei gu
@@ -42418,12 +42424,12 @@
 个人所得=ge ren suo de
 刚来的=gang lai de
 哥老会=ge lao hui
-哥儿俩=ge er liang
+哥儿俩=ge er lia
 高了=gao le
 高傲不屈=gao ao bu qu
 高矮不一=gao ai bu yi
 高岭石=gao ling shi
-高丽参=gao li can
+高丽参=gao li shen
 国立大学=guo li da xue
 国乐社=guo le she
 国乐家=guo le jia
@@ -42431,7 +42437,7 @@
 国难方殷=guo nan fang yin
 逛了=guang le
 傀儡政府=gui lei zheng fu
-傀儡戏=gui lei xi
+傀儡戏=kui lei xi
 割了=ge le
 割让土地=ge rang tu di
 敢怒不敢=gan nu bu gan
@@ -42455,7 +42461,7 @@
 滚了=gun le
 管了=guan le
 管理区=guan li qu
-管乐队=guan le dui
+管乐队=guan yue dui
 盖了=gai le
 盖了又盖=gai le you gai
 盖洛普=gai luo pu
@@ -42479,7 +42485,7 @@
 棍儿茶=gun er cha
 鼓囊囊=gu nang nang
 归里包堆=gui li bao dui
-莞尔一笑=guan er yi xiao
+莞尔一笑=wan er yi xiao
 古若般=gu ruo ban
 格林顿=ge lin dun
 干乐队=gan le dui
@@ -42562,7 +42568,7 @@
 各不相让=ge bu xiang rang
 关闭系统=guan bi xi tong
 官不易方=guan bu yi fang
-胳臂=ge bi
+胳臂=ge bei
 高不云衢=gao bu yun qu
 割剥元元=ge bo yuan yuan
 聒不知耻=guo bu zhi chi
@@ -42742,7 +42748,7 @@
 刮肠洗胃=gua chang xi wei
 公称=gong cheng
 工厂倒闭=gong chang dao bi
-工尺=gong chi
+工尺=gong che
 工厂关门=gong chang guan men
 鼓槌=gu chui
 高材疾足=gao cai ji zu
@@ -42750,7 +42756,7 @@
 更长漏水=geng chang lou shui
 构伺=gou ci
 革出=ge chu
-官差=guan cha
+官差=guan chai
 工厂破产=gong chang po chan
 各从其类=ge cong qi lei
 各从其走=ge cong qi zou
@@ -42763,12 +42769,12 @@
 挂长=gua chang
 公畜=gong chu
 稿茬=gao cha
-龟兹=gui ci
-股长=gu chang
+龟兹=qiu ci
+股长=gu zhang
 鼓吹者=gu chui zhe
 干草地=gan cao di
 干草堆=gan cao dui
-工长=gong chang
+工长=gong zhang
 谷城=gu cheng
 歌唱演员=ge chang yan yuan
 改乘=gai cheng
@@ -42854,7 +42860,7 @@
 盖菜=gai cai
 观潮派=guan chao pai
 岗长=gang chang
-葛长老=ge chang lao
+葛长老=ge zhang lao
 格查尔=ge cha er
 高度=gao du
 广电=guang dian
@@ -42939,7 +42945,7 @@
 高低柜=gao di gui
 骨朵儿=gu duo er
 赶点儿=gan dian er
-古都=gu dou
+古都=gu du
 顾大局=gu da ju
 感到遗憾=gan dao yi han
 耕地面积=geng di mian ji
@@ -42993,9 +42999,9 @@
 高大威猛=gao da wei meng
 光度=guang du
 古典小说=gu dian xiao shuo
-光导纤维=guang dao qian wei
+光导纤维=guang dao xian wei
 戈盾=ge dun
-光大银行=guang da yin xing
+光大银行=guang da yin hang
 高度一致=gao du yi zhi
 孤丁=gu ding
 跪地=gui di
@@ -43004,7 +43010,7 @@
 过渡时期=guo du shi qi
 国大=guo da
 顾得上=gu de shang
-广东音乐=guang dong yin le
+广东音乐=guang dong yin yue
 过渡期=guo du qi
 怪诞小说=guai dan xiao shuo
 官渡区=guan du qu
@@ -43223,7 +43229,7 @@
 勾魂摄魄=gou hun she po
 工会组织=gong hui zu zhi
 工会法=gong hui fa
-国防部长=guo fang bu chang
+国防部长=guo fang bu zhang
 国防教育=guo fang jiao yu
 盖饭=gai fan
 广泛性=guang fan xing
@@ -43315,11 +43321,11 @@
 各湖泊=ge hu bo
 各会=ge hui
 汞合金=gong he jin
-咖啡豆=ga fei dou
-咖啡店=ga fei dian
-咖啡杯=ga fei bei
+咖啡豆=ka fei dou
+咖啡店=ka fei dian
+咖啡杯=ka fei bei
 咖啡室=ga fei shi
-咖啡屋=ga fei wu
+咖啡屋=ka fei wu
 刚会=gang hui
 恭候大驾=gong hou da jia
 桂河大桥=gui he da qiao
@@ -43344,10 +43350,10 @@
 归还给=gui hai gei
 媾合=gou he
 寡合=gua he
-咖啡碱=ga fei jian
+咖啡碱=ka fei jian
 高寒区=gao han qu
 各负其责=ge fu qi ze
-归还=gui hai
+归还=gui huan
 广告=guang gao
 广告赞助=guang gao zan zhu
 广告商=guang gao shang
@@ -43402,7 +43408,7 @@
 各个地区=ge ge di qu
 公共场合=gong gong chang he
 谷胱甘肽=gu guang gan tai
-供给者=gong gei zhe
+供给者=gong ji zhe
 高高地=gao gao di
 古怪的人=gu guai de ren
 古怪地=gu guai di
@@ -43427,7 +43433,7 @@
 各个系统=ge ge xi tong
 广告效应=guang gao xiao ying
 盖棺=gai guan
-呱呱坠地=gua gua zhui di
+呱呱坠地=gu gu zhui di
 寡鹄单凫=gua gu dan fu
 寡鹄孤鸾=gua gu gu luan
 鼓感=gu gan
@@ -43435,8 +43441,8 @@
 光棍儿=guang gun er
 蝈蝈儿=guo guo er
 国共合作=guo gong he zuo
-供给量=gong gei liang
-供给制=gong gei zhi
+供给量=gong ji liang
+供给制=gong ji zhi
 归归还=gui gui hai
 割股疗亲=ge gu liao qin
 革盖菌素=ge gai jun su
@@ -43552,7 +43558,7 @@
 光景=guang jing
 国家大事=guo jia da shi
 干将=gan jiang
-刚劲=gang jin
+刚劲=gang jing
 国脚=guo jiao
 国家机器=guo jia ji qi
 干净利落=gan jing li luo
@@ -43604,7 +43610,7 @@
 国家体委=guo jia ti wei
 国家统一=guo jia tong yi
 国家验收=guo jia yan shou
-国家银行=guo jia yin xing
+国家银行=guo jia yin hang
 国家预算=guo jia yu suan
 国家元首=guo jia yuan shou
 国家主权=guo jia zhu quan
@@ -43672,7 +43678,7 @@
 国家制度=guo jia zhi du
 股价指数=gu jia zhi shu
 赶脚=gan jiao
-归降=gui jiang
+归降=gui xiang
 过激派=guo ji pai
 广角镜=guang jiao jing
 光洁度=guang jie du
@@ -43932,7 +43938,7 @@
 观眉说眼=guan mei shuo yan
 光芒万丈=guang mang wan zhang
 纲目不疏=gang mu bu shu
-瓜蔓=gua man
+瓜蔓=gua wan
 观貌察色=guan mao cha se
 光明大道=guang ming da dao
 拐卖儿童=guai mai er tong
@@ -44048,7 +44054,7 @@
 国破家亡=guo po jia wang
 公派留学=gong pai liu xue
 观畔伺隙=guan pan ci xi
-果脯=guo pu
+果脯=guo fu
 挂屏=gua ping
 公平秤=gong ping cheng
 股票指数=gu piao zhi shu
@@ -44128,7 +44134,7 @@
 国强民富=guo qiang min fu
 躬亲=gong qin
 钩去提要=gou qu ti yao
-拱券=gong quan
+拱券=gong xuan
 瑰奇=gui qi
 鼓旗相当=gu qi xiang dang
 功其一点=gong qi yi dian
@@ -44138,7 +44144,7 @@
 鼓起=gu qi
 鼓起勇气=gu qi yong qi
 规劝地=gui quan di
-光纤通信=guang qian tong xin
+光纤通信=guang xian tong xin
 国情教育=guo qing jiao yu
 过期杂志=guo qi za zhi
 汞齐=gong qi
@@ -44255,8 +44261,8 @@
 工商行政=gong shang xing zheng
 硅酸盐=gui suan yan
 够受的=gou shou de
-鬼使神差=gui shi shen cha
-梗塞=geng sai
+鬼使神差=gui shi shen chai
+梗塞=geng se
 各市地=ge shi di
 各省=ge sheng
 盖世太保=gai shi tai bao
@@ -44297,7 +44303,7 @@
 硅石=gui shi
 躬身=gong shen
 姑射神人=gu she shen ren
-古刹=gu sha
+古刹=gu cha
 根生土长=gen sheng tu chang
 郭氏=guo shi
 感思=gan si
@@ -44312,7 +44318,7 @@
 更是这样=geng shi zhe yang
 更适宜=geng shi yi
 光栅=guang shan
-伽师=ga shi
+伽师=jia shi
 工商会=gong shang hui
 观赏价值=guan shang jia zhi
 孤身一人=gu shen yi ren
@@ -44579,7 +44585,7 @@
 够味儿=gou wei er
 姑妄听之=gu wang ting zhi
 革委会=ge wei hui
-国务部长=guo wu bu chang
+国务部长=guo wu bu zhang
 歌舞会=ge wu hui
 管委会=guan wei hui
 谷物=gu wu
@@ -44687,13 +44693,13 @@
 革新者=ge xin zhe
 孤行=gu xing
 购销差价=gou xiao cha jia
-改行=gai xing
+改行=gai hang
 盥洗室=guan xi shi
 各县区=ge xian qu
 各行业=ge xing ye
-各行各业=ge xing ge ye
+各行各业=ge hang ge ye
 各行其事=ge xing qi shi
-管弦乐队=guan xian le dui
+管弦乐队=guan xian yue dui
 刮削=gua xiao
 关系密切=guan xi mi qie
 关系紧张=guan xi jin zhang
@@ -44705,7 +44711,7 @@
 广西壮族=guang xi zhuang zu
 肝心若裂=gan xin ruo lie
 躬行实践=gong xing shi jian
-广厦=guang xia
+广厦=guang sha
 关系暧昧=guan xi ai mei
 谷侠=gu xia
 躬先表率=gong xian biao lv
@@ -44728,7 +44734,7 @@
 甘馨之费=gan xin zhi fei
 功勋卓著=gong xun zhuo zhu
 灌洗=guan xi
-咯血=ge xue
+咯血=ka xie
 各校=ge xiao
 贵溪=gui xi
 古香古色=gu xiang gu se
@@ -44748,7 +44754,7 @@
 庚戌=geng xu
 龟溪=gui xi
 管弦乐=guan xian yue
-工行=gong xing
+工行=gong hang
 琯溪=guan xi
 国信=guo xin
 高兴的=gao xing de
@@ -44892,7 +44898,7 @@
 贡员=gong yuan
 稿约=gao yue
 鬼域伎俩=gui yu ji liang
-哽咽=geng yan
+哽咽=geng ye
 根芽=gen ya
 告语=gao yu
 广远=guang yuan
@@ -44939,7 +44945,7 @@
 光预解离=guang yu jie li
 归约机=gui yue ji
 工业用地=gong ye yong di
-枸橼=gou yuan
+枸橼=ju yuan
 硅油=gui you
 公因数=gong yin shu
 广义坐标=guang yi zuo biao
@@ -44997,7 +45003,7 @@
 公冶乾=gong ye qian
 盖运聪=gai yun cong
 盖一鸣=gai yi ming
-给与=gei yu
+给与=ji yu
 圭亚那元=gui ya na yuan
 工作人员=gong zuo ren yuan
 广州=guang zhou
@@ -45072,7 +45078,7 @@
 赶早儿=gan zao er
 官止神行=guan zhi shen xing
 裹扎=guo zha
-戆直=gang zhi
+戆直=zhuang zhi
 汞柱=gong zhu
 工资制度=gong zi zhi du
 工作报告=gong zuo bao gao
@@ -45080,7 +45086,7 @@
 工作计划=gong zuo ji hua
 工作制度=gong zuo zhi du
 工资改革=gong zi gai ge
-干着急=gan zhe ji
+干着急=gan zhao ji
 工作过度=gong zuo guo du
 工资单=gong zi dan
 感召力=gan zhao li
@@ -45092,13 +45098,13 @@
 格子呢=ge zi ne
 公职人员=gong zhi ren yuan
 公正地=gong zheng di
-刚直不阿=gang zhi bu a
+刚直不阿=gang zhi bu e
 公子哥儿=gong zi ge er
 弓折刀尽=gong zhe dao jin
 共枝别干=gong zhi bie gan
 钩章棘句=gou zhang ji ju
 狗彘不若=gou zhi bu ruo
-刚正不阿=gang zheng bu a
+刚正不阿=gang zheng bu e
 跟踪调查=gen zong diao cha
 工作调动=gong zuo diao dong
 广州大学=guang zhou da xue
@@ -45118,7 +45124,7 @@
 广州日报=guang zhou ri bao
 工作思路=gong zuo si lu
 工作态度=gong zuo tai du
-骨殖=gu zhi
+骨殖=gu shi
 龟足=gui zu
 干燥无味=gan zao wu wei
 工作意见=gong zuo yi jian
@@ -45153,7 +45159,7 @@
 光致溶血=guang zhi rong xue
 光致变色=guang zhi bian se
 光周期=guang zhou qi
-固着=gu zhe
+固着=gu zhuo
 钙粘蛋白=gai zhan dan bai
 桂枝=gui zhi
 格致余论=ge zhi yu lun
@@ -45319,7 +45325,7 @@
 夹袄=jia ao
 健儿=jian er
 疾恶如仇=ji e ru chou
-交恶=jiao e
+交恶=jiao wu
 解饿=jie e
 姐儿们=jie er men
 奸恶=jian e
@@ -45360,7 +45366,7 @@
 节能降耗=jie neng jiang hao
 巨人般=ju ren ban
 降落伞=jiang luo san
-劲旅=jin lv
+劲旅=jing lv
 艰难地=jian nan di
 骄傲地=jiao ao di
 艰难行进=jian nan xing jin
@@ -45370,7 +45376,7 @@
 剧烈地=ju lie di
 精力旺盛=jing li wang sheng
 军烈属=jun lie shu
-军乐队=jun le dui
+军乐队=jun yue dui
 锦纶=jin lun
 解难=jie nan
 解囊=jie nang
@@ -45496,7 +45502,7 @@
 精卵融合=jing luan rong he
 精卵结合=jing luan jie he
 解理=jie li
-角力=jiao li
+角力=jue li
 解链=jie lian
 解热=jie re
 解凝=jie ning
@@ -45738,7 +45744,7 @@
 娇儿=jiao er
 娇女=jiao nv
 犍牛=jian niu
-军乐团=jun le tuan
+军乐团=jun yue tuan
 捡了芝麻=jian le zhi ma
 激流汹涌=ji liu xiong yong
 贾老者=jia lao zhe
@@ -46100,11 +46106,11 @@
 检查团=jian cha tuan
 检查员=jian cha yuan
 检查人员=jian cha ren yuan
-机长=ji chang
+机长=ji zhang
 检查点=jian cha dian
 检查人=jian cha ren
-舰长=jian chang
-交差=jiao cha
+舰长=jian zhang
+交差=jiao chai
 奖惩制度=jiang cheng zhi du
 卷层云=juan ceng yun
 交叉着=jiao cha zhe
@@ -46122,7 +46128,7 @@
 计出万全=ji chu wan quan
 家长里短=jia chang li duan
 矜才使气=jin cai shi qi
-金蝉脱壳=jin chan tuo ke
+金蝉脱壳=jin chan tuo qiao
 旧仇宿怨=jiu chou su yuan
 稽查队=ji cha dui
 九重霄=jiu chong xiao
@@ -46131,7 +46137,7 @@
 纠缠不清=jiu chan bu qing
 基础薄弱=ji chu bo ruo
 坚持不渝=jian chi bu yu
-兼差=jian cha
+兼差=jian chai
 荠菜=ji cai
 金城池地=jin cheng chi di
 君唱臣和=jun chang chen he
@@ -46226,7 +46232,7 @@
 阶乘=jie cheng
 劫车=jie che
 记程车=ji cheng che
-脊椎骨=ji chui gu
+脊椎骨=ji zhui gu
 级长=ji chang
 监查=jian cha
 绞出=jiao chu
@@ -46255,8 +46261,8 @@
 降成=jiang cheng
 降赐=jiang ci
 降错=jiang cuo
-家长式=jia chang shi
-家长会=jia chang hui
+家长式=jia zhang shi
+家长会=jia zhang hui
 家祠=jia ci
 家财万贯=jia cai wan guan
 家常饭=jia chang fan
@@ -46288,7 +46294,7 @@
 进尺=jin chi
 解出=jie chu
 解出来=jie chu lai
-解池=jie chi
+解池=xie chi
 解除戒严=jie chu jie yan
 解除警报=jie chu jing bao
 隽材=juan cai
@@ -46328,12 +46334,12 @@
 觉察出=jue cha chu
 觉察到=jue cha dao
 警车队=jing che dui
-警长=jing chang
+警长=jing zhang
 警察局长=jing cha ju chang
 警察广播=jing cha guang bo
 警察学校=jing cha xue xiao
 贾充=jia chong
-劲吹=jin chui
+劲吹=jing chui
 将次=jiang ci
 家仇=jia chou
 急茬儿=ji cha er
@@ -46448,7 +46454,7 @@
 借读=jie du
 旧地=jiu di
 近地点=jin di dian
-角斗=jiao dou
+角斗=jue dou
 简单生产=jian dan sheng chan
 简单机械=jian dan ji xie
 简单扼要=jian dan e yao
@@ -46466,16 +46472,16 @@
 脚底流脓=jiao di liu nong
 巨大地=ju da di
 降低消耗=jiang di xiao hao
-劲敌=jin di
+劲敌=jing di
 监督制约=jian du zhi yue
 见多不怪=jian duo bu guai
 军队院校=jun dui yuan xiao
 铰刀=jiao dao
 解毒剂=jie du ji
-解调=jie diao
+解调=jie tiao
 解调器=jie diao qi
 据调查=ju diao cha
-挟带=jia dai
+挟带=xie dai
 机动车辆=ji dong che liang
 极地=ji di
 极度地=ji du di
@@ -46489,7 +46495,7 @@
 绝对温度=jue dui wen du
 绝对地=jue dui di
 绞刀=jiao dao
-京都=jing dou
+京都=jing du
 就地正法=jiu di zheng fa
 家道从容=jia dao cong rong
 家道中落=jia dao zhong luo
@@ -46520,7 +46526,7 @@
 家丁=jia ding
 寄读=ji du
 甲盾=jia dun
-句读=ju du
+句读=ju dou
 家道小康=jia dao xiao kang
 坚定信念=jian ding xin nian
 精雕细琢=jing diao xi zhuo
@@ -46534,15 +46540,15 @@
 监督员=jian du yuan
 监督制度=jian du zhi du
 坚定地=jian ding di
-江都=jiang dou
+江都=jiang du
 绝对数=jue dui shu
-建都=jian dou
+建都=jian du
 景东=jing dong
 脚蹬子=jiao deng zi
 夹大衣=jia da yi
 煎蛋卷=jian dan juan
 机读目录=ji du mu lu
-江都县=jiang dou xian
+江都县=jiang du xian
 景德镇市=jing de zhen shi
 巨大菌落=ju da jun luo
 基底=ji di
@@ -46596,7 +46602,7 @@
 价带=jia dai
 截断误差=jie duan wu cha
 接地系统=jie di xi tong
-角斗场=jiao dou chang
+角斗场=jue dou chang
 接地装置=jie di zhuang zhi
 街道绿化=jie dao lv hua
 机动车道=ji dong che dao
@@ -46625,7 +46631,7 @@
 劫得=jie de
 禁得起=jin de qi
 架得住=jia de zhu
-加德满都=jia de man dou
+加德满都=jia de man du
 急地=ji di
 加的=jia de
 尖的=jian de
@@ -46892,7 +46898,7 @@
 极坏=ji huai
 机会均等=ji hui jun deng
 极好地=ji hao di
-交还=jiao hai
+交还=jiao huan
 卷发器=juan fa qi
 集会结社=ji hui jie she
 集会游行=ji hui you xing
@@ -46918,7 +46924,7 @@
 街坊邻居=jie fang lin ju
 解放日报=jie fang ri bao
 见风是雨=jian feng shi yu
-劲风=jin feng
+劲风=jing feng
 解放以后=jie fang yi hou
 金风玉露=jin feng yu lu
 解放以前=jie fang yi qian
@@ -46939,7 +46945,7 @@
 劫后余生=jie hou yu sheng
 架谎凿空=jia huang zao kong
 计划周密=ji hua zhou mi
-颉颃=jie hang
+颉颃=xie hang
 挟恨=jia hen
 脚夫=jiao fu
 胶合=jiao he
@@ -47243,7 +47249,7 @@
 价格合理=jia ge he li
 价格竞争=jia ge jing zheng
 巨龟=ju gui
-桔梗=ju geng
+桔梗=jie geng
 经过努力=jing guo nu li
 家鸽=jia ge
 价格便宜=jia ge bian yi
@@ -47253,7 +47259,7 @@
 揭盖=jie gai
 金革亡难=jin ge wang nan
 计功行赏=ji gong xing shang
-进给=jin gei
+进给=jin ji
 坚果壳=jian guo ke
 家公=jia gong
 价格控制=jia ge kong zhi
@@ -47644,7 +47650,7 @@
 静静的=jing jing de
 句句=ju ju
 静犍=jing jian
-巨贾=ju jia
+巨贾=ju gu
 江俊=jiang jun
 局局长=ju ju chang
 觐见=jin jian
@@ -47751,7 +47757,7 @@
 经济一体=jing ji yi ti
 经济大国=jing ji da guo
 经济系=jing ji xi
-经济部长=jing ji bu chang
+经济部长=jing ji bu zhang
 脚胫=jiao jing
 解甲=jie jia
 解甲弃械=jie jia qi xie
@@ -47837,7 +47843,7 @@
 解扣=jie kou
 交溃=jiao kui
 家口=jia kou
-介壳=jie ke
+介壳=jie qiao
 加快速度=jia kuai su du
 借壳上市=jie ke shang shi
 加快调整=jia kuai diao zheng
@@ -47859,7 +47865,7 @@
 加宽函数=jia kuan han shu
 拮抗体=jie kang ti
 井口模块=jing kou mo kuai
-甲壳虫=jia ke chong
+甲壳虫=jia qiao chong
 惊恐不安=jing kong bu an
 加快脚步=jia kuai jiao bu
 甲壳类=jia ke lei
@@ -47880,7 +47886,7 @@
 贾逵=jia kui
 脚扣=jiao kou
 解扣儿=jie kou er
-甲壳动物=jia ke dong wu
+甲壳动物=jia qiao dong wu
 借壳=jie ke
 杰克伦敦=jie ke lun dun
 解码器=jie ma qi
@@ -47955,7 +47961,7 @@
 祭墓=ji mu
 蠲免=juan mian
 静脉曲张=jing mai qu zhang
-浸没=jin mei
+浸没=jin mo
 紧密联系=jin mi lian xi
 紧密配合=jin mi pei he
 警名派=jing ming pai
@@ -47976,7 +47982,7 @@
 金礞石=jin meng shi
 既没有=ji mei you
 佼貌=jiao mao
-籍没=ji mei
+籍没=ji mo
 金玟=jin min
 景美=jing mei
 家贸市场=jia mao shi chang
@@ -48107,7 +48113,7 @@
 紧迫钉人=jin po ding ren
 紧迫逼人=jin po bi ren
 静配合=jing pei he
-键盘乐器=jian pan le qi
+键盘乐器=jian pan yue qi
 舰炮=jian pao
 夹批=jia pi
 角票=jiao piao
@@ -48230,7 +48236,7 @@
 降气=jiang qi
 颈圈=jing quan
 脚气病=jiao qi bing
-肌纤维=ji qian wei
+肌纤维=ji xian wei
 加强免疫=jia qiang mian yi
 解趣=jie qu
 近亲繁殖=jin qin fan zhi
@@ -48287,7 +48293,7 @@
 降去=jiang qu
 降旗典礼=jiang qi dian li
 家情=jia qing
-家雀=jia que
+家雀=jia qiao
 家禽家畜=jia qin jia chu
 家齐=jia qi
 浃洽=jia qia
@@ -48342,7 +48348,7 @@
 家属=jia shu
 技术问题=ji shu wen ti
 角色扮演=jue se ban yan
-建设银行=jian she yin xing
+建设银行=jian she yin hang
 极少数=ji shao shu
 节省=jie sheng
 卷舌音=juan she yin
@@ -48608,7 +48614,7 @@
 金色年华=jin se nian hua
 技术能手=ji shu neng shou
 家鼠=jia shu
-家什=jia shen
+家什=jia shi
 家塾=jia shu
 经世奇才=jing shi qi cai
 技术权威=ji shu quan wei
@@ -48647,7 +48653,7 @@
 金属制品=jin shu zhi pin
 九十万=jiu shi wan
 接收单位=jie shou dan wei
-劲松=jin song
+劲松=jing song
 缴售=jiao shou
 减省得=jian sheng de
 缉私艇=ji si ting
@@ -48699,8 +48705,8 @@
 居所住地=ju suo zhu di
 劫色=jie se
 缉手=ji shou
-爵士乐=jue shi le
-劲射=jin she
+爵士乐=jue shi yue
+劲射=jing she
 卷商=juan shang
 较少的=jiao shao de
 精神的=jing shen de
@@ -48949,7 +48955,7 @@
 记事儿=ji shi er
 接生员=jie sheng yuan
 集水区=ji shui qu
-借尸还魂=jie shi hai hun
+借尸还魂=jie shi huan hun
 军事体育=jun shi ti yu
 卷舌元音=juan she yuan yin
 借水行舟=jie shui xing zhou
@@ -49027,7 +49033,7 @@
 街头恶棍=jie tou e gun
 交通不便=jiao tong bu bian
 交通系统=jiao tong xi tong
-交通银行=jiao tong yin xing
+交通银行=jiao tong yin hang
 交通员=jiao tong yuan
 集体企业=ji ti qi ye
 集体承包=ji ti cheng bao
@@ -49071,7 +49077,7 @@
 具体规定=ju ti gui ding
 具体内容=ju ti nei rong
 具体安排=ju ti an pai
-具体地说=ju ti di shuo
+具体地说=ju ti de shuo
 具体分析=ju ti fen xi
 具体工作=ju ti gong zuo
 具体来说=ju ti lai shuo
@@ -49152,7 +49158,7 @@
 今天会=jin tian hui
 交通车=jiao tong che
 交通信号=jiao tong xin hao
-交通部长=jiao tong bu chang
+交通部长=jiao tong bu zhang
 均田制=jun tian zhi
 均田制度=jun tian zhi du
 见天=jian tian
@@ -49259,14 +49265,14 @@
 计无所出=ji wu suo chu
 见微受命=jian wei shou ming
 决无异言=jue wu yi yan
-教务长=jiao wu chang
+教务长=jiao wu zhang
 觉悟程度=jue wu cheng du
 酒窝儿=jiu wo er
 九万=jiu wan
 机务人员=ji wu ren yuan
 鸡尾酒会=ji wei jiu hui
-犍为县=jian wei xian
-犍为=jian wei
+犍为县=qian wei xian
+犍为=qian wei
 肌尾病毒=ji wei bing du
 加尾=jia wei
 决无=jue wu
@@ -49279,7 +49285,7 @@
 既无=ji wu
 家外=jia wai
 久未联系=jiu wei lian xi
-诘问=ji wen
+诘问=jie wen
 绝望的=jue wang de
 居委=ju wei
 解危=jie wei
@@ -49492,7 +49498,7 @@
 居心险恶=ju xin xian e
 侥幸心理=jiao xing xin li
 接续香烟=jie xu xiang yan
-教学相长=jiao xue xiang chang
+教学相长=jiao xue xiang zhang
 脚癣=jiao xuan
 举行宴会=ju xing yan hui
 建校=jian xiao
@@ -49510,7 +49516,7 @@
 举行仪式=ju xing yi shi
 举行会谈=ju xing hui tan
 坚信不移=jian xin bu yi
-浚县=jun xian
+浚县=xun xian
 街巷湫隘=jie xiang qiu ai
 解襄相助=jie xiang xiang zhu
 矫形外科=jiao xing wai ke
@@ -49548,7 +49554,7 @@
 解小东=jie xiao dong
 贾兴光=jia xing guang
 建行就=jian xing jiu
-交响音乐=jiao xiang yin le
+交响音乐=jiao xiang yin yue
 降序=jiang xu
 迳行=jing xing
 礁溪=jiao xi
@@ -49866,7 +49872,7 @@
 紧要地=jin yao di
 卷烟厂=juan yan chang
 教育战线=jiao yu zhan xian
-金钥匙=jin yao chi
+金钥匙=jin yao shi
 教育水平=jiao yu shui ping
 警员=jing yuan
 教育计划=jiao yu ji hua
@@ -49978,7 +49984,7 @@
 教育法=jiao yu fa
 教育金=jiao yu jin
 教育长=jiao yu chang
-教育部长=jiao yu bu chang
+教育部长=jiao yu bu zhang
 教育经济=jiao yu jing ji
 教育学员=jiao yu xue yuan
 教育厅长=jiao yu ting chang
@@ -49998,7 +50004,7 @@
 解衣=jie yi
 解怨=jie yuan
 解严令=jie yan ling
-监狱长=jian yu chang
+监狱长=jian yu zhang
 剑叶=jian ye
 蕉园=jiao yuan
 静宜女子=jing yi nv zi
@@ -50097,7 +50103,7 @@
 教职员工=jiao zhi yuan gong
 脊椎动物=ji zhui dong wu
 近在咫尺=jin zai zhi chi
-结扎=jie zha
+结扎=jie za
 家资=jia zi
 矫治=jiao zhi
 景致=jing zhi
@@ -50138,7 +50144,7 @@
 居中调停=ju zhong diao ting
 居住者=ju zhu zhe
 军转民=jun zhuan min
-角逐=jiao zhu
+角逐=jue zhu
 急转弯=ji zhuan wan
 角状=jiao zhuang
 挤撞=ji zhuang
@@ -50184,7 +50190,7 @@
 脚注=jiao zhu
 鸡爪=ji zhua
 祭灶=ji zao
-胶着状态=jiao zhe zhuang tai
+胶着状态=jiao zhuo zhuang tai
 句斟字酌=ju zhen zi zhuo
 胶粘=jiao zhan
 脚趾细长=jiao zhi xi chang
@@ -50234,8 +50240,8 @@
 见证据=jian zheng ju
 经侦大队=jing zhen da dui
 就着=jiu zhe
-胶着=jiao zhe
-诘责=ji ze
+胶着=jiao zhuo
+诘责=jie ze
 介召=jie zhao
 见证者=jian zheng zhe
 脚趾尖=jiao zhi jian
@@ -50394,7 +50400,7 @@
 尽做坏事=jin zuo huai shi
 紧追不舍=jin zhui bu she
 聚着=ju zhe
-聚酯纤维=ju zhi qian wei
+聚酯纤维=ju zhi xian wei
 饺子皮=jiao zi pi
 饺子馅=jiao zi xian
 价值尺度=jia zhi chi du
@@ -50712,13 +50718,13 @@
 口臭=kou chou
 宽绰=kuan chuo
 库藏=ku cang
-喀嚓=ka ca
+喀嚓=ka cha
 吭哧=keng chi
 开诚相见=kai cheng xiang jian
 亏秤=kui cheng
 勘查=kan cha
-苦差事=ku cha shi
-矿长=kuang chang
+苦差事=ku chai shi
+矿长=kuang zhang
 看菜吃饭=kan cai chi fan
 渴尘万斛=ke chen wan hu
 可操左券=ke cao zuo quan
@@ -50740,12 +50746,12 @@
 口吃者=kou chi zhe
 库车县=ku che xian
 库车=ku che
-苦参=ku can
+苦参=ku shen
 可曾=ke ceng
 可传递的=ke chuan di de
-苦差=ku cha
-咔嚓=ka ca
-课长=ke chang
+苦差=ku chai
+咔嚓=ka cha
+课长=ke zhang
 开敞空间=kai chang kong jian
 抗虫育种=kang chong yu zhong
 库存模型=ku cun mo xing
@@ -50792,7 +50798,7 @@
 宽度=kuan du
 看得出来=kan de chu lai
 看的=kan de
-崆峒=kong dong
+崆峒=kong tong
 看的上眼=kan de shang yan
 空地=kong di
 扩大=kuo da
@@ -50833,7 +50839,7 @@
 苦读=ku du
 扩大开放=kuo da kai fang
 宽打窄用=kuan da zhai yong
-空调机=kong diao ji
+空调机=kong tiao ji
 宽大处理=kuan da chu li
 宽大政策=kuan da zheng ce
 空的=kong de
@@ -50963,7 +50969,7 @@
 扩大器=kuo da qi
 扩大机=kuo da ji
 倥侗=kong dong
-可的松=ke de song
+可的松=ke di song
 扛大活=kang da huo
 空当儿=kong dang er
 开动率=kai dong lv
@@ -51176,7 +51182,7 @@
 客家方言=ke jia fang yan
 空间技术=kong jian ji shu
 开卷考试=kai juan kao shi
-困觉=kun jue
+困觉=kun jiao
 口角流涎=kou jiao liu xian
 坤角=kun jiao
 口绝行语=kou jue xing yu
@@ -51425,7 +51431,7 @@
 窥伺=kui si
 空身=kong shen
 苦思苦想=ku si ku xiang
-克什米尔=ke shen mi er
+克什米尔=ke shi mi er
 恪守不渝=ke shou bu yu
 口尚乳臭=kou shang ru chou
 空摄地图=kong she di tu
@@ -51439,13 +51445,13 @@
 考试合格=kao shi he ge
 考试考核=kao shi kao he
 咳声=ke sheng
-款识=kuan shi
+款识=kuan zhi
 考试指南=kao shi zhi nan
 跨省=kua sheng
 快速增长=kuai su zeng chang
 亏损率=kui sun lv
 开始实行=kai shi shi xing
-喀什市=ka shen shi
+喀什市=ka shi shi
 卡斯特罗=ka si te luo
 卡式=ka shi
 蝰蛇毒素=kui she du su
@@ -51472,7 +51478,7 @@
 啃食=ken shi
 克数=ke shu
 卡斯特里=ka si te li
-喀什=ka shen
+喀什=ka shi
 喀山=ka shan
 口说=kou shuo
 孔数=kong shu
@@ -51612,7 +51618,7 @@
 恐无=kong wu
 堪为表率=kan wei biao lv
 溃围=kui wei
-矿物纤维=kuang wu qian wei
+矿物纤维=kuang wu xian wei
 空无所有=kong wu suo you
 柯万钧=ke wan jun
 克瓦查=ke wa cha
@@ -51633,7 +51639,7 @@
 口信=kou xin
 快信=kuai xin
 空想家=kong xiang jia
-恐吓=kong xia
+恐吓=kong he
 亏心短行=kui xin duan xing
 可信任=ke xin ren
 可信性=ke xin xing
@@ -51642,7 +51648,7 @@
 科学态度=ke xue tai du
 科学种田=ke xue zhong tian
 科学著作=ke xue zhu zuo
-开小差=kai xiao cha
+开小差=kai xiao chai
 开现场会=kai xian chang hui
 苦夏=ku xia
 苦行=ku xing
@@ -51693,7 +51699,7 @@
 苦行者=ku xing zhe
 苦戏=ku xi
 恐吓性=kong xia xing
-恐吓信=kong xia xin
+恐吓信=kong he xin
 恐吓罪=kong xia zui
 开戏=kai xi
 跨行=kua xing
@@ -51789,7 +51795,7 @@
 苦中作乐=ku zhong zuo le
 哭着=ku zhe
 开宗立派=kai zong li pai
-捆扎=kun zha
+捆扎=kun za
 可执行=ke zhi xing
 科长=ke zhang
 开足马力=kai zu ma li
@@ -51931,7 +51937,7 @@
 蔓儿=man er
 马列著作=ma lie zhu zuo
 美女簪花=mei nv zan hua
-蜜里调油=mi li diao you
+蜜里调油=mi li tiao you
 密锣紧鼓=mi luo jin gu
 苗而不秀=miao er bu xiu
 木人石心=mu ren shi xin
@@ -51939,7 +51945,7 @@
 镁铝合金=mei lv he jin
 猛烈地=meng lie di
 牧女=mu nv
-秘鲁=mi lu
+秘鲁=bi lu
 敏锐地=min rui di
 闽南=min nan
 命令行=ming ling xing
@@ -51953,13 +51959,13 @@
 螟蛾=ming e
 麦蛾=mai e
 卖儿鬻女=mai er yu nv
-没落=mei luo
+没落=mo luo
 绵力薄材=mian li bo cai
 糜烂不堪=mi lan bu kan
 满脸堆笑=man lian dui xiao
 脉络分明=mai luo fen ming
 脉络贯通=mai luo guan tong
-穆棱=mu leng
+穆棱=mu ling
 没落阶级=mei luo jie ji
 模棱=mo leng
 妙龄女郎=miao ling nv lang
@@ -52036,7 +52042,7 @@
 买来的=mai lai de
 美阿=mei a
 马勒=ma le
-毛呢=mao ne
+毛呢=mao ni
 茫然的=mang ran de
 敏锐的=min rui de
 毛乐=mao le
@@ -52063,7 +52069,7 @@
 骂了=ma le
 民女=min nv
 抿了=min le
-没奈何=mei nai he
+没奈何=mo nai he
 毛南族=mao nan zu
 马那瓜=ma na gua
 密而不宣=mi er bu xuan
@@ -52127,7 +52133,7 @@
 埋了=mai le
 埋入=mai ru
 秘奥=mi ao
-秘鲁人=mi lu ren
+秘鲁人=bi lu ren
 脉络可循=mai luo ke xun
 茫然不知=mang ran bu zhi
 迷了=mi le
@@ -52186,14 +52192,14 @@
 民不聊生=min bu liao sheng
 没把握=mei ba wo
 买不起=mai bu qi
-免不了=mian bu le
+免不了=mian bu liao
 忙不过来=mang bu guo lai
 漠不关心=mo bu guan xin
 没本事=mei ben shi
 买不到=mai bu dao
 没变=mei bian
 蛮不讲理=man bu jiang li
-骂不还口=ma bu hai kou
+骂不还口=ma bu huan kou
 莫比鲁兹=mo bi lu zi
 秘宝=mi bao
 脉搏=mai bo
@@ -52242,7 +52248,7 @@
 目标群体=mu biao qun ti
 面壁思过=mian bi si guo
 门不停宾=men bu ting bin
-抹布=mo bu
+抹布=ma bu
 漠不相关=mo bu xiang guan
 命薄相穷=ming bo xiang qiong
 目不斜视=mu bu xie shi
@@ -52266,7 +52272,7 @@
 慢病毒属=man bing du shu
 靡不=mi bu
 命不由己=ming bu you ji
-模版=mo ban
+模版=mu ban
 摸不着=mo bu zhao
 美不美=mei bu mei
 目不旁视=mu bu pang shi
@@ -52284,7 +52290,7 @@
 每百=mei bai
 木板地=mu ban di
 民不畏死=min bu wei si
-目不暇给=mu bu xia gei
+目不暇给=mu bu xia ji
 没比=mei bi
 没被=mei bei
 没笔=mei bi
@@ -52354,13 +52360,13 @@
 明查暗访=ming cha an fang
 没齿=mei chi
 美丑不分=mei chou bu fen
-没齿不忘=mei chi bu wang
+没齿不忘=mo chi bu wang
 灭此朝食=mie ci chao shi
 螟虫=ming chong
 蛮缠胡搅=man chan hu jiao
 蔓草难除=man cao nan chu
 娩出=mian chu
-没齿难忘=mei chi nan wang
+没齿难忘=mo chi nan wang
 毛虫=mao chong
 明查=ming cha
 马车时代=ma che shi dai
@@ -52368,7 +52374,7 @@
 猛吃=meng chi
 美差=mei cha
 艨艟=meng chong
-牧畜=mu chu
+牧畜=mu xu
 木椎=mu chui
 脉冲计=mai chong ji
 卖出价=mai chu jia
@@ -52520,7 +52526,7 @@
 矛盾加剧=mao dun jia ju
 摩顶放踵=mo ding fang zhong
 抹刀形=mo dao xing
-目的地=mu de di
+目的地=mu di di
 牡丹卡=mu dan ka
 末大不掉=mo da bu diao
 矛盾恶化=mao dun e hua
@@ -52538,7 +52544,7 @@
 卖底=mai di
 卖呆=mai dai
 脉动=mai dong
-目的性=mu de xing
+目的性=mu di xing
 目的意义=mu de yi yi
 目的旨在=mu de zhi zai
 马都拉=ma dou la
@@ -52574,9 +52580,24 @@
 明度=ming du
 牧地=mu di
 摩顶=mo ding
-目的论=mu de lun
+目的论=mu di lun
 明度对比=ming du dui bi
-目的=mu de
+目的=mu di
+项目的=xiang mu de
+节目的=jie mu de
+科目的=ke mu de
+条目的=tiao mu de
+栏目的=lan mu de
+题目的=ti mu de
+曲目的=qu mu de
+数目的=shu mu de
+剧目的=ju mu de
+注目的=zhu mu de
+瞩目的=zhu mu de
+醒目的=xing mu de
+悦目的=yue mu de
+炫目的=xuan mu de
+满目的=man mu de
 密度分割=mi du fen ge
 密度测定=mi du ce ding
 耱地=mo di
@@ -52646,7 +52667,7 @@
 瞒得过=man de guo
 磨得=mo de
 蛮地=man di
-猛地=meng di
+猛地=meng de
 磨叨=mo dao
 卖大号=mai da hao
 眯盹儿=mi dun er
@@ -52747,7 +52768,7 @@
 美好的=mei hao de
 模糊的=mo hu de
 模糊声=mo hu sheng
-米芾=mi fei
+米芾=mi fu
 梅红=mei hong
 摩诃=mo he
 磨合期=mo he qi
@@ -52829,7 +52850,7 @@
 民革中央=min ge zhong yang
 满谷满坑=man gu man keng
 暮虢朝虞=mu guo chao yu
-木管乐器=mu guan le qi
+木管乐器=mu guan yue qi
 美观大方=mei guan da fang
 鸣鼓而攻=ming gu er gong
 美国国会=mei guo guo hui
@@ -52936,7 +52957,7 @@
 没精打采=mei jing da cai
 铆劲=mao jin
 明见万里=ming jian wan li
-模具=mo ju
+模具=mu ju
 民间传说=min jian chuan shuo
 铭记不忘=ming ji bu wang
 毛卷=mao juan
@@ -53025,7 +53046,7 @@
 面饺=mian jiao
 面价=mian jia
 门静脉=men jing mai
-名角儿=ming jiao er
+名角儿=ming jue er
 冒尖户=mao jian hu
 铆劲儿=mao jin er
 猛劲儿=meng jin er
@@ -53090,7 +53111,7 @@
 冒冒失失=mao mao shi shi
 蒙昧无知=meng mei wu zhi
 莫明其妙=mo ming qi miao
-脉脉含情=mai mai han qing
+脉脉含情=mo mo han qing
 目迷五色=mu mi wu se
 民盟中央=min meng zhong yang
 慢慢而行=man man er xing
@@ -53112,7 +53133,7 @@
 秘密情感=mi mi qing gan
 埋没人材=mai mei ren cai
 明盟=ming meng
-埋没=mai mei
+埋没=mai mo
 秘密文件=mi mi wen jian
 寞寞无声=mo mo wu sheng
 盲目行动=mang mu xing dong
@@ -53138,7 +53159,7 @@
 末末尾儿=mo mo wei er
 名门世家=ming men shi jia
 忙忙叨叨=mang mang dao dao
-没没无闻=mei mei wu wen
+没没无闻=mo mo wu wen
 没慢=mei man
 没满=mei man
 抹抹=mo mo
@@ -53181,7 +53202,7 @@
 名牌大学=ming pai da xue
 麦片粥=mai pian zhou
 鸣炮=ming pao
-牟平=mou ping
+牟平=mu ping
 牟平县=mou ping xian
 忙迫=mang po
 免票入场=mian piao ru chang
@@ -53276,7 +53297,7 @@
 埋起来=mai qi lai
 梅乾菜=mei qian cai
 麻雀在后=ma que zai hou
-棉纤维=mian qian wei
+棉纤维=mian xian wei
 煤气工厂=mei qi gong chang
 煤区=mei qu
 盟旗=meng qi
@@ -53376,7 +53397,7 @@
 抹煞=mo sha
 木栅=mu shan
 模式化=mo shi hua
-秘书长=mi shu chang
+秘书长=mi shu zhang
 秘书科=mi shu ke
 秘使=mi shi
 牧师住宅=mu shi zhu zhai
@@ -53426,7 +53447,7 @@
 没数=mei shu
 免骚扰=mian sao rao
 缪斯=miu si
-民生银行=min sheng yin xing
+民生银行=min sheng yin hang
 毛舜筠=mao shun jun
 马思聪=ma si cong
 埋首=mai shou
@@ -53493,7 +53514,7 @@
 没烧=mei shao
 没输=mei shu
 没声没息=mei sheng mei xi
-孟什维克=meng shen wei ke
+孟什维克=meng shi wei ke
 抹上去=mo shang qu
 抹上来=mo shang lai
 抹摋=mo sa
@@ -53679,7 +53700,7 @@
 目无王法=mu wu wang fa
 面无血色=mian wu xue se
 渺无踪影=miao wu zong ying
-目无尊长=mu wu zun chang
+目无尊长=mu wu zun zhang
 目无法纪=mu wu fa ji
 渺无人迹=miao wu ren ji
 马万祺=ma wan qi
@@ -53704,7 +53725,7 @@
 漫无=man wu
 漫无限制=man wu xian zhi
 没味=mei wei
-没完没了=mei wan mei le
+没完没了=mei wan mei liao
 梅文馨=mei wen xin
 免许皆传=mian xu jie chuan
 满血=man xue
@@ -53838,7 +53859,7 @@
 模型试验=mo xing shi yan
 魔邪=mo xie
 牟新生=mou xin sheng
-莫邪=mo xie
+莫邪=mo ye
 梦行症=meng xing zheng
 马行空=ma xing kong
 没有=mei you
@@ -53875,7 +53896,7 @@
 蛮有意思=man you yi si
 没有响应=mei you xiang ying
 模样=mu yang
-没药=mei yao
+没药=mo yao
 满意哦=man yi o
 蔓延=man yan
 萌芽=meng ya
@@ -53925,7 +53946,7 @@
 觅衣求食=mi yi qiu shi
 美意盛情=mei yi sheng qing
 靡衣偷食=mi yi tou shi
-埋怨=mai yuan
+埋怨=man yuan
 免役=mian yi
 面有喜色=mian you xi se
 脉压=mai ya
@@ -53966,7 +53987,7 @@
 没有磨损=mei you mo sun
 没有制造=mei you zhi zao
 名誉会长=ming yu hui chang
-泌阳=mi yang
+泌阳=bi yang
 贸易差额=mao yi cha e
 泌阳县=mi yang xian
 面有难色=mian you nan se
@@ -54109,7 +54130,7 @@
 麻醉弹=ma zui dan
 没准=mei zhun
 瞒着=man zhe
-模子=mo zi
+模子=mu zi
 忙这忙那=mang zhe mang na
 盟重土城=meng zhong tu cheng
 莫扎特=mo zha te
@@ -54213,7 +54234,7 @@
 民主政体=min zhu zheng ti
 民主国家=min zhu guo jia
 民主党员=min zhu dang yuan
-民政局长=min zheng ju chang
+民政局长=min zheng ju zhang
 民政厅长=min zheng ting chang
 民族大义=min zu da yi
 民族色彩=min zu se cai
@@ -54263,7 +54284,7 @@
 眯着眼=mi zhe yan
 眯着眼睛=mi zhe yan jing
 卖着=mai zhe
-糜子=mi zi
+糜子=mei zi
 民主派=min zhu pai
 闷子车=men zi che
 民族融合=min zu rong he
@@ -54309,7 +54330,7 @@
 派利是=pai li shi
 拍案称奇=pai an cheng qi
 破烂不堪=po lan bu kan
-炮烙=pao lao
+炮烙=pao luo
 品蓝=pin lan
 扒拉=pa la
 朴讷诚笃=pu ne cheng du
@@ -54328,7 +54349,7 @@
 脯氨酸=pu an suan
 派洛宁=pai luo ning
 派诺宁=pai nuo ning
-吡喃糖=pi nan tang
+吡喃糖=bi nan tang
 迫令=po ling
 旁路=pang lu
 漂亮的=piao liang de
@@ -54506,7 +54527,7 @@
 跑车=pao che
 片长=pian chang
 偏差=pian cha
-匹兹堡=pi ci bao
+匹兹堡=pi zi bao
 派出=pai chu
 排成行=pai cheng hang
 排查=pai cha
@@ -54533,7 +54554,7 @@
 普查人员=pu cha ren yuan
 旁侧序列=pang ce xu lie
 仆参=pu can
-评传=ping chuan
+评传=ping zhuan
 屁臭=pi chou
 派差=pai cha
 平常的=ping chang de
@@ -54558,13 +54579,13 @@
 骗吃=pian chi
 骗吃骗喝=pian chi pian he
 骗财骗色=pian cai pian se
-配称=pei cheng
+配称=pei chen
 啪嚓=pa ca
 盘秤=pan cheng
 旁岔儿=pang cha er
 排叉儿=pai cha er
 朴贊郁=pu cuo yu
-彭长老=peng chang lao
+彭长老=peng zhang lao
 彭参将=peng can jiang
 平地=ping di
 跑的快=pao de kuai
@@ -54579,7 +54600,7 @@
 庞大=pang da
 派对=pai dui
 拼读=pin du
-烹调法=peng diao fa
+烹调法=peng tiao fa
 屁大=pi da
 盆地=pen di
 匹敌=pi di
@@ -54601,7 +54622,7 @@
 胖墩儿=pang dun er
 皮大衣=pi da yi
 疲顿=pi dun
-陪都=pei dou
+陪都=pei du
 碰到矛盾=peng dao mao dun
 坡度=po du
 皮盾=pi dun
@@ -54627,7 +54648,7 @@
 吡啶甲酸=pi ding jia suan
 吡哆醛=pi duo quan
 吡哆醇=pi duo chun
-吡啶=pi ding
+吡啶=bi ding
 捧读=peng du
 瓶底=ping di
 派队=pai dui
@@ -54856,7 +54877,7 @@
 屁滚尿流=pi gun niao liu
 盘根究底=pan gen jiu di
 瓶盖=ping gai
-辟谷=pi gu
+辟谷=bi gu
 脯干=pu gan
 铺盖卷=pu gai juan
 苹果绿=ping guo lv
@@ -54875,7 +54896,7 @@
 吡咯啉=pi ge lin
 吡咯烷=pi ge wan
 吡咯烷酮=pi ge wan tong
-吡咯=pi ge
+吡咯=bi luo
 批给=pi gei
 凭感觉=ping gan jue
 排鼓=pai gu
@@ -54951,7 +54972,7 @@
 片甲不回=pian jia bu hui
 破家县令=po jia xian ling
 炮舰政策=pao jian zheng ce
-迫击炮=po ji pao
+迫击炮=pai ji pao
 普及教育=pu ji jiao yu
 普降瑞雪=pu jiang rui xue
 普降喜雨=pu jiang xi yu
@@ -54981,7 +55002,7 @@
 派军=pai jun
 旁及=pang ji
 屏迹=ping ji
-盘诘=pan ji
+盘诘=pan jie
 疲倦的=pi juan de
 平静的=ping jing de
 颇觉=po jue
@@ -54999,7 +55020,7 @@
 派捐=pai juan
 潘江陆海=pan jiang lu hai
 平降=ping jiang
-凭藉=ping ji
+凭藉=ping jie
 片价=pian jia
 平均分子=ping jun fen zi
 平均地权=ping jun di quan
@@ -55034,7 +55055,7 @@
 皮筋儿=pi jin er
 炮舰外交=pao jian wai jiao
 皮卡秋=pi ka qiu
-扒开=pa kai
+扒开=ba kai
 剖开=pou kai
 破口大骂=po kou da ma
 贫困地区=pin kun di qu
@@ -55072,7 +55093,7 @@
 票面价格=piao mian jia ge
 拍卖公告=pai mai gong gao
 拍卖无效=pai mai wu xiao
-拍卖行=pai mai xing
+拍卖行=pai mai hang
 拍卖标的=pai mai biao de
 拍卖行非=pai mai xing fei
 平面网络=ping mian wang luo
@@ -55091,7 +55112,7 @@
 扑灭蚊虫=pu mie wen chong
 篷马车=peng ma che
 屏门=ping men
-跑马卖解=pao ma mai jie
+跑马卖解=pao ma mai xie
 平面调车=ping mian diao che
 偏旁=pian pang
 偏旁部首=pian pang bu shou
@@ -55106,7 +55127,7 @@
 平平和和=ping ping he he
 琵琶别抱=pi pa bie bao
 枇杷门巷=pi pa men xiang
-扒皮=pa pi
+扒皮=ba pi
 枇杷叶=pi pa ye
 胖胖=pan pan
 频频告急=pin pin gao ji
@@ -55140,12 +55161,12 @@
 排齐=pai qi
 旁敲侧击=pang qiao ce ji
 贫穷落后=pin qiong luo hou
-屏气凝神=ping qi ning shen
+屏气凝神=bing qi ning shen
 屏气敛息=ping qi lian xi
 屏气敛声=ping qi lian sheng
-屏气=ping qi
+屏气=bing qi
 屏气慑息=ping qi she xi
-屏弃=ping qi
+屏弃=bing qi
 脾气暴躁=pi qi bao zao
 攀亲道故=pan qin dao gu
 票券=piao quan
@@ -55155,7 +55176,7 @@
 蒲圻=pu qi
 蒲圻市=pu qi shi
 普契尼=pu qi ni
-铺砌=pu qie
+铺砌=pu qi
 脾气坏的=pi qi huai de
 怕且=pa qie
 平嵌天线=ping qian tian xian
@@ -55163,7 +55184,7 @@
 平浅=ping qian
 扒起=pa qi
 贫穷人家=pin qiong ren jia
-棚圈=peng quan
+棚圈=peng juan
 派上=pai shang
 配色=pei se
 凭什么=ping shen me
@@ -55267,7 +55288,7 @@
 喷射机=pen she ji
 喷洒着=pen sa zhe
 盘算着=pan suan zhe
-篇什=pian shen
+篇什=pian shi
 篇数=pian shu
 凭甚么=ping shen me
 朴实作风=pu shi zuo feng
@@ -55402,12 +55423,12 @@
 偏信=pian xin
 派销=pai xiao
 皮相之见=pi xiang zhi jian
-排行=pai xing
+排行=pai hang
 排戏=pai xi
 爬行拍板=pa xing pai ban
 评戏=ping xi
-屏息=ping xi
-排行榜=pai xing bang
+屏息=bing xi
+排行榜=pai hang bang
 拍胸脯=pai xiong pu
 品行不端=pin xing bu duan
 品行端正=pin xing duan zheng
@@ -55427,7 +55448,7 @@
 盘县特区=pan xian te qu
 蓬溪县=peng xi xian
 蓬溪=peng xi
-辟邪=pi xie
+辟邪=bi xie
 爬行纲=pa xing gang
 朴学=pu xue
 朴相民=pu xiang min
@@ -55494,7 +55515,7 @@
 聘约=pin yue
 朴雅=pu ya
 片言折狱=pian yan zhe yu
-裨益=pi yi
+裨益=bi yi
 偏远地区=pian yuan di qu
 派员=pai yuan
 炮衣=pao yi
@@ -55584,9 +55605,9 @@
 旁遮普=pang zhe pu
 攀枝花市=pan zhi hua shi
 泡罩塔=pao zhao ta
-吡唑=pi zuo
+吡唑=bi zuo
 旁枝=pang zhi
-朴智星=pu zhi xing
+朴智星=piao zhi xing
 捧着=peng zhe
 凭直觉=ping zhi jue
 跑着=pao zhe
@@ -55744,7 +55765,7 @@
 强人=qiang ren
 请谅解=qing liang jie
 千仞无枝=qian ren wu zhi
-奇偶=qi ou
+奇偶=ji ou
 千年虫=qian nian chong
 情人卡=qing ren ka
 瞧热闹=qiao re nao
@@ -56035,7 +56056,7 @@
 浅表性=qian biao xing
 曲臂=qu bi
 轻薄=qing bao
-浅薄=qian bao
+浅薄=qian bo
 秋波横溢=qiu bo heng yi
 气不气=qi bu qi
 千杯万盏=qian bei wan zhan
@@ -56148,7 +56169,7 @@
 怯场=qie chang
 遣词造句=qian ci zao ju
 千仇万恨=qian chou wan hen
-区长=qu chang
+区长=qu zhang
 秦长贵=qin chang gui
 邱朝震=qiu chao zhen
 期初余额=qi chu yu e
@@ -56160,17 +56181,17 @@
 前程万里=qian cheng wan li
 群雌粥粥=qun ci zhou zhou
 憔悴地=qiao cui di
-钦差=qin cha
+钦差=qin chai
 前车可鉴=qian che ke jian
 铅垂线=qian chui xian
 汽车站=qi che zhan
 憔悴不堪=qiao cui bu kan
 青春不老=qing chun bu lao
 牵扯不清=qian che bu qing
-钦差大臣=qin cha da chen
+钦差大臣=qin chai da chen
 汽车工业=qi che gong ye
 清查工作=qing cha gong zuo
-青菜萝卜=qing cai luo bu
+青菜萝卜=qing cai luo bo
 掐尘落钞=qia chen luo chao
 穷愁潦倒=qiong chou liao dao
 清词丽句=qing ci li ju
@@ -56186,7 +56207,7 @@
 前车之覆=qian che zhi fu
 切磋琢磨=qie cuo zhuo mo
 七尺之躯=qi chi zhi qu
-纤尘不染=qian chen bu ran
+纤尘不染=xian chen bu ran
 虔诚地=qian cheng di
 清楚说出=qing chu shuo chu
 清楚地=qing chu di
@@ -56222,7 +56243,7 @@
 桥长=qiao chang
 窃车团伙=qie che tuan huo
 起拆=qi chai
-纤尘=qian chen
+纤尘=xian chen
 七尺=qi chi
 七尺之驱=qi chi zhi qu
 七重=qi chong
@@ -56290,7 +56311,7 @@
 寝车=qin che
 球虫病=qiu chong bing
 青藏线=qing cang xian
-青藏铁路=qing cang tie lu
+青藏铁路=qing zang tie lu
 戚长发=qi chang fa
 取大优先=qu da you xian
 强大=qiang da
@@ -56462,7 +56483,7 @@
 桥底下=qiao di xia
 骑得=qi de
 签得=qian de
-纤度=qian du
+纤度=xian du
 糗得=qiu de
 秦大河=qin da he
 前后矛盾=qian hou mao dun
@@ -56825,7 +56846,7 @@
 曲颈瓶=qu jing ping
 抢救无效=qiang jiu wu xiao
 千居里=qian ju li
-亲家=qin jia
+亲家=qing jia
 强加于人=qiang jia yu ren
 强奸犯=qiang jian fan
 齐集=qi ji
@@ -56833,7 +56854,7 @@
 区间车=qu jian che
 清君侧=qing jun ce
 亲家公=qin jia gong
-亲家母=qin jia mu
+亲家母=qing jia mu
 漆匠=qi jiang
 浅见薄识=qian jian bo shi
 其计不售=qi ji bu shou
@@ -56849,7 +56870,7 @@
 权钧力齐=quan jun li qi
 弃旧怜新=qi jiu lian xin
 钳夹=qian jia
-遒劲=qiu jin
+遒劲=qiu jing
 强记洽闻=qiang ji qia wen
 嵌金=qian jin
 雀角鼠牙=que jiao shu ya
@@ -56985,7 +57006,7 @@
 气壳=qi ke
 且看=qie kan
 砌块=qie kuai
-茄克=qie ke
+茄克=jia ke
 铅块=qian kuai
 青康藏=qing kang cang
 青康藏高=qing kang cang gao
@@ -57036,12 +57057,12 @@
 亲密关系=qin mi guan xi
 亲密合作=qin mi he zuo
 齐眉举案=qi mei ju an
-群氓=qun mang
+群氓=qun meng
 期末考试=qi mo kao shi
 犬马盘石=quan ma pan shi
 雀目=que mu
 全面推行=quan mian tui xing
-纤毛=qian mao
+纤毛=xian mao
 其母=qi mu
 球门员=qiu men yuan
 且末县=qie mo xian
@@ -57093,7 +57114,7 @@
 亲母=qin mu
 亲密性=qin mi xing
 亲睦=qin mu
-纤毛虫=qian mao chong
+纤毛虫=xian mao chong
 蕁麻=qian ma
 蕁麻疹=qian ma zhen
 鬈毛=quan mao
@@ -57381,7 +57402,7 @@
 区属=qu shu
 切实地=qie shi di
 劝说者=quan shuo zhe
-奇数=qi shu
+奇数=ji shu
 奇事=qi shi
 其势汹汹=qi shi xiong xiong
 强死强活=qiang si qiang huo
@@ -57392,7 +57413,7 @@
 求神问卜=qiu shen wen bu
 其实难副=qi shi nan fu
 其善不赏=qi shan bu shang
-气势磅礴=qi shi bang bo
+气势磅礴=qi shi pang bo
 栖身之处=qi shen zhi chu
 桥身=qiao shen
 乔石=qiao shi
@@ -57413,7 +57434,7 @@
 浅说=qian shuo
 泉石=quan shi
 切身得益=qie shen de yi
-七十二行=qi shi er xing
+七十二行=qi shi er hang
 亲生父母=qin sheng fu mu
 齐声高唱=qi sheng gao chang
 全省各地=quan sheng ge di
@@ -57474,7 +57495,7 @@
 确属=que shu
 其属下=qi shu xia
 缺少的=que shao de
-铅山=qian shan
+铅山=yan shan
 区淑贞=qu shu zhen
 期收=qi shou
 巧思=qiao si
@@ -57571,7 +57592,7 @@
 骑射=qi she
 权数=quan shu
 螇蟀=qi shuai
-纤瘦=qian shou
+纤瘦=xian shou
 券商=quan shang
 秋熟=qiu shu
 轻身=qing shen
@@ -57733,8 +57754,8 @@
 千万元=qian wan yuan
 亲威=qin wei
 全无=quan wu
-纤维素=qian wei su
-纤维板=qian wei ban
+纤维素=xian wei su
+纤维板=xian wei ban
 纤维光学=qian wei guang xue
 纤维状=qian wei zhuang
 请勿吸烟=qing wu xi yan
@@ -57747,7 +57768,7 @@
 权威说法=quan wei shuo fa
 权威专家=quan wei zhuan jia
 纤微=qian wei
-纤维植物=qian wei zhi wu
+纤维植物=xian wei zhi wu
 趣味性=qu wei xing
 趣闻轶事=qu wen yi shi
 七万=qi wan
@@ -57755,8 +57776,8 @@
 其外=qi wai
 其文=qi wen
 奇伟=qi wei
-纤维蛋白=qian wei dan bai
-纤维化=qian wei hua
+纤维蛋白=xian wei dan bai
+纤维化=xian wei hua
 纤维细胞=qian wei xi bao
 齐物=qi wu
 奇文=qi wen
@@ -57866,7 +57887,7 @@
 强心剂=qiang xin ji
 强行摊派=qiang xing tan pai
 谦逊地=qian xun di
-欺行霸市=qi xing ba shi
+欺行霸市=qi hang ba shi
 清溪=qing xi
 泣血=qi xue
 曲学阿世=qu xue a shi
@@ -57985,7 +58006,7 @@
 亲兄弟明=qin xiong di ming
 亲贤人远=qin xian ren yuan
 瞧县=qiao xian
-跷蹊=qiao xi
+跷蹊=qiao qi
 区星=qu xing
 其先=qi xian
 青虾=qing xia
@@ -58058,7 +58079,7 @@
 强硬派=qiang ying pai
 强硬态度=qiang ying tai du
 七言句=qi yan ju
-轻音乐=qing yin le
+轻音乐=qing yin yue
 圈羊=quan yang
 浅易=qian yi
 气宇不凡=qi yu bu fan
@@ -58099,7 +58120,7 @@
 器乐曲=qi yue qu
 其一据=qi yi ju
 秋叶呀=qiu ye ya
-圈养=quan yang
+圈养=juan yang
 奇异的=qi yi de
 抢银行=qiang yin xing
 期约=qi yue
@@ -58278,7 +58299,7 @@
 企足而待=qi zu er dai
 跷足而得=qiao zu er de
 妻子儿女=qi zi er nv
-强嘴=qiang zui
+强嘴=jiang zui
 其志可嘉=qi zhi ke jia
 期中考试=qi zhong kao shi
 呛着=qiang zhe
@@ -58305,10 +58326,10 @@
 轻质车架=qing zhi che jia
 浅紫色=qian zi se
 强制保险=qiang zhi bao xian
-砌砖=qie zhuan
+砌砖=qi zhuan
 枪枝=qiang zhi
 亲脂性=qin zhi xing
-倾轧=qing zha
+倾轧=qing ya
 强直性=qiang zhi xing
 青藏=qing zang
 曲折重重=qu zhe chong chong
@@ -58401,7 +58422,7 @@
 强直=qiang zhi
 屈折语=qu zhe yu
 枪子儿=qiang zi er
-欠债还钱=qian zhai hai qian
+欠债还钱=qian zhai huan qian
 齐自勉=qi zi mian
 数量=shu liang
 宿老=su lao
@@ -58605,8 +58626,8 @@
 数日=shu ri
 数理=shu li
 室内的=shi nei de
-刹那=sha na
-刹那间=sha na jian
+刹那=cha na
+刹那间=cha na jian
 色氨酸=se an suan
 失而复得=shi er fu de
 失礼地=shi li di
@@ -58678,7 +58699,7 @@
 十年规划=shi nian gui hua
 塞内加尔=sai nei jia er
 思念家乡=si nian jia xiang
-唢呐=suo ne
+唢呐=suo na
 少女懒妇=shao nv lan fu
 瑟弄琴调=se nong qin diao
 锁呐=suo ne
@@ -58718,7 +58739,7 @@
 石蕊试纸=shi rui shi zhi
 深蓝色=shen lan se
 双人近景=shuang ren jin jing
-室内乐=shi nei le
+室内乐=shi nei yue
 塞努福=sai nu fu
 绥棱县=sui leng xian
 疏勒县=shu le xian
@@ -59150,7 +59171,7 @@
 双边会谈=shuang bian hui tan
 双臂=shuang bi
 石壁=shi bi
-上不着天=shang bu zhe tian
+上不着天=shang bu zhao tian
 神不知=shen bu zhi
 胜不骄=sheng bu jiao
 十步香车=shi bu xiang che
@@ -59166,7 +59187,7 @@
 宿弊一清=su bi yi qing
 书本知识=shu ben zhi shi
 势不可当=shi bu ke dang
-树碑立传=shu bei li chuan
+树碑立传=shu bei li zhuan
 稍不=shao bu
 恕不从命=shu bu cong ming
 恕不奉陪=shu bu feng pei
@@ -59220,7 +59241,7 @@
 食不知味=shi bu zhi wei
 食不终味=shi bu zhong wei
 死不足惜=si bu zu xi
-水泊=shui bo
+水泊=shui po
 松柏之茂=song bai zhi mao
 省部级=sheng bu ji
 尚不致命=shang bu zhi ming
@@ -59325,7 +59346,7 @@
 示波镜=shi bo jing
 守备区=shou bei qu
 死不=si bu
-死不了=si bu le
+死不了=si bu liao
 死不承认=si bu cheng ren
 死不要脸=si bu yao lian
 死不带去=si bu dai qu
@@ -59505,7 +59526,7 @@
 山长水远=shan chang shui yuan
 少成若性=shao cheng ruo xing
 神差鬼使=shen cha gui shi
-神出鬼没=shen chu gui mei
+神出鬼没=shen chu gui mo
 思潮起伏=si chao qi fu
 素车白马=su che bai ma
 私藏枪支=si cang qiang zhi
@@ -59594,7 +59615,7 @@
 石菖蒲=shi chang pu
 石材=shi cai
 素称=su cheng
-沙参=sha can
+沙参=sha shen
 深仇=shen chou
 少吃=shao chi
 沈从文=shen cong wen
@@ -59631,7 +59652,7 @@
 缩成=suo cheng
 双重分离=shuang chong fen li
 视错觉=shi cuo jue
-生长素=sheng chang su
+生长素=sheng zhang su
 水成景观=shui cheng jing guan
 射程分布=she cheng fen bu
 顺磁屏蔽=shun ci ping bi
@@ -59685,7 +59706,7 @@
 四川盆地=si chuan pen di
 四处寻找=si chu xun zhao
 四出戏=si chu xi
-生长激素=sheng chang ji su
+生长激素=sheng zhang ji su
 生产大队=sheng chan da dui
 生产合作=sheng chan he zuo
 石崇=shi chong
@@ -59728,7 +59749,7 @@
 深沉不露=shen chen bu lu
 深藏不露=shen cang bu lu
 盛菜=sheng cai
-莎草=sha cao
+莎草=suo cao
 设厂=she chang
 丝虫=si chong
 隋朝人=sui chao ren
@@ -59769,10 +59790,10 @@
 艘次=sou ci
 丝虫病=si chong bing
 矢车菊=shi che ju
-塞擦音=sai ca yin
+塞擦音=se ca yin
 思潮澎湃=si chao peng pai
 生产例会=sheng chan li hui
-宋长老=song chang lao
+宋长老=song zhang lao
 术赤=shu chi
 速度=su du
 侍大将=shi da jiang
@@ -59912,8 +59933,8 @@
 色度计=se du ji
 色度学=se du xue
 射弹=she dan
-首都=shou dou
-首都机场=shou dou ji chang
+首都=shou du
+首都机场=shou du ji chang
 首度=shou du
 似懂非懂=si dong fei dong
 识大体=shi da ti
@@ -59922,7 +59943,7 @@
 谁的=shui de
 食道癌=shi dao ai
 帅呆了=shuai dai le
-山大王=shan da wang
+山大王=shan dai wang
 首都北京=shou dou bei jing
 瘦地=shou di
 识多才广=shi duo cai guang
@@ -59963,7 +59984,7 @@
 水的=shui de
 商都=shang dou
 射电=she dian
-受得了=shou de le
+受得了=shou de liao
 三都=san dou
 倏地点=shu di dian
 石洞壁画=shi dong bi hua
@@ -59983,7 +60004,7 @@
 色带=se dai
 色胆包天=se dan bao tian
 拾得=shi de
-首都在线=shou dou zai xian
+首都在线=shou du zai xian
 生地=sheng di
 射到=she dao
 食窦=shi dou
@@ -59995,7 +60016,7 @@
 甚多=shen duo
 设定的=she ding de
 睡大觉=shui da jue
-数得着=shu de zhe
+数得着=shu de zhao
 色当=se dang
 深的=shen de
 甚大=shen da
@@ -60014,7 +60035,7 @@
 湿地=shi di
 书单=shu dan
 属对=shu dui
-审度=shen du
+审度=shen duo
 酸度=suan du
 私大=si da
 缩到=suo dao
@@ -60047,7 +60068,7 @@
 数的几何=shu de ji he
 速度共振=su du gong zhen
 速度空间=su du kong jian
-速调管=su diao guan
+速调管=su tiao guan
 石碓=shi dui
 石堆=shi dui
 石洞=shi dong
@@ -60120,7 +60141,7 @@
 收得=shou de
 死定了=si ding le
 死得=si de
-似地=si di
+似地=shi de
 私地=si di
 私定终身=si ding zhong shen
 身段匀称=shen duan yun cheng
@@ -60393,7 +60414,7 @@
 税后还贷=shui hou hai dai
 适航=shi hang
 身分不明=shen fen bu ming
-送还=song hai
+送还=song huan
 似乎是=si hu shi
 缩放仪=suo fang yi
 说坏话=shuo huai hua
@@ -60403,7 +60424,7 @@
 说话算话=shuo hua suan hua
 说话算数=shuo hua suan shu
 说慌者=shuo huang zhe
-盛饭=sheng fan
+盛饭=cheng fan
 煞风景=sha feng jing
 谁负责=shui fu ze
 沙和尚=sha he shang
@@ -60478,7 +60499,7 @@
 深红色=shen hong se
 深红=shen hong
 是很多的=shi hen duo de
-什邡=shen fang
+什邡=shi fang
 社会商品=she hui shang pin
 示范区=shi fan qu
 四会=si hui
@@ -60564,7 +60585,7 @@
 是和=shi he
 上会=shang hui
 珊瑚虫=shan hu chong
-司法部长=si fa bu chang
+司法部长=si fa bu zhang
 神魂不定=shen hun bu ding
 社会工作=she hui gong zuo
 食盒=shi he
@@ -60578,7 +60599,7 @@
 水火不相=shui huo bu xiang
 水红=shui hong
 水壶盖=shui hu gai
-水浒传=shui hu chuan
+水浒传=shui hu zhuan
 世风浇薄=shi feng jiao bo
 司法制度=si fa zhi du
 司法院长=si fa yuan chang
@@ -60586,7 +60607,7 @@
 失风被捕=shi feng bei bu
 生化学家=sheng hua xue jia
 生活圈=sheng huo quan
-生还者=sheng hai zhe
+生还者=sheng huan zhe
 石化工业=shi hua gong ye
 石化作用=shi hua zuo yong
 石灰乳=shi hui ru
@@ -61034,7 +61055,7 @@
 丧家狗=sang jia gou
 甚佳=shen jia
 世界和平=shi jie he ping
-世界银行=shi jie yin xing
+世界银行=shi jie yin hang
 世界大国=shi jie da guo
 世界大赛=shi jie da sai
 石景山=shi jing shan
@@ -61083,7 +61104,7 @@
 世界员=shi jie yuan
 什锦陷=shen jin xian
 拾捡=shi jian
-商贾=shang jia
+商贾=shang gu
 守节不回=shou jie bu hui
 手脚冰凉=shou jiao bing liang
 守节不移=shou jie bu yi
@@ -61092,7 +61113,7 @@
 审己度人=shen ji du ren
 死劲=si jin
 善价而估=shan jia er gu
-拾级而上=shi ji er shang
+拾级而上=she ji er shang
 上缴国库=shang jiao guo ku
 山居=shan ju
 水脚=shui jiao
@@ -61103,7 +61124,7 @@
 手脚利索=shou jiao li suo
 三讲两思=san jiang liang si
 释迦牟尼=shi jia mou ni
-睡觉=shui jue
+睡觉=shui jiao
 失脚=shi jiao
 宿疾难医=su ji nan yi
 塞紧=sai jin
@@ -61151,7 +61172,7 @@
 石臼=shi jiu
 石决明=shi jue ming
 三焦俞=san jiao yu
-受降=shou jiang
+受降=shou xiang
 时间常数=shi jian chang shu
 噬菌体=shi jun ti
 史家=shi jia
@@ -61162,7 +61183,7 @@
 塞进=sai jin
 神经核=shen jing he
 势将=shi jiang
-拾级=shi ji
+拾级=she ji
 私家=si jia
 身居=shen ju
 身兼=shen jian
@@ -61185,7 +61206,7 @@
 谁叫=shui jiao
 似锦=si jin
 三角铁=san jiao tie
-审计长=shen ji chang
+审计长=shen ji zhang
 十景=shi jing
 使家庭=shi jia ting
 受惊的=shou jing de
@@ -61210,7 +61231,7 @@
 视觉表象=shi jue biao xiang
 视觉记忆=shi jue ji yi
 视觉皮质=shi jue pi zhi
-神经纤维=shen jing qian wei
+神经纤维=shen jing xian wei
 视觉编码=shi jue bian ma
 视觉艺术=shi jue yi shu
 山间盆地=shan jian pen di
@@ -61259,7 +61280,7 @@
 什锦锉=shen jin cuo
 拾级而下=shi ji er xia
 数九天气=shu jiu tian qi
-什锦=shen jin
+什锦=shi jin
 似角=si jiao
 缩聚=suo ju
 十句=shi ju
@@ -61581,7 +61602,7 @@
 神秘色彩=shen mi se cai
 神秘学=shen mi xue
 色盲患者=se mang huan zhe
-杉木=shan mu
+杉木=sha mu
 梢门=shao men
 松毛虫=song mao chong
 生满地衣=sheng man di yi
@@ -61596,7 +61617,7 @@
 声名大振=sheng ming da zhen
 山鸣谷应=shan ming gu ying
 神秘恐怖=shen mi kong bu
-栅门=shan men
+栅门=zha men
 时髦女孩=shi mao nv hai
 庶免误会=shu mian wu hui
 水米无交=shui mi wu jiao
@@ -62264,7 +62285,7 @@
 四射=si she
 司售人员=si shou ren yuan
 烧蚀体=shao shi ti
-审时度势=shen shi du shi
+审时度势=shen shi duo shi
 刹时间=sha shi jian
 誓师大会=shi shi da hui
 所属单位=suo shu dan wei
@@ -62316,7 +62337,7 @@
 诗书礼乐=shi shu li le
 首鼠模棱=shou shu mo leng
 术数=shu shu
-栓塞=shuan sai
+栓塞=shuan se
 生身母亲=sheng shen mu qin
 杉树=shan shu
 衰飒=shuai sa
@@ -62343,10 +62364,10 @@
 神色自得=shen se zi de
 矢石之间=shi shi zhi jian
 矢石之难=shi shi zhi nan
-省视=sheng shi
+省视=xing shi
 丧身=sang shen
 示数器=shi shu qi
-十四行诗=shi si xing shi
+十四行诗=shi si hang shi
 事实确凿=shi shi que zao
 死说活说=si shuo huo shuo
 素数=su shu
@@ -62359,7 +62380,7 @@
 省市区=sheng shi qu
 少说多做=shao shuo duo zuo
 深受其害=shen shou qi hai
-深深地=shen shen di
+深深地=shen shen de
 水上人家=shui shang ren jia
 深思者=shen si zhe
 水杉=shui shan
@@ -62637,7 +62658,7 @@
 缩水率=suo shui lv
 缩缩=suo suo
 缩缩头=suo suo tou
-耸峙=song shi
+耸峙=song zhi
 螫舌=shi she
 双十革命=shuang shi ge ming
 双手万能=shuang shou wan neng
@@ -62927,7 +62948,7 @@
 熟魏生张=shu wei sheng zhang
 琐尾流离=suo wei liu li
 思维能力=si wei neng li
-司务长=si wu chang
+司务长=si wu zhang
 身亡=shen wang
 伤亡人数=shang wang ren shu
 食物中毒=shi wu zhong du
@@ -62952,7 +62973,7 @@
 首尾两端=shou wei liang duan
 食无求饱=shi wu qiu bao
 商务洽谈=shang wu qia tan
-什物=shen wu
+什物=shi wu
 声纹识别=sheng wen shi bie
 首尾受敌=shou wei shou di
 送往事居=song wang shi ju
@@ -63238,8 +63259,8 @@
 射线作用=she xian zuo yong
 私下地=si xia di
 射线照片=she xian zhao pian
-商行=shang xing
-瘦削=shou xiao
+商行=shang hang
+瘦削=shou xue
 送信人=song xin ren
 市辖区=shi xia qu
 说心里话=shuo xin li hua
@@ -63247,15 +63268,15 @@
 水洗布=shui xi bu
 手写体=shou xie ti
 孙行者=sun xing zhe
-随行就市=sui xing jiu shi
-商厦=shang xia
+随行就市=sui hang jiu shi
+商厦=shang sha
 深巷=shen xiang
 思想保守=si xiang bao shou
 缩小差别=suo xiao cha bie
 蛇芯=she xin
 缩小差距=suo xiao cha ju
 私相传授=si xiang chuan shou
-删削=shan xiao
+删削=shan xue
 思想单纯=si xiang dan chun
 兽性大发=shou xing da fa
 思想堕落=si xiang duo luo
@@ -63303,7 +63324,7 @@
 蛇形=she xing
 蛇性=she xing
 射向=she xiang
-诗行=shi xing
+诗行=shi hang
 顺序的=shun xu de
 麝香石竹=she xiang shi zhu
 遂溪县=sui xi xian
@@ -63376,7 +63397,7 @@
 时谐光波=shi xie guang bo
 舌系带=she xi dai
 时行=shi xing
-世行=shi xing
+世行=shi hang
 识羞=shi xiu
 史学家=shi xue jia
 盛行一时=sheng xing yi shi
@@ -63663,7 +63684,7 @@
 宿夜=su ye
 商约=shang yue
 身孕=shen yun
-锁钥=suo yao
+锁钥=suo yue
 盛意拳拳=sheng yi quan quan
 守约施博=shou yue shi bo
 声严色厉=sheng yan se li
@@ -63671,7 +63692,7 @@
 思忆=si yi
 睡眼惺忪=shui yan xing song
 适应需要=shi ying xu yao
-商业银行=shang ye yin xing
+商业银行=shang ye yin hang
 笋芽=sun ya
 省用足财=sheng yong zu cai
 受益非浅=shou yi fei qian
@@ -63875,9 +63896,9 @@
 摄影术=she ying shu
 摄影艺术=she ying yi shu
 色釉=se you
-塞音=sai yin
+塞音=se yin
 三叶虫=san ye chong
-什叶派=shen ye pai
+什叶派=shi ye pai
 宿营地=su ying di
 舌咽神经=she yan shen jing
 沈阳局=shen yang ju
@@ -64144,7 +64165,7 @@
 盛馔=sheng zhuan
 射中=she zhong
 身在=shen zai
-身着=shen zhe
+身着=shen zhuo
 螫针=shi zhen
 栅子=shan zi
 梢枝=shao zhi
@@ -64348,7 +64369,7 @@
 提炼厂=ti lian chang
 徒劳无益=tu lao wu yi
 徒劳地=tu lao di
-他俩=ta liang
+他俩=ta lia
 体弱多病=ti ruo duo bing
 讨论会=tao lun hui
 土老冒=tu lao mao
@@ -64620,9 +64641,9 @@
 特别强调=te bie qiang diao
 特别地=te bie di
 徒步旅行=tu bu lv xing
-贪便宜=tan bian yi
+贪便宜=tan pian yi
 倘不=tang bu
-讨便宜=tao bian yi
+讨便宜=tao pian yi
 听不进=ting bu jin
 替补队员=ti bu dui yuan
 提拔干部=ti ba gan bu
@@ -64633,7 +64654,7 @@
 填报数据=tian bao shu ju
 填报数字=tian bao shu zi
 塔步=ta bu
-拓本=tuo ben
+拓本=ta ben
 坦白罪行=tan bai zui xing
 塔崩=ta beng
 凸边角=tu bian jiao
@@ -64794,7 +64815,7 @@
 体察=ti cha
 提纯=ti chun
 探查=tan cha
-铜臭=tong chou
+铜臭=tong xiu
 天长日久=tian chang ri jiu
 拖车=tuo che
 体察民情=ti cha min qing
@@ -64851,11 +64872,11 @@
 特称=te cheng
 特差=te cha
 太沉重=tai chen zhong
-调查=tiao cha
+调查=diao cha
 调处=tiao chu
 特此说明=te ci shuo ming
 体裁形式=ti cai xing shi
-听差=ting cha
+听差=ting chai
 通常的=tong chang de
 田村正和=tian cun zheng he
 谭昌盛=tan chang sheng
@@ -64891,10 +64912,10 @@
 同吃同住=tong chi tong zhu
 同长=tong chang
 廷长=ting chang
-亭长=ting chang
+亭长=ting zhang
 突出重围=tu chu chong wei
 唐朝人=tang chao ren
-徒长=tu chang
+徒长=tu zhang
 徒长枝=tu chang zhi
 桐城派=tong cheng pai
 特产地=te chan di
@@ -64990,9 +65011,9 @@
 态度恶劣=tai du e lie
 态度生硬=tai du sheng ying
 体大思精=ti da si jing
-天道好还=tian dao hao hai
+天道好还=tian dao hao huan
 天地经纬=tian di jing wei
-通都大邑=tong dou da yi
+通都大邑=tong du da yi
 团的工作=tuan de gong zuo
 提单=ti dan
 推倒重来=tui dao chong lai
@@ -65205,7 +65226,7 @@
 体会到=ti hui dao
 听好=ting hao
 突发奇想=tu fa qi xiang
-提防=ti fang
+提防=di fang
 天虎音乐=tian hu yin yue
 弹簧=tan huang
 谈虎色变=tan hu se bian
@@ -65219,7 +65240,7 @@
 天翻地覆=tian fan di fu
 天寒地冻=tian han di dong
 调幅=tiao fu
-吐蕃=tu fan
+吐蕃=tu bo
 堂会=tang hui
 套红=tao hong
 听候=ting hou
@@ -65243,9 +65264,9 @@
 铁合金厂=tie he jin chang
 铁合金=tie he jin
 拓荒者=tuo huang zhe
-退还=tui hai
+退还=tui huan
 统分结合=tong fen jie he
-讨还=tao hai
+讨还=tao huan
 太和殿=tai he dian
 天覆地舟=tian fu di zhou
 体肤=ti fu
@@ -65423,7 +65444,7 @@
 桶盖=tong gai
 体改=ti gai
 提供方=ti gong fang
-铜管乐器=tong guan le qi
+铜管乐器=tong guan yue qi
 唐高齐=tang gao qi
 听惯=ting guan
 铁盖=tie gai
@@ -65440,7 +65461,7 @@
 塔杆=ta gan
 陶工=tao gong
 同盖=tong gai
-吐谷浑=tu gu hun
+吐谷浑=tu yu hun
 抬高身价=tai gao shen jia
 推广先进=tui guang xian jin
 推广性=tui guang xing
@@ -65465,7 +65486,7 @@
 铁镐=tie gao
 陶管=tao guan
 体工队=ti gong dui
-铜管乐=tong guan le
+铜管乐=tong guan yue
 坦噶尼喀=tan ga ni ka
 体积=ti ji
 图解教程=tu jie jiao cheng
@@ -65517,7 +65538,7 @@
 调级=tiao ji
 题解=ti jie
 汤剂=tang ji
-投降主义=tou jiang zhu yi
+投降主义=tou xiang zhu yi
 图卷=tu juan
 铁甲车=tie jia che
 铁将军=tie jiang jun
@@ -65529,7 +65550,7 @@
 投井下石=tou jing xia shi
 囤聚=tun ju
 唐家璇=tang jia xuan
-厅局长=ting ju chang
+厅局长=ting ju zhang
 泰极而否=tai ji er fou
 填街塞巷=tian jie sai xiang
 通家之好=tong jia zhi hao
@@ -65547,9 +65568,9 @@
 统计调查=tong ji diao cha
 统计学家=tong ji xue jia
 统计人员=tong ji ren yuan
-讨价还价=tao jia hai jia
+讨价还价=tao jia huan jia
 讨价=tao jia
-投降派=tou jiang pai
+投降派=tou xiang pai
 头角=tou jiao
 藤夹=teng jia
 同济大学=tong ji da xue
@@ -65618,7 +65639,7 @@
 屯籍=tun ji
 凸镜=tu jing
 同居人=tong ju ren
-投降书=tou jiang shu
+投降书=tou xiang shu
 兔脚=tu jiao
 拖家带眷=tuo jia dai juan
 突见=tu jian
@@ -65725,7 +65746,7 @@
 铜模=tong mo
 汤姆斯杯=tang mu si bei
 体面扫地=ti mian sao di
-吞没=tun mei
+吞没=tun mo
 体貌特征=ti mao te zheng
 褪毛=tui mao
 拖麻拽布=tuo ma zhuai bu
@@ -65787,7 +65808,7 @@
 头破血淋=tou po xue lin
 同配生殖=tong pei sheng zhi
 调皮鬼=tiao pi gui
-拓片=tuo pian
+拓片=ta pian
 太平洋的=tai ping yang de
 托普勒泵=tuo pu le beng
 拓扑矩阵=tuo pu ju zhen
@@ -65844,7 +65865,7 @@
 听其自然=ting qi zi ran
 调情=tiao qing
 提挈=ti qie
-兔起鹘落=tu qi gu luo
+兔起鹘落=tu qi hu luo
 啼泣=ti qi
 退亲=tui qin
 提请逮捕=ti qing dai bu
@@ -65899,7 +65920,7 @@
 铜圈=tong quan
 脱期=tuo qi
 提起过=ti qi guo
-图穷匕见=tu qiong bi jian
+图穷匕见=tu qiong bi xian
 天契=tian qi
 太浅=tai qian
 凸起来=tu qi lai
@@ -65924,7 +65945,7 @@
 听其言=ting qi yan
 听起=ting qi
 天青石=tian qing shi
-碳纤维=tan qian wei
+碳纤维=tan xian wei
 体气渐衰=ti qi jian shuai
 提升=ti sheng
 统率=tong shuai
@@ -65993,7 +66014,7 @@
 图书卡=tu shu ka
 同时期=tong shi qi
 铁石=tie shi
-搪塞=tang sai
+搪塞=tang se
 投身于=tou shen yu
 提升间=ti sheng jian
 条石=tiao shi
@@ -66020,7 +66041,7 @@
 铁勺=tie shao
 体式=ti shi
 舔食=tian shi
-填塞=tian sai
+填塞=tian se
 提申=ti shen
 讨是寻非=tao shi xun fei
 桃色新闻=tao se xin wen
@@ -66038,7 +66059,7 @@
 通什市=tong shen shi
 脱髓鞘=tuo sui qiao
 土石=tu shi
-塔什干=ta shen gan
+塔什干=ta shi gan
 听谁=ting shui
 同身寸=tong shen cun
 甜适=tian shi
@@ -66049,7 +66070,7 @@
 通缩=tong suo
 通说=tong shuo
 提示符=ti shi fu
-唐三藏=tang san cang
+唐三藏=tang san zang
 替身使者=ti shen shi zhe
 特殊系=te shu xi
 提示法=ti shi fa
@@ -66071,7 +66092,7 @@
 陶塑=tao su
 褪色剂=tui se ji
 梯思梯=ti si ti
-土生土长=tu sheng tu chang
+土生土长=tu sheng tu zhang
 摊手摊脚=tan shou tan jiao
 天山山脉=tian shan shan mai
 天山南路=tian shan nan lu
@@ -66464,7 +66485,7 @@
 退行=tui xing
 淌血=tang xue
 天蝎座=tian xie zuo
-太行山=tai xing shan
+太行山=tai hang shan
 透信=tou xin
 天下一家=tian xia yi jia
 天下本无=tian xia ben wu
@@ -66555,7 +66576,7 @@
 陶冶性情=tao ye xing qing
 陶冶情操=tao ye qing cao
 停云落月=ting yun luo yue
-拓印=tuo yin
+拓印=ta yin
 头晕地=tou yun di
 退一步说=tui yi bu shuo
 体育界=ti yu jie
@@ -66614,9 +66635,9 @@
 糖原分解=tang yuan fen jie
 提喻=ti yu
 徒有其表=tu you qi biao
-倘佯=tang yang
+倘佯=chang yang
 体用=ti yong
-调用=tiao yong
+调用=diao yong
 童言无忌=tong yan wu ji
 天远地隔=tian yuan di ge
 听音=ting yin
@@ -66751,7 +66772,7 @@
 天姿国色=tian zi guo se
 塔钟=ta zhong
 通知单=tong zhi dan
-驮子=tuo zi
+驮子=duo zi
 添枝接叶=tian zhi jie ye
 头足倒置=tou zu dao zhi
 推燥居湿=tui zao ju shi
@@ -66778,7 +66799,7 @@
 投资信托=tou zi xin tuo
 通知照会=tong zhi zhao hui
 苔状纤维=tai zhuang qian wei
-太子参=tai zi can
+太子参=tai zi shen
 脱阻抑的=tuo zu yi de
 听者=ting zhe
 同宗配合=tong zong pei he
@@ -66789,7 +66810,7 @@
 提钻=ti zuan
 调至=tiao zhi
 听者有心=ting zhe you xin
-调值=tiao zhi
+调值=diao zhi
 托着=tuo zhe
 体总=ti zong
 贴着=tie zhe
@@ -67086,7 +67107,7 @@
 渭南=wei nan
 万安=wan an
 万荣=wan rong
-未了=wei le
+未了=wei liao
 万宁=wan ning
 无人区=wu ren qu
 涡沦=wo lun
@@ -67096,11 +67117,11 @@
 网络电话=wang luo dian hua
 渭然长叹=wei ran chang tan
 尾楼=wei lou
-尉犁县=wei li xian
+尉犁县=yu li xian
 渭南市=wei nan shi
 万荣县=wan rong xian
 万宁县=wan ning xian
-尉犁=wei li
+尉犁=yu li
 王乐泉=wang le quan
 韦勒克=wei le ke
 王安石=wang an shi
@@ -67240,7 +67261,7 @@
 微不足道=wei bu zu dao
 玩不过来=wan bu guo lai
 万不得已=wan bu de yi
-忘不了=wang bu le
+忘不了=wang bu liao
 微波炉=wei bo lu
 五百=wu bai
 无标题=wu biao ti
@@ -67303,7 +67324,7 @@
 胃部不适=wei bu bu shi
 吻遍=wen bian
 误扁=wu bian
-微薄=wei bao
+微薄=wei bo
 微波荡漾=wei bo dang yang
 无边的=wu bian de
 外表的=wai biao de
@@ -67396,7 +67417,7 @@
 为丛驱雀=wei cong qu que
 无耻谰言=wu chi lan yan
 无耻之尤=wu chi zhi you
-乌兹别克=wu ci bie ke
+乌兹别克=wu zi bie ke
 枉尺直寻=wang chi zhi xun
 稳吃三注=wen chi san zhu
 外厂=wai chang
@@ -67555,7 +67576,7 @@
 五大州=wu da zhou
 沃地=wo di
 伟大成就=wei da cheng jiu
-无的放矢=wu de fang shi
+无的放矢=wu di fang shi
 无睹=wu du
 无帝=wu di
 伟大光荣=wei da guang rong
@@ -67569,7 +67590,7 @@
 亡党亡国=wang dang wang guo
 稳打稳扎=wen da wen zha
 伟大祖国=wei da zu guo
-歪打正着=wai da zheng zhe
+歪打正着=wai da zheng zhao
 无定形=wu ding xing
 无端指责=wu duan zhi ze
 无弹性=wu dan xing
@@ -67614,7 +67635,7 @@
 忘得=wang de
 亡党=wang dang
 握得=wo de
-瓦杜兹=wa du ci
+瓦杜兹=wa du zi
 温得和克=wen de he ke
 袜底=wa di
 晚的=wan de
@@ -67779,7 +67800,7 @@
 维护集体=wei hu ji ti
 王侯将相=wang hou jiang xiang
 婉和=wan he
-文蛤=wen ha
+文蛤=wen ge
 乌蛤=wu ha
 万红千紫=wan hong qian zi
 往还=wang hai
@@ -67838,7 +67859,7 @@
 我和=wo he
 我会=wo hui
 围海造地=wei hai zao di
-涡河=wo he
+涡河=guo he
 亡父=wang fu
 五胡十六=wu hu shi liu
 五划=wu hua
@@ -68098,7 +68119,7 @@
 无间是非=wu jian shi fei
 无噍类矣=wu jiao lei yi
 五角六张=wu jiao liu zhang
-外交部长=wai jiao bu chang
+外交部长=wai jiao bu zhang
 外交人员=wai jiao ren yuan
 物价管理=wu jia guan li
 物价上涨=wu jia shang zhang
@@ -68121,7 +68142,7 @@
 万机=wan ji
 万钧=wan jun
 无家可奔=wu jia ke ben
-午觉=wu jue
+午觉=wu jiao
 未见=wei jian
 蜗角虚名=wo jiao xu ming
 文件系统=wen jian xi tong
@@ -68466,7 +68487,7 @@
 万签插架=wan qian cha jia
 忘其所以=wang qi suo yi
 慰情胜无=wei qing sheng wu
-温情脉脉=wen qing mai mai
+温情脉脉=wen qing mo mo
 握拳透爪=wo quan tou zhua
 五雀六燕=wu que liu yan
 胃切除术=wei qie chu shu
@@ -68513,7 +68534,7 @@
 无穷的=wu qiong de
 王茜=wang qian
 万绮雯=wan qi wen
-万俟=wan qi
+万俟=mo qi
 围砌=wei qie
 外群体=wai qun ti
 屋前空地=wu qian kong di
@@ -68722,7 +68743,7 @@
 温宿县=wen su xian
 万山特区=wan shan te qu
 尉氏县=wei shi xian
-乌什=wu shen
+乌什=wu shi
 温宿=wen su
 王思齐=wang si qi
 萎缩性=wei suo xing
@@ -68933,7 +68954,7 @@
 万望=wan wang
 万勿=wan wu
 崴嵬=wei wei
-呜呜咽咽=wu wu yan yan
+呜呜咽咽=wu wu ye ye
 五五波=wu wu bo
 五位数=wu wei shu
 五万人=wu wan ren
@@ -69031,7 +69052,7 @@
 卫星通信=wei xing tong xin
 万县=wan xian
 万象=wan xiang
-威吓=wei xia
+威吓=wei he
 万象森罗=wan xiang sen luo
 畏葸不前=wei xi bu qian
 我心如秤=wo xin ru cheng
@@ -69057,7 +69078,7 @@
 无限公司=wu xian gong si
 无瑕=wu xia
 屋下盖尾=wu xia gai wei
-武行=wu xing
+武行=wu hang
 武戏=wu xi
 屋下架尾=wu xia jia wei
 无效劳动=wu xiao lao dong
@@ -69087,14 +69108,14 @@
 无嫌疑=wu xian yi
 涡旋形=wo xuan xing
 涡旋=wo xuan
-外行人=wai xing ren
+外行人=wai hang ren
 无性=wu xing
 无线通信=wu xian tong xin
 维修车间=wei xiu che jian
 五星上将=wu xing shang jiang
 无须鳕=wu xu xue
 威信县=wei xin xian
-蔚县=wei xian
+蔚县=yu xian
 无锡县=wu xi xian
 无限性=wu xian xing
 无息=wu xi
@@ -69132,7 +69153,7 @@
 文信国=wen xin guo
 文学系=wen xue xi
 文献会=wen xian hui
-外行话=wai xing hua
+外行话=wai hang hua
 外校学生=wai xiao xue sheng
 戊戌政变=wu xu zheng bian
 危险区=wei xian qu
@@ -69243,7 +69264,7 @@
 无庸赘述=wu yong zhui shu
 宛蜒行进=wan yan xing jin
 外语系=wai yu xi
-委员长=wei yuan chang
+委员长=wei yuan zhang
 瘟疫区=wen yi qu
 文艺晚会=wen yi wan hui
 文艺会演=wen yi hui yan
@@ -69258,7 +69279,7 @@
 无原则=wu yuan ze
 无意之中=wu yi zhi zhong
 无一不备=wu yi bu bei
-未雨绸缪=wei yu chou miu
+未雨绸缪=wei yu chou mou
 无涯=wu ya
 无艺=wu yi
 无遗=wu yi
@@ -69267,7 +69288,7 @@
 无余=wu yu
 无由=wu you
 无援=wu yuan
-呜咽=wu yan
+呜咽=wu ye
 亡友=wang you
 万语千言=wan yu qian yan
 无业人员=wu ye ren yuan
@@ -69289,7 +69310,7 @@
 无怨无悔=wu yuan wu hui
 无雨=wu yu
 万源=wan yuan
-涡阳=wo yang
+涡阳=guo yang
 万源县=wan yuan xian
 涡阳县=wo yang xian
 无印良品=wu yin liang pin
@@ -69672,10 +69693,10 @@
 西南地区=xi nan di qu
 西欧国家=xi ou guo jia
 西南大风=xi nan da feng
-行列=xing lie
+行列=hang lie
 行路=xing lu
 系列产品=xi lie chan pin
-血淋淋=xue lin lin
+血淋淋=xie lin lin
 系列丛书=xi lie cong shu
 血尿=xue niao
 血凝=xue ning
@@ -69689,7 +69710,7 @@
 信任别人=xin ren bie ren
 信任他人=xin ren ta ren
 享乐主义=xiang le zhu yi
-嫌恶=xian e
+嫌恶=xian wu
 夏令时=xia ling shi
 馅儿饼=xian er bing
 修理厂=xiu li chang
@@ -69697,7 +69718,7 @@
 小妞儿=xiao niu er
 西南非=xi nan fei
 行人情=xing ren qing
-弦乐器=xian le qi
+弦乐器=xian yue qi
 系铃解铃=xi ling jie ling
 系缆=xi lan
 血癌=xue ai
@@ -69709,7 +69730,7 @@
 险恶用心=xian e yong xin
 响遏云行=xiang e yun xing
 洗流=xi liu
-泄露=xie lu
+泄露=xie lou
 洗脸=xi lian
 系列报道=xi lie bao dao
 血流成杵=xue liu cheng chu
@@ -69746,7 +69767,7 @@
 嚣然=xiao ran
 血肉模糊=xue rou mo hu
 信任危机=xin ren wei ji
-削弱=xiao ruo
+削弱=xue ruo
 戏日=xi ri
 先人着鞭=xian ren zhe bian
 血肉之躯=xue rou zhi qu
@@ -69803,7 +69824,7 @@
 邪恶的=xie e de
 虚弱的=xu ruo de
 邪恶轴心=xie e zhou xin
-巷弄=xiang nong
+巷弄=xiang long
 陷溺=xian ni
 戏论=xi lun
 夏腊=xia la
@@ -69847,7 +69868,7 @@
 校内=xiao nei
 写了=xie le
 吓了=xia le
-行列式=xing lie shi
+行列式=hang lie shi
 想了个=xiang le ge
 协理员=xie li yuan
 斜拉桥=xie la qiao
@@ -69930,7 +69951,7 @@
 洗脑术=xi nao shu
 洗脸盆=xi lian pen
 泄了=xie le
-相率=xiang lv
+相率=xiang shuai
 相捋=xiang lv
 香蜡店=xiang la dian
 夏令时间=xia ling shi jian
@@ -70046,7 +70067,7 @@
 闲不住=xian bu zhu
 细胞核=xi bao he
 谐波=xie bo
-行帮=xing bang
+行帮=hang bang
 象拔蚌=xiang ba bang
 吓不倒=xia bu dao
 小不点=xiao bu dian
@@ -70083,7 +70104,7 @@
 洗把=xi ba
 象不象=xiang bu xiang
 勋伯格=xun bo ge
-下不了台=xia bu le tai
+下不了台=xia bu liao tai
 校巴=xiao ba
 须刨=xu bao
 小布什=xiao bu shen
@@ -70115,7 +70136,7 @@
 血崩=xue beng
 小臂=xiao bi
 下不来=xia bu lai
-系泊=xi bo
+系泊=ji bo
 系舶=xi bo
 下不去=xia bu qu
 下半身=xia ban shen
@@ -70171,10 +70192,10 @@
 献曝=xian bao
 携伴参加=xie ban can jia
 响遍=xiang bian
-行辈=xing bei
+行辈=hang bei
 夏播=xia bo
 巡边员=xun bian yuan
-下不着地=xia bu zhe di
+下不着地=xia bu zhao di
 小白脸儿=xiao bai lian er
 谢不当=xie bu dang
 萧半和=xiao ban he
@@ -70249,14 +70270,14 @@
 宣传报道=xuan chuan bao dao
 宣传工作=xuan chuan gong zuo
 宣传教育=xuan chuan jiao yu
-宣传部长=xuan chuan bu chang
+宣传部长=xuan chuan bu zhang
 宣传部=xuan chuan bu
 宣传性=xuan chuan xing
 宣传科=xuan chuan ke
 相称=xiang cheng
 相差悬殊=xiang cha xuan shu
 西城区=xi cheng qu
-行长=xing chang
+行长=hang zhang
 血沉=xue chen
 向侧面=xiang ce mian
 新长征=xin chang zheng
@@ -70283,17 +70304,17 @@
 虚辞滥调=xu ci lan diao
 消除矛盾=xiao chu mao dun
 宣传媒体=xuan chuan mei ti
-校场=xiao chang
+校场=jiao chang
 系词=xi ci
 铣床=xi chuang
 信从=xin cong
-信差=xin cha
+信差=xin chai
 宣传煽动=xuan chuan shan dong
 协查通报=xie cha tong bao
 雪藏=xue cang
 斜插=xie cha
 询查=xun cha
-胸椎=xiong chui
+胸椎=xiong zhui
 校长助理=xiao chang zhu li
 现场会议=xian chang hui yi
 下沉的人=xia chen de ren
@@ -70364,7 +70385,7 @@
 西藏文=xi cang wen
 西藏地方=xi cang di fang
 西藏自治=xi cang zi zhi
-西藏路=xi cang lu
+西藏路=xi zang lu
 吸虫=xi chong
 系出名门=xi chu ming men
 辛丑和约=xin chou he yue
@@ -70417,7 +70438,7 @@
 宣传弹=xuan chuan dan
 项长老=xiang chang lao
 奚长老=xi chang lao
-徐长老=xu chang lao
+徐长老=xu zhang lao
 行痴=xing chi
 行动=xing dong
 行动力=xing dong li
@@ -70480,13 +70501,13 @@
 斜度=xie du
 续读=xu du
 泄底=xie di
-巷道=xiang dao
+巷道=hang dao
 谐调=xie diao
 隙大墙坏=xi da qiang huai
 细大不捐=xi da bu juan
 先得我心=xian de wo xin
 小大由之=xiao da you zhi
-校订=xiao ding
+校订=jiao ding
 校党委=xiao dang wei
 想得开=xiang de kai
 相当规模=xiang dang gui mo
@@ -70497,7 +70518,7 @@
 校对室=xiao dui shi
 行动上=xing dong shang
 行动计划=xing dong ji hua
-行当=xing dang
+行当=hang dang
 向地性=xiang di xing
 行动迟缓=xing dong chi huan
 信贷资金=xin dai zi jin
@@ -70507,7 +70528,7 @@
 响铛铛=xiang dang dang
 洗涤剂=xi di ji
 行道树=xing dao shu
-小队长=xiao dui chang
+小队长=xiao dui zhang
 下大本钱=xia da ben qian
 细大不逾=xi da bu yu
 行短才高=xing duan cai gao
@@ -70534,7 +70555,7 @@
 形单只影=xing dan zhi ying
 席地履厚=xi di lv hou
 协调发展=xie diao fa zhan
-协调会=xie diao hui
+协调会=xie tiao hui
 协调一致=xie diao yi zhi
 协调官=xie diao guan
 雪堆=xue dui
@@ -70567,7 +70588,7 @@
 信达=xin da
 信贷科=xin dai ke
 下的=xia de
-圩堤=xu di
+圩堤=wei di
 显得出众=xian de chu zhong
 消毒碗柜=xiao du wan gui
 响度=xiang du
@@ -70629,7 +70650,7 @@
 先调=xian diao
 先读=xian du
 行大礼=xing da li
-行东=xing dong
+行东=hang dong
 行动不便=xing dong bu bian
 行动自如=xing dong zi ru
 行动敏捷=xing dong min jie
@@ -70722,7 +70743,7 @@
 乡丁=xiang ding
 幸得=xing de
 现地=xian di
-校点=xiao dian
+校点=jiao dian
 雄大=xiong da
 小刀会=xiao dao hui
 信贷员=xin dai yuan
@@ -70730,7 +70751,7 @@
 血刀老祖=xue dao lao zu
 行颠=xing dian
 向大年=xiang da nian
-校对=xiao dui
+校对=jiao dui
 熊到底了=xiong dao di le
 血翡翠=xue fei cui
 学会=xue hui
@@ -70827,7 +70848,7 @@
 血红蛋白=xue hong dan bai
 血红素=xue hong su
 向后转=xiang hou zhuan
-行话=xing hua
+行话=hang hua
 血红色=xue hong se
 信风=xin feng
 信号器=xin hao qi
@@ -70840,7 +70861,7 @@
 相反数=xiang fan shu
 小孩儿=xiao hai er
 血糊糊=xue hu hu
-校核=xiao he
+校核=jiao he
 雄风不减=xiong feng bu jian
 系风捕景=xi feng bu jing
 信访部门=xin fang bu men
@@ -70859,7 +70880,7 @@
 行否=xing fou
 信佛=xin fo
 削方为圆=xiao fang wei yuan
-削发=xiao fa
+削发=xue fa
 斜风细雨=xie feng xi yu
 信奉宗教=xin feng zong jiao
 心腹爪牙=xin fu zhua ya
@@ -70915,7 +70936,7 @@
 吓昏=xia hun
 心房颤动=xin fang chan dong
 朽坏=xiu huai
-行号=xing hao
+行号=hang hao
 寻芳=xun fang
 信号肽=xin hao tai
 信号转导=xin hao zhuan dao
@@ -71106,7 +71127,7 @@
 洗垢匿暇=xi gou ni xia
 铣工=xi gong
 絮聒=xu guo
-行规=xing gui
+行规=hang gui
 下岗人员=xia gang ren yuan
 信管=xin guan
 洗锅刷碗=xi guo shua wan
@@ -71225,7 +71246,7 @@
 夏季=xia ji
 香蕉=xiang jiao
 心绞痛=xin jiao tong
-心肌梗塞=xin ji geng sai
+心肌梗塞=xin ji geng se
 夏家店=xia jia dian
 信件=xin jian
 小家子气=xiao jia zi qi
@@ -71260,7 +71281,7 @@
 写景=xie jing
 血迹斑斑=xue ji ban ban
 犀角=xi jiao
-解甲归田=xie jia gui tian
+解甲归田=jie jia gui tian
 穴居=xue ju
 性解放=xing jie fang
 小家碧玉=xiao jia bi yu
@@ -71284,20 +71305,20 @@
 性急的人=xing ji de ren
 销价=xiao jia
 想家=xiang jia
-行家=xing jia
+行家=hang jia
 先进单位=xian jin dan wei
 先进国家=xian jin guo jia
 先进技术=xian jin ji shu
 先进思想=xian jin si xiang
-行距=xing ju
+行距=hang ju
 新旧体制=xin jiu ti zhi
 闲居家中=xian ju jia zhong
 细嚼慢咽=xi jiao man yan
 谢绝参观=xie jue can guan
 雄赳赳地=xiong jiu jiu di
-行家里手=xing jia li shou
+行家里手=hang jia li shou
 香蕉水=xiang jiao shui
-雄劲=xiong jin
+雄劲=xiong jing
 泻劲=xie jin
 下级菜单=xia ji cai dan
 刑警大队=xing jing da dui
@@ -71320,8 +71341,8 @@
 消极思想=xiao ji si xiang
 习见=xi jian
 线脚=xian jiao
-削减=xiao jian
-削价=xiao jia
+削减=xue jian
+削价=xue jia
 削尖=xiao jian
 先觉先知=xian jue xian zhi
 穴居野处=xue ju ye chu
@@ -71355,7 +71376,7 @@
 学家=xue jia
 心肌缺血=xin ji que xue
 校际=xiao ji
-行间=xing jian
+行间=hang jian
 血竭=xue jie
 羞矜=xiu jin
 巡缉=xun ji
@@ -71395,7 +71416,7 @@
 穴居野外=xue ju ye wai
 虚己以听=xu ji yi ting
 心惊胆颤=xin jing dan chan
-系紧=xi jin
+系紧=ji jin
 邪劲=xie jin
 下句话=xia ju hua
 小角=xiao jiao
@@ -71494,10 +71515,10 @@
 巷口=xiang kou
 献可替否=xian ke ti fou
 心宽体胖=xin kuan ti pang
-校勘=xiao kan
+校勘=jiao kan
 血口=xue kou
 小康之家=xiao kang zhi jia
-行款=xing kuan
+行款=hang kuan
 笑可藏刀=xiao ke cang dao
 小楷=xiao kai
 血库=xue ku
@@ -71523,7 +71544,7 @@
 西康省=xi kang sheng
 系刊=xi kan
 信口胡说=xin kou hu shuo
-校勘学=xiao kan xue
+校勘学=jiao kan xue
 溪口国小=xi kou guo xiao
 嘘开=xu kai
 戏考=xi kao
@@ -71534,7 +71555,7 @@
 畜牧业=xu mu ye
 心满意足=xin man yi zu
 邪门=xie men
-像模像样=xiang mo xiang yang
+像模像样=xiang mu xiang yang
 夏木=xia mu
 戏门=xi men
 喜脉=xi mai
@@ -71561,7 +71582,7 @@
 迅猛地=xun meng di
 凶猛地=xiong meng di
 新模式=xin mo shi
-虾蟆=xia ma
+虾蟆=ha ma
 循名校实=xun ming xiao shi
 项目名称=xiang mu ming cheng
 须眉男儿=xu mei nan er
@@ -71646,9 +71667,9 @@
 虾皮=xia pi
 血盆大口=xue pen da kou
 恤迫忽远=xu po hu yuan
-杏脯=xing pu
+杏脯=xing fu
 新派=xin pai
-削平=xiao ping
+削平=xue ping
 斜畔=xie pan
 削皮=xiao pi
 响炮=xiang pao
@@ -71749,11 +71770,11 @@
 戏曲片=xi qu pian
 羞怯=xiu qie
 省亲会友=xing qin hui you
-雪茄烟=xue qie yan
+雪茄烟=xue jia yan
 限期完成=xian qi wan cheng
 歙漆阿胶=xi qi a jiao
 相去无几=xiang qu wu ji
-行情=xing qing
+行情=hang qing
 行期=xing qi
 血球=xue qiu
 辛炔=xin que
@@ -71762,8 +71783,8 @@
 乡亲们=xiang qin men
 小汽车=xiao qi che
 蹊跷作怪=xi qiao zuo guai
-蹊跷=xi qiao
-雪茄=xue qie
+蹊跷=qi qiao
+雪茄=xue jia
 溪渠=xi qu
 洗钱=xi qian
 学浅才疏=xue qian cai shu
@@ -71994,7 +72015,7 @@
 铣蚀=xi shi
 相思豆=xiang si dou
 相似之处=xiang si zhi chu
-行市=xing shi
+行市=hang shi
 行使职权=xing shi zhi quan
 行使主权=xing shi zhu quan
 血色素=xue se su
@@ -72286,7 +72307,7 @@
 系统论=xi tong lun
 小团体=xiao tuan ti
 信天翁=xin tian weng
-圩田=xu tian
+圩田=wei tian
 信托公司=xin tuo gong si
 熏天吓地=xun tian xia di
 吁叹=xu tan
@@ -72294,7 +72315,7 @@
 行同陌路=xing tong mo lu
 铣铁=xi tie
 系统软件=xi tong ruan jian
-削铁如泥=xiao tie ru ni
+削铁如泥=xue tie ru ni
 星体=xing ti
 信托投资=xin tuo tou zi
 下体=xia ti
@@ -72429,7 +72450,7 @@
 新闻媒体=xin wen mei ti
 行为能力=xing wei neng li
 心无旁骛=xin wu pang wu
-行伍=xing wu
+行伍=hang wu
 新闻提要=xin wen ti yao
 寻味=xun wei
 新闻宣传=xin wen xuan chuan
@@ -72629,7 +72650,7 @@
 欣喜万分=xin xi wan fen
 信心危机=xin xin wei ji
 学习心得=xue xi xin de
-莘莘学子=xin xin xue zi
+莘莘学子=shen shen xue zi
 邪心=xie xin
 小心眼儿=xiao xin yan er
 星行夜归=xing xing ye gui
@@ -72646,7 +72667,7 @@
 消息闭塞=xiao xi bi sai
 小型赛车=xiao xing sai che
 肖像画家=xiao xiang hua jia
-歙县=xi xian
+歙县=she xian
 校训=xiao xun
 絮絮叨叨=xu xu dao dao
 形象艺术=xing xiang yi shu
@@ -72917,12 +72938,12 @@
 宵衣旰食=xiao yi gan shi
 逍遥自得=xiao yao zi de
 小眼薄皮=xiao yan bo pi
-虚与委蛇=xu yu wei she
+虚与委蛇=xu yu wei yi
 炫玉贾石=xuan yu jia shi
 心眼儿=xin yan er
 象样儿=xiang yang er
 象样的=xiang yang de
-行业=xing ye
+行业=hang ye
 系于=xi yu
 血液学=xue ye xue
 血晕=xue yun
@@ -72938,7 +72959,7 @@
 享有盛誉=xiang you sheng yu
 行业管理=xing ye guan li
 小叶杨=xiao ye yang
-校阅=xiao yue
+校阅=jiao yue
 夕烟=xi yan
 涎液=xian ye
 洗冤=xi yuan
@@ -72949,7 +72970,7 @@
 夏耘=xia yun
 夏衣=xia yi
 响应号召=xiang ying hao zhao
-校样=xiao yang
+校样=jiao yang
 鲜衣美食=xian yi mei shi
 血印=xue yin
 稀有气体=xi you qi ti
@@ -72994,7 +73015,7 @@
 荥阳=xing yang
 下咽=xia yan
 心俞=xin yu
-西洋参=xi yang can
+西洋参=xi yang shen
 血药浓度=xue yao nong du
 血源性=xue yuan xing
 血影蛋白=xue ying dan bai
@@ -73009,7 +73030,7 @@
 先予执行=xian yu zhi xing
 信用联社=xin yong lian she
 夕阳红=xi yang hong
-圩垸=xu yuan
+圩垸=wei yuan
 稀有的=xi you de
 新颖的=xin ying de
 幸运的=xing yun de
@@ -73238,8 +73259,8 @@
 旋转乾坤=xuan zhuan qian kun
 寻枝摘叶=xun zhi zhai ye
 铣轧=xi zha
-校正=xiao zheng
-校准=xiao zhun
+校正=jiao zheng
+校准=jiao zhun
 醒着=xing zhe
 行政村=xing zheng cun
 行政法=xing zheng fa
@@ -73295,7 +73316,7 @@
 协作区=xie zuo qu
 协作单位=xie zuo dan wei
 协作关系=xie zuo guan xi
-小组长=xiao zu chang
+小组长=xiao zu zhang
 小组会=xiao zu hui
 洗澡间=xi zao jian
 显著特点=xian zhu te dian
@@ -73327,7 +73348,7 @@
 新州区=xin zhou qu
 西藏电话=xi zang dian hua
 厦中=xia zhong
-校注=xiao zhu
+校注=jiao zhu
 行政长官=xing zheng chang guan
 夏泽=xia ze
 信增=xin zeng
@@ -73374,7 +73395,7 @@
 选择定则=xuan ze ding ze
 斜轴牙=xie zhou ya
 下着=xia zhe
-圩子=xu zi
+圩子=wei zi
 衔着=xian zhe
 系着=xi zhe
 镶着=xiang zhe
@@ -73448,7 +73469,7 @@
 寻找失物=xun zhao shi wu
 象徵主义=xiang zheng zhu yi
 象徵着=xiang zheng zhe
-乡镇长=xiang zhen chang
+乡镇长=xiang zhen zhang
 闲着没事=xian zhe mei shi
 新制度=xin zhi du
 写作家=xie zuo jia
@@ -73473,9 +73494,9 @@
 涎着脸=xian zhe lian
 旋转体=xuan zhuan ti
 夏胄=xia zhou
-削足适履=xiao zu shi lv
+削足适履=xue zu shi lv
 辛子奇=xin zi qi
-一了百了=yi le bai le
+一了百了=yi liao bai liao
 幼女=you nv
 有来无回=you lai wu hui
 英儿=ying er
@@ -73607,15 +73628,15 @@
 有案不立=you an bu li
 压案不查=ya an bu cha
 有案不办=you an bu ban
-鸭绿江=ya lv jiang
+鸭绿江=ya lu jiang
 以例说明=yi li shuo ming
 银南=yin nan
-音乐厅=yin le ting
+音乐厅=yin yue ting
 冶炼厂=ye lian chang
 娱乐场所=yu le chang suo
 娱乐活动=yu le huo dong
 妖娆地=yao rao di
-仡佬=yi lao
+仡佬=ge lao
 优良传统=you liang chuan tong
 优良品种=you liang pin zhong
 依赖思想=yi lai si xiang
@@ -73636,7 +73657,7 @@
 元恶=yuan e
 养儿防老=yang er fang lao
 幼儿教师=you er jiao shi
-吟哦=yin o
+吟哦=yin e
 员额=yuan e
 衣蛾=yi e
 夜蛾=ye e
@@ -73649,7 +73670,7 @@
 涌流=yong liu
 油绿=you lv
 一男半女=yi nan ban nv
-一鳞半爪=yi lin ban zhua
+一鳞半爪=yi lin ban zhao
 严厉查处=yan li cha chu
 饮露餐风=yin lu can feng
 扬铃打鼓=yang ling da gu
@@ -73737,7 +73758,7 @@
 娱乐界=yu le jie
 伊丽莎白=yi li sha bai
 依那普利=yi na pu li
-仡佬族=yi lao zu
+仡佬族=ge lao zu
 音乐欣赏=yin le xin shang
 叶丽仪=ye li yi
 乐理=yue li
@@ -73757,7 +73778,7 @@
 杨若兮=yang ruo xi
 姚乐怡=yao le yi
 余安安=yu an an
-雅乐=ya le
+雅乐=ya yue
 蕴酿=yun niang
 验尿=yan niao
 叶兰=ye lan
@@ -73856,11 +73877,11 @@
 约略为=yue lve wei
 英日同盟=ying ri tong meng
 要了=yao le
-音乐性=yin le xing
-音乐界=yin le jie
+音乐性=yin yue xing
+音乐界=yin yue jie
 音乐演奏=yin le yan zou
-音乐剧=yin le ju
-音乐学院=yin le xue yuan
+音乐剧=yin yue ju
+音乐学院=yin yue xue yuan
 音乐营=yin le ying
 员林市=yuan lin shi
 娱乐版=yu le ban
@@ -73886,7 +73907,7 @@
 摇了一下=yao le yi xia
 烟岸=yan an
 爷儿=ye er
-爷儿俩=ye er liang
+爷儿俩=ye er lia
 爷儿们=ye er men
 叶尼基河=ye ni ji he
 叶尼塞河=ye ni sai he
@@ -74040,13 +74061,13 @@
 鹬蚌持争=yu bang chi zheng
 有暴风雨=you bao feng yu
 压不碎=ya bu sui
-用不着=yong bu zhe
+用不着=yong bu zhao
 言不谙典=yan bu an dian
 永不背叛=yong bu bei pan
 永不变心=yong bu bian xin
 压扁=ya bian
 义不辞难=yi bu ci nan
-一般地说=yi ban di shuo
+一般地说=yi ban de shuo
 烟波钓徒=yan bo diao tu
 言不逮意=yan bu dai yi
 言不二价=yan bu er jia
@@ -74225,7 +74246,7 @@
 阴曹地府=yin cao di fu
 又臭又长=you chou you chang
 严惩不贷=yan cheng bu dai
-邮差=you cha
+邮差=you chai
 有吃有穿=you chi you chuan
 永垂不朽=yong chui bu xiu
 有吃有喝=you chi you he
@@ -74269,8 +74290,8 @@
 阴差阳错=yin cha yang cuo
 隐藏处=yin cang chu
 烟场=yan chang
-匀称=yun cheng
-钥匙圈=yao chi quan
+匀称=yun chen
+钥匙圈=yao shi quan
 延长时间=yan chang shi jian
 养虫室=yang chong shi
 育才路=yu cai lu
@@ -74314,7 +74335,7 @@
 洋参=yang can
 药匙=yao chi
 孕畜=yun chu
-腰椎=yao chui
+腰椎=yao zhui
 有差错=you cha cuo
 遥测技术=yao ce ji shu
 严查=yan cha
@@ -74441,7 +74462,7 @@
 驿车=yi che
 艳称=yan cheng
 盐埕区=yan cheng qu
-钥匙孔=yao chi kong
+钥匙孔=yao shi kong
 杨传堂=yang chuan tang
 音长=yin chang
 诱虫灯=you chong deng
@@ -74555,10 +74576,10 @@
 用当其用=yong dang qi yong
 野调无腔=ye diao wu qiang
 也都是=ye dou shi
-宜都市=yi dou shi
+宜都市=yi du shi
 药单=yao dan
 印度人=yin du ren
-有的放矢=you de fang shi
+有的放矢=you di fang shi
 原地区=yuan di qu
 压倒多数=ya dao duo shu
 有点儿=you dian er
@@ -74573,7 +74594,7 @@
 月地云阶=yue di yun jie
 韫椟而藏=yun du er cang
 邮电通信=you dian tong xin
-熨斗=yu dou
+熨斗=yun dou
 移动吊车=yi dong diao che
 音调优美=yin diao you mei
 引得=yin de
@@ -74895,7 +74916,7 @@
 应和=ying he
 烟灰=yan hui
 遗风=yi feng
-殷红=yin hong
+殷红=yan hong
 遗恨=yi hen
 遗骸=yi hai
 又红又专=you hong you zhuan
@@ -75026,7 +75047,7 @@
 余杭县=yu hang xian
 云和县=yun he xian
 余杭=yu hang
-芫花=yan hua
+芫花=yuan hua
 阴核=yin he
 越坏=yue huai
 俞府=yu fu
@@ -75216,7 +75237,7 @@
 勇敢地=yong gan di
 勇敢的人=yong gan de ren
 有关国家=you guan guo jia
-言归正传=yan gui zheng chuan
+言归正传=yan gui zheng zhuan
 鱼贯而行=yu guan er xing
 因果关系=yin guo guan xi
 异国情调=yi guo qing diao
@@ -75225,7 +75246,7 @@
 一股劲=yi gu jin
 鹦哥绿=ying ge lv
 原告席=yuan gao xi
-摇滚乐=yao gun le
+摇滚乐=yao gun yue
 渔鼓=yu gu
 洋镐=yang gao
 莺谷=ying gu
@@ -75446,7 +75467,7 @@
 有禁不止=you jin bu zhi
 延颈举踵=yan jing ju zhong
 要价还价=yao jia hai jia
-衣锦还乡=yi jin hai xiang
+衣锦还乡=yi jin huan xiang
 殷鉴不远=yin jian bu yuan
 有加无已=you jia wu yi
 有脚阳春=you jiao yang chun
@@ -75473,7 +75494,7 @@
 约己爱民=yue ji ai min
 一蹶不起=yi jue bu qi
 羊角=yang jiao
-蕴藉=yun ji
+蕴藉=yun jie
 隐迹藏名=yin ji cang ming
 冤家对头=yuan jia dui tou
 游击队员=you ji dui yuan
@@ -75536,7 +75557,7 @@
 跃居第一=yue ju di yi
 跃居首位=yue ju shou wei
 余江=yu jiang
-以己度人=yi ji du ren
+以己度人=yi ji duo ren
 移居国外=yi ju guo wai
 移居某国=yi ju mou guo
 越桔=yue ju
@@ -75709,12 +75730,12 @@
 眼宽人熟=yan kuan ren shu
 檐口=yan kou
 一夔已足=yi kui yi zu
-引吭高歌=yin keng gao ge
+引吭高歌=yin hang gao ge
 鱼溃鸟散=yu kui niao san
 依靠集体=yi kao ji ti
 伊克昭盟=yi ke zhao meng
 育空河=yu kong he
-引吭=yin keng
+引吭=yin hang
 医科大学=yi ke da xue
 隐括=yin kuo
 云开见日=yun kai jian ri
@@ -75746,9 +75767,9 @@
 有没有=you mei you
 以免=yi mian
 域名解析=yu ming jie xi
-有模有样=you mo you yang
+有模有样=you mu you yang
 一抹黑=yi mo hei
-一模一样=yi mo yi yang
+一模一样=yi mu yi yang
 也没=ye mei
 又没=you mei
 眼冒金星=yan mao jin xing
@@ -75785,9 +75806,9 @@
 腋毛=ye mao
 鸦默雀静=ya mo que jing
 隐名埋姓=yin ming mai xing
-隐没=yin mei
+隐没=yin mo
 阴谋计划=yin mou ji hua
-湮没无闻=yan mei wu wen
+湮没无闻=yan mo wu wen
 颜面扫地=yan mian sao di
 掩目捕雀=yan mu bu que
 幺麽小丑=yao mo xiao chou
@@ -75803,7 +75824,7 @@
 有门儿=you men er
 爷们儿=ye men er
 阴谋败露=yin mou bai lu
-淹没=yan mei
+淹没=yan mo
 殷民阜财=yin min fu cai
 愚迷不悟=yu mi bu wu
 野蛮暴行=ye man bao xing
@@ -75813,7 +75834,7 @@
 叶脉=ye mai
 檐楣=yan mei
 异木奇花=yi mu qi hua
-一目十行=yi mu shi xing
+一目十行=yi mu shi hang
 邀名射利=yao ming she li
 沂蒙山区=yi meng shan qu
 掩面失色=yan mian shi se
@@ -75832,7 +75853,7 @@
 云母石=yun mu shi
 也没有=ye mei you
 又没有=you mei you
-湮没=yan mei
+湮没=yan mo
 演秘=yan mi
 遗民=yi min
 遗命=yi ming
@@ -75882,7 +75903,7 @@
 驿马车=yi ma che
 郁闷不乐=yu men bu le
 殒没=yun mei
-一目了然=yi mu le ran
+一目了然=yi mu liao ran
 一脉相通=yi mai xiang tong
 一面儿理=yi mian er li
 一瞑不视=yi ming bu shi
@@ -75937,7 +75958,7 @@
 一炮=yi pao
 洋炮=yang pao
 遗篇=yi pian
-熨平=yu ping
+熨平=yun ping
 一炮而红=yi pao er hong
 一旁凉快=yi pang liang kuai
 右派分子=you pai fen zi
@@ -76038,9 +76059,9 @@
 乙炔=yi que
 烟气=yan qi
 邀请信=yao qing xin
-摇旗呐喊=yao qi ne han
+摇旗呐喊=yao qi na han
 要求归还=yao qiu gui hai
-羊圈=yang quan
+羊圈=yang juan
 余缺=yu que
 余切=yu qie
 逾期费=yu qi fei
@@ -76340,7 +76361,7 @@
 要死不活=yao si bu huo
 殒身=yun shen
 一身是胆=yi shen shi dan
-羽扇纶巾=yu shan lun jin
+羽扇纶巾=yu shan guan jin
 应声虫=ying sheng chong
 有声没气=you sheng mei qi
 优势种群=you shi zhong qun
@@ -76385,18 +76406,18 @@
 意思明白=yi si ming bai
 愈甚=yu shen
 约束力=yue shu li
-壅塞=yong sai
-语塞=yu sai
+壅塞=yong se
+语塞=yu se
 有说服力=you shuo fu li
 原色=yuan se
 遗送=yi song
-一刹那=yi sha na
+一刹那=yi cha na
 应生虫=ying sheng chong
 一顺儿=yi shun er
 咬舌儿=yao she er
-淤塞=yu sai
+淤塞=yu se
 印色=yin se
-游说=you shuo
+游说=you shui
 欲速不达=yu su bu da
 玉石不分=yu shi bu fen
 以身报国=yi shen bao guo
@@ -76430,7 +76451,7 @@
 研深覃精=yan shen qin jing
 以石投卵=yi shi tou luan
 玉石同碎=yu shi tong sui
-拥塞=yong sai
+拥塞=yong se
 约数=yue shu
 有死无二=you si wu er
 永世无穷=yong shi wu qiong
@@ -76779,7 +76800,7 @@
 一提=yi ti
 鱼汤=yu tang
 一倘=yi tang
-熨烫=yu tang
+熨烫=yun tang
 硬体=ying ti
 余桃=yu tao
 余桃市=yu tao shi
@@ -77005,7 +77026,7 @@
 有兴趣=you xing qu
 院校=yuan xiao
 有效期=you xiao qi
-雁行=yan xing
+雁行=yan hang
 游行=you xing
 有选择=you xuan ze
 隐形遗传=yin xing yi chuan
@@ -77093,10 +77114,10 @@
 浴血=yu xue
 已小见大=yi xiao jian da
 银行帐号=yin xing zhang hao
-银行=yin xing
+银行=yin hang
 银行户头=yin xing hu tou
 银行存折=yin xing cun zhe
-银行家=yin xing jia
+银行家=yin hang jia
 瘀血=yu xue
 优秀党员=you xiu dang yuan
 优秀儿女=you xiu er nv
@@ -77151,13 +77172,13 @@
 于心不甘=yu xin bu gan
 于心不忍=yu xin bu ren
 涌向=yong xiang
-洋行=yang xing
+洋行=yang hang
 游行者=you xing zhe
 油性地=you xing di
 影响很大=ying xiang hen da
 玉溪=yu xi
 叶县=ye xian
-央行=yang xing
+央行=yang hang
 殷墟=yin xu
 印行=yin xing
 阳信=yang xin
@@ -77166,7 +77187,7 @@
 游戏光盘=you xi guang pan
 银行行印=yin xing xing yin
 银行号码=yin xing hao ma
-银行学=yin xing xue
+银行学=yin hang xue
 余兴节目=yu xing jie mu
 咽下=yan xia
 玉溪市=yu xi shi
@@ -77288,12 +77309,12 @@
 游戏场=you xi chang
 银行存款=yin xing cun kuan
 银行存摺=yin xing cun zhe
-银行券=yin xing quan
+银行券=yin hang quan
 银行信用=yin xing xin yong
-银行界=yin xing jie
+银行界=yin hang jie
 银行借款=yin xing jie kuan
 银行费用=yin xing fei yong
-银行业=yin xing ye
+银行业=yin hang ye
 银行资本=yin xing zi ben
 银行团=yin xing tuan
 影像转换=ying xiang zhuan huan
@@ -77488,7 +77509,7 @@
 烟云缭绕=yan yun liao rao
 榆叶=yu ye
 余音袅袅=yu yin niao niao
-一语破的=yi yu po de
+一语破的=yi yu po di
 渔阳鼙鼓=yu yang pi gu
 艺苑奇葩=yi yuan qi pa
 殷殷勤勤=yin yin qin qin
@@ -77496,7 +77517,7 @@
 业余人员=ye yu ren yuan
 意义深长=yi yi shen chang
 踊跃输将=yong yue shu jiang
-幽咽=you yan
+幽咽=you ye
 殷殷田田=yin yin tian tian
 殷殷屯屯=yin yin tun tun
 约言=yue yan
@@ -77509,7 +77530,7 @@
 养育之恩=yang yu zhi en
 一隅之见=yi yu zhi jian
 孕育处=yun yu chu
-远远地=yuan yuan di
+远远地=yuan yuan de
 远洋航行=yuan yang hang xing
 龈炎=yin yan
 油液=you ye
@@ -77552,7 +77573,7 @@
 叶玉卿=ye yu qing
 叶蕴仪=ye yun yi
 阴阳五行=yin yang wu xing
-叶韵=ye yun
+叶韵=xie yun
 语音信箱=yu yin xin xiang
 语音听觉=yu yin ting jue
 有意识记=you yi shi ji
@@ -77593,8 +77614,8 @@
 永永无穷=yong yong wu qiong
 悠悠万事=you you wan shi
 悠悠长夜=you you chang ye
-以眼还眼=yi yan hai yan
-以牙还牙=yi ya hai ya
+以眼还眼=yi yan huan yan
+以牙还牙=yi ya huan ya
 一元说=yi yuan shuo
 一言不合=yi yan bu he
 一言不和=yi yan bu he
@@ -77849,7 +77870,7 @@
 优质优价=you zhi you jia
 幼稚地=you zhi di
 庸中佼佼=yong zhong jiao jiao
-硬着陆=ying zhe lu
+硬着陆=ying zhuo lu
 有秩序地=you zhi xu di
 有组织的=you zu zhi de
 有准备地=you zhun bei di
@@ -77875,7 +77896,7 @@
 烟柱=yan zhu
 庸中皎皎=yong zhong jiao jiao
 意志坚强=yi zhi jian qiang
-一针见血=yi zhen jian xue
+一针见血=yi zhen jian xie
 叶枝=ye zhi
 圆凿=yuan zao
 檐子=yan zi
@@ -77945,7 +77966,7 @@
 一着=yi zhe
 一卒=yi zu
 垸子=yuan zi
-衣着=yi zhe
+衣着=yi zhuo
 桠枝=ya zhi
 熨整=yu zheng
 摇着=yao zhe
@@ -78199,21 +78220,21 @@
 转让技术=zhuan rang ji shu
 罪恶地=zui e di
 翟安座=zhai an zuo
-字里行间=zi li xing jian
+字里行间=zi li hang jian
 哲里木盟=zhe li mu meng
 质量检查=zhi liang jian cha
 指南鱼=zhi nan yu
 摘录者=zhai lu zhe
 自然地=zi ran di
-着陆=zhe lu
+着陆=zhuo lu
 资料卡=zi liao ka
 着落=zhe luo
-着力=zhe li
-着凉=zhe liang
+着力=zhuo li
+着凉=zhao liang
 资料齐全=zi liao qi quan
 着儿=zhe er
 准儿=zhun er
-终了=zhong le
+终了=zhong liao
 主任委员=zhu ren wei yuan
 主人家=zhu ren jia
 在内地=zai nei di
@@ -78248,7 +78269,7 @@
 总揽大权=zong lan da quan
 择邻而居=ze lin er ju
 周率=zhou lv
-咱俩=zan liang
+咱俩=zan lia
 自怜=zi lian
 逐浪随波=zhu lang sui bo
 足履实地=zu lv shi di
@@ -78263,7 +78284,7 @@
 专栏作家=zhuan lan zuo jia
 战略战术=zhan lve zhan shu
 拯溺扶危=zheng ni fu wei
-乍暖还寒=zha nuan hai han
+乍暖还寒=zha nuan huan han
 贞女=zhen nv
 凿枘相应=zao rui xiang ying
 子女玉帛=zi nv yu bo
@@ -78383,7 +78404,7 @@
 转让费=zhuan rang fei
 转捩点=zhuan lie dian
 坐落于=zuo luo yu
-着陆点=zhe lu dian
+着陆点=zhuo lu dian
 憎恶分明=zeng e fen ming
 轧染=zha ran
 粘牢=zhan lao
@@ -78479,7 +78500,7 @@
 最难得=zui nan de
 揍了=zou le
 智能不足=zhi neng bu zu
-着力点=zhe li dian
+着力点=zhuo li dian
 着哩=zhe li
 着录=zhe lu
 照了=zhao le
@@ -78529,7 +78550,7 @@
 赞乐=zan le
 钻牛犄角=zuan niu ji jiao
 钻儿=zuan er
-扎染=zha ran
+扎染=za ran
 转轮=zhuan lun
 鸷鸟=zhi niao
 扎耳朵=zha er duo
@@ -78573,7 +78594,7 @@
 折半=zhe ban
 贼不走空=zei bu zou kong
 这本书=zhe ben shu
-折本=zhe ben
+折本=she ben
 真不少=zhen bu shao
 指不定=zhi bu ding
 准备不周=zhun bei bu zhou
@@ -78909,14 +78930,14 @@
 总参谋部=zong can mou bu
 总厂=zong chang
 装车=zhuang che
-总参谋长=zong can mou chang
+总参谋长=zong can mou zhang
 侦察员=zhen cha yuan
 作出了=zuo chu le
 作出努力=zuo chu nu li
 作出评价=zuo chu ping jia
 主持会议=zhu chi hui yi
 找茬儿=zhao cha er
-增长点=zeng chang dian
+增长点=zeng zhang dian
 侦查案件=zhen cha an jian
 折长补短=zhe chang bu duan
 知错不改=zhi cuo bu gai
@@ -78975,7 +78996,7 @@
 折成=zhe cheng
 指称=zhi cheng
 自嘲=zi chao
-着床=zhe chuang
+着床=zhuo chuang
 这才=zhe cai
 诈称=zha cheng
 只吃=zhi chi
@@ -78992,7 +79013,7 @@
 重财=zhong cai
 仲裁员=zhong cai yuan
 张传满=zhang chuan man
-择菜=ze cai
+择菜=zhai cai
 抓差=zhua cha
 之称=zhi cheng
 撞出=zhuang chu
@@ -79028,7 +79049,7 @@
 折层=zhe ceng
 转船=zhuan chuan
 撞锤=zhuang chui
-柞蚕=zha can
+柞蚕=zuo can
 中长波=zhong chang bo
 中长期=zhong chang qi
 中长铁路=zhong chang tie lu
@@ -79054,7 +79075,7 @@
 早餐券=zao can quan
 自成一体=zi cheng yi ti
 自乘=zi cheng
-自传体=zi chuan ti
+自传体=zi zhuan ti
 自称是=zi cheng shi
 作词家=zuo ci jia
 助长声势=zhu chang sheng shi
@@ -79275,7 +79296,7 @@
 帐单=zhang dan
 赚得=zhuan de
 凿洞=zao dong
-粘弹性=zhan dan xing
+粘弹性=zhan tan xing
 招待会=zhao dai hui
 招待员=zhao dai yuan
 知底=zhi di
@@ -79285,7 +79306,7 @@
 站得住=zhan de zhu
 站得住脚=zhan de zhu jiao
 总的形势=zong de xing shi
-总得=zong de
+总得=zong dei
 总的来看=zong de lai kan
 总的来说=zong de lai shuo
 值得一提=zhi de yi ti
@@ -79302,8 +79323,8 @@
 主导地位=zhu dao di wei
 轧道车=zha dao che
 轧道机=zha dao ji
-中队长=zhong dui chang
-支队长=zhi dui chang
+中队长=zhong dui zhang
+支队长=zhi dui zhang
 准的=zhun de
 涨大=zhang da
 泽地=ze di
@@ -79355,7 +79376,7 @@
 整顿者=zheng dun zhe
 占地=zhan di
 睁大眼睛=zheng da yan jing
-渣打银行=zha da yin xing
+渣打银行=zha da yin hang
 掌舵人=zhang duo ren
 最大限度=zui da xian du
 最低温度=zui di wen du
@@ -79567,9 +79588,9 @@
 煮的=zhu de
 煮得=zhu de
 紫丁花=zi ding hua
-着地=zhe di
+着地=zhao di
 着地点=zhe di dian
-轴对称=zhou dui cheng
+轴对称=zhou dui chen
 照的=zhao de
 照得=zhao de
 照道理说=zhao dao li shuo
@@ -79757,8 +79778,8 @@
 指挥系统=zhi hui xi tong
 折回=zhe hui
 自负的人=zi fu de ren
-着慌=zhe huang
-着火=zhe huo
+着慌=zhao huang
+着火=zhao huo
 住房供给=zhu fang gong gei
 综合性=zong he xing
 综合症=zong he zheng
@@ -79776,8 +79797,8 @@
 综合指数=zong he zhi shu
 综合者=zong he zhe
 综合病症=zong he bing zheng
-粘乎乎=zhan hu hu
-轧花机=zha hua ji
+粘乎乎=nian hu hu
+轧花机=ya hua ji
 粘花惹草=zhan hua re cao
 执法不阿=zhi fa bu a
 执法不公=zhi fa bu gong
@@ -79807,7 +79828,7 @@
 中华儿女=zhong hua er nv
 综合分析=zong he fen xi
 转化工作=zhuan hua gong zuo
-咋呼=za hu
+咋呼=zha hu
 综合考虑=zong he kao lv
 综合情况=zong he qing kuang
 庄户人家=zhuang hu ren jia
@@ -79990,7 +80011,7 @@
 综合杂志=zong he za zhi
 综合艺术=zong he yi shu
 综核=zong he
-臧否=zang fou
+臧否=zang pi
 幢幡=zhuang fan
 暂缓执行=zan huan zhi xing
 暂缓实行=zan huan shi xing
@@ -80104,7 +80125,7 @@
 粘固=zhan gu
 祖国各地=zu guo ge di
 制革=zhi ge
-自给=zi gei
+自给=zi ji
 自个儿=zi ge er
 总供给=zong gong gei
 总规模=zong gui mo
@@ -80165,7 +80186,7 @@
 张国强=zhang guo qiang
 增广=zeng guang
 昭告=zhao gao
-张国焘=zhang guo dao
+张国焘=zhang guo tao
 纵谷=zong gu
 窄沟效应=zhai gou xiao ying
 折光率=zhe guang lv
@@ -80191,14 +80212,14 @@
 主管人员=zhu guan ren yuan
 正鹄=zheng gu
 自甘暴弃=zi gan bao qi
-自给有余=zi gei you yu
+自给有余=zi ji you yu
 抓革命促=zhua ge ming cu
 足恭=zu gong
 足跟=zu gen
 周告=zhou gao
 枝梗=zhi geng
 知更鸟=zhi geng niao
-轧光=zha guang
+轧光=ya guang
 政工干校=zheng gong gan xiao
 珠光体=zhu guang ti
 真够看的=zhen gou kan de
@@ -80402,7 +80423,7 @@
 争价=zheng jia
 招架不住=zhao jia bu zhu
 枝节问题=zhi jie wen ti
-着急=zhe ji
+着急=zhao ji
 总价值=zong jia zhi
 总结会=zong jie hui
 资金不足=zi jin bu zu
@@ -80414,7 +80435,7 @@
 张家口=zhang jia kou
 这就是说=zhe jiu shi shuo
 这几年来=zhe ji nian lai
-咀嚼=zui jiao
+咀嚼=ju jue
 粘紧=zhan jin
 粘结=zhan jie
 坐贾行商=zuo jia xing shang
@@ -80439,12 +80460,12 @@
 专家建议=zhuan jia jian yi
 中将=zhong jiang
 中箭落马=zhong jian luo ma
-枕藉=zhen ji
+枕藉=zhen jie
 枝接=zhi jie
 专家门诊=zhuan jia men zhen
 仔肩=zai jian
 住居=zhu ju
-仔鸡=zai ji
+仔鸡=zi ji
 斋居蔬食=zhai ju shu shi
 作金石声=zuo jin shi sheng
 砸脚=za jiao
@@ -80713,7 +80734,7 @@
 爪尖儿=zhua jian er
 抓阄儿=zhua jiu er
 着劲儿=zhe jin er
-直截了当=zhi jie le dang
+直截了当=zhi jie liao dang
 专家系统=zhuan jia xi tong
 正经事儿=zheng jing shi er
 轴颈=zhou jing
@@ -80840,7 +80861,7 @@
 钟鸣鼎食=zhong ming ding shi
 走马换将=zou ma huan jiang
 字谜=zi mi
-苎麻=ning ma
+苎麻=zhu ma
 著名人士=zhu ming ren shi
 著名权=zhu ming quan
 殖民统治=zhi min tong zhi
@@ -80850,8 +80871,8 @@
 捉迷藏=zhuo mi cang
 怎么着=zen me zhe
 怎么看=zen me kan
-着迷=zhe mi
-着魔=zhe mo
+着迷=zhao mi
+着魔=zhao mo
 装模作样=zhuang mo zuo yang
 着忙=zhe mang
 这么着=zhe me zhe
@@ -80878,7 +80899,7 @@
 仔密=zai mi
 支脉=zhi mai
 志美行厉=zhi mei xing li
-着墨=zhe mo
+着墨=zhuo mo
 诊脉=zhen mai
 窄门窄户=zhai men zhai hu
 著名作家=zhu ming zuo jia
@@ -80889,9 +80910,9 @@
 正面教育=zheng mian jiao yu
 殖民者=zhi min zhe
 桌面儿上=zhuo mian er shang
-中牟=zhong mou
+中牟=zhong mu
 粘膜炎=zhan mo yan
-中牟县=zhong mou xian
+中牟县=zhong mu xian
 苎麻根=ning ma gen
 最没=zui mei
 粘膜免疫=zhan mo mian yi
@@ -80913,7 +80934,7 @@
 主模型=zhu mo xing
 终模型=zhong mo xing
 粘膜支持=zhan mo zhi chi
-柞木=zha mu
+柞木=zuo mu
 真没=zhen mei
 照明弹=zhao ming dan
 子母弹=zi mu dan
@@ -80929,7 +80950,7 @@
 芝麻汤圆=zhi ma tang yuan
 轧米=zha mi
 轧棉=zha mian
-怎么得了=zen me de le
+怎么得了=zen me de liao
 珍秘=zhen mi
 捉脉=zhuo mai
 捉摸不出=zhuo mo bu chu
@@ -81107,7 +81128,7 @@
 装怯作勇=zhuang qie zuo yong
 自取其咎=zi qu qi jiu
 周期性地=zhou qi xing di
-猪圈=zhu quan
+猪圈=zhu juan
 争取和平=zheng qu he ping
 摘取桂冠=zhai qu gui guan
 征求意见=zheng qiu yi jian
@@ -81440,7 +81461,7 @@
 折射性=zhe she xing
 皂石=zao shi
 柞水=zha shui
-柞树=zha shu
+柞树=zuo shu
 自身建设=zi shen jian she
 自身利益=zi shen li yi
 知识密集=zhi shi mi ji
@@ -81448,11 +81469,11 @@
 知识经济=zhi shi jing ji
 知识范围=zhi shi fan wei
 知识浅薄=zhi shi qian bo
-着手=zhe shou
-着色=zhe se
-着实=zhe shi
+着手=zhuo shou
+着色=zhuo se
+着实=zhuo shi
 着手从事=zhe shou cong shi
-众矢之的=zhong shi zhi de
+众矢之的=zhong shi zhi di
 众矢之地=zhong shi zhi di
 众说=zhong shuo
 砖石工=zhuan shi gong
@@ -81470,7 +81491,7 @@
 至死不渝=zhi si bu yu
 争讼不已=zheng song bu yi
 知识爆炸=zhi shi bao zha
-着手成春=zhe shou cheng chun
+着手成春=zhuo shou cheng chun
 坐山吃空=zuo shan chi kong
 质数=zhi shu
 著身=zhu shen
@@ -81511,7 +81532,7 @@
 窒塞=zhi sai
 澡身浴德=zao shen yu de
 葬身鱼腹=zang shen yu fu
-招商银行=zhao shang yin xing
+招商银行=zhao shang yin hang
 卓识远见=zhuo shi yuan jian
 着数=zhe shu
 昼思夜想=zhou si ye xiang
@@ -81521,7 +81542,7 @@
 转瞬之间=zhuan shun zhi jian
 怎生=zen sheng
 终身之忧=zhong shen zhi you
-自省=zi sheng
+自省=zi xing
 直属机构=zhi shu ji gou
 真实地=zhen shi di
 赭色=zhe se
@@ -81544,7 +81565,7 @@
 注射液=zhu she ye
 足三里=zu san li
 足赛=zu sai
-咋舌=za she
+咋舌=ze she
 轧死=zha si
 转羧酶=zhuan suo mei
 皱缩=zhou suo
@@ -81789,7 +81810,7 @@
 在数=zai shu
 宅舍=zhai she
 主食品=zhu shi pin
-柞丝绸=zha si chou
+柞丝绸=zuo si chou
 掌勺儿=zhang shao er
 子孙万代=zi sun wan dai
 终身伴侣=zhong shen ban lv
@@ -82035,7 +82056,7 @@
 自我认识=zi wo ren shi
 指纹识别=zhi wen shi bie
 自我调侃=zi wo diao kan
-植物纤维=zhi wu qian wei
+植物纤维=zhi wu xian wei
 中文系=zhong wen xi
 政务会=zheng wu hui
 中外合作=zhong wai he zuo
@@ -82218,7 +82239,7 @@
 暂行办法=zan xing ban fa
 暂行规定=zan xing gui ding
 罪行累累=zui xing lei lei
-粘性=zhan xing
+粘性=nian xing
 执行情况=zhi xing qing kuang
 执行政策=zhi xing zheng ce
 执行人=zhi xing ren
@@ -82228,7 +82249,7 @@
 自行安排=zi xing an pai
 自行其事=zi xing qi shi
 造血=zao xue
-仔细=zai xi
+仔细=zi xi
 作息制度=zuo xi zhi du
 仔细检查=zai xi jian cha
 仔细搜索=zai xi sou suo
@@ -82236,8 +82257,8 @@
 知小谋大=zhi xiao mou da
 钻心虫=zuan xin chong
 转型期=zhuan xing qi
-转行=zhuan xing
-支行=zhi xing
+转行=zhuan hang
+支行=zhi hang
 逐行=zhu xing
 忠孝不并=zhong xiao bu bing
 疰夏=zhu xia
@@ -82291,17 +82312,17 @@
 自寻=zi xun
 准性生殖=zhun xing sheng zhi
 直行=zhi xing
-重新=zhong xin
-着想=zhao xiang
+重新=chong xin
+着想=zhuo xiang
 只信=zhi xin
 整宿=zheng xiu
 执行庭=zhi xing ting
 执行工作=zhi xing gong zuo
 执行官=zhi xing guan
 占心术=zhan xin shu
-招行=zhao xing
+招行=zhao hang
 职校=zhi xiao
-中行=zhong xing
+中行=zhong hang
 资溪=zi xi
 这些码=zhe xie ma
 这行=zhe xing
@@ -82399,7 +82420,7 @@
 纸行=zhi xing
 追寻着=zhui xun zhe
 针形叶=zhen xing ye
-执行长=zhi xing chang
+执行长=zhi xing zhang
 执行起来=zhi xing qi lai
 专校=zhuan xiao
 扎下=zha xia
@@ -82570,7 +82591,7 @@
 瘴雨蛮烟=zhang yu man yan
 直言贾祸=zhi yan jia huo
 坠茵落溷=zhui yin luo hun
-自怨自艾=zi yuan zi ai
+自怨自艾=zi yuan zi yi
 邹缨齐紫=zou ying qi zi
 佐雍得尝=zuo yong de chang
 遵义会议=zun yi hui yi
@@ -82582,7 +82603,7 @@
 争议地区=zheng yi di qu
 针叶=zhen ye
 制药厂=zhi yao chang
-爪牙=zhua ya
+爪牙=zhao ya
 择优录取=ze you lu qu
 择优录用=ze you lu yong
 择优选用=ze you xuan yong
@@ -82593,12 +82614,12 @@
 自由选择=zi you xuan ze
 自由地=zi you di
 自愿地=zi yuan di
-着眼=zhe yan
-着眼点=zhe yan dian
-着意=zhe yi
-着眼于=zhe yan yu
+着眼=zhuo yan
+着眼点=zhuo yan dian
+着意=zhuo yi
+着眼于=zhuo yan yu
 杂院儿=za yuan er
-张牙舞爪=zhang ya wu zhua
+张牙舞爪=zhang ya wu zhao
 张掖=zhang ye
 纵欲的人=zong yu de ren
 这一下=zhe yi xia
@@ -82610,7 +82631,7 @@
 这一类的=zhe yi lei de
 制衣厂=zhi yi chang
 作业区=zuo ye qu
-粘液=zhan ye
+粘液=nian ye
 滞育=zhi yu
 坐拥百城=zuo yong bai cheng
 择焉不精=ze yan bu jing
@@ -82667,7 +82688,7 @@
 志愿人员=zhi yuan ren yuan
 再运行=zai yun xing
 中药厂=zhong yao chang
-中央银行=zhong yang yin xing
+中央银行=zhong yang yin hang
 醉眼惺忪=zui yan xing song
 指引卡=zhi yin ka
 掌叶大黄=zhang ye da huang
@@ -83049,7 +83070,7 @@
 折纸=zhe zhi
 镇宅=zhen zhai
 置之不顾=zhi zhi bu gu
-茁壮成长=zhuo zhuang cheng chang
+茁壮成长=zhuo zhuang cheng zhang
 综治=zong zhi
 在这方面=zai zhe fang mian
 在这期间=zai zhe qi jian
@@ -83074,7 +83095,7 @@
 粘着=zhan zhe
 粘质=zhan zhi
 铸造厂=zhu zao chang
-执着=zhi zhe
+执着=zhi zhuo
 摘走=zhai zou
 扎在=zha zai
 折中主义=zhe zhong zhu yi
@@ -83085,7 +83106,7 @@
 造纸厂=zao zhi chang
 遵照执行=zun zhao zhi xing
 仔仔细细=zai zai xi xi
-组织部长=zu zhi bu chang
+组织部长=zu zhi bu zhang
 组织关系=zu zhi guan xi
 抓着=zhua zhe
 在这里=zai zhe li
@@ -83120,7 +83141,7 @@
 增殖=zeng zhi
 走卒=zou zu
 折皱=zhe zhou
-执著=zhi zhu
+执著=zhi zhuo
 撰著=zhuan zhu
 折帐=zhe zhang
 拄着=zhu zhe
@@ -83136,7 +83157,7 @@
 止足之分=zhi zu zhi fen
 煮粥=zhu zhou
 转账支票=zhuan zhang zhi piao
-只争朝夕=zhi zheng chao xi
+只争朝夕=zhi zheng zhao xi
 走资派=zou zi pai
 政治关系=zheng zhi guan xi
 政治解决=zheng zhi jie jue
@@ -83191,7 +83212,7 @@
 中止执行=zhong zhi zhi xing
 紫竹调=zi zhu diao
 仔仔=zai zai
-爪子=zhao zi
+爪子=zhua zi
 转至=zhuan zhi
 住宅和=zhu zhai he
 重重=zhong zhong
@@ -83375,7 +83396,7 @@
 凿在=zao zai
 张志家=zhang zhi jia
 赵自强=zhao zi qiang
-仔猪=zai zhu
+仔猪=zi zhu
 支着儿=zhi zhe er
 抓总儿=zhua zong er
 周转期=zhou zhuan qi
@@ -89113,7 +89134,7 @@
 姬家庄=ji jia zhuang
 团乐=tuan le
 呆鸟=dai niao
-地坛=de tan
+地坛=di tan
 地兽=di shou
 奴颜婢色=nu yan bi se
 分毫析釐=fen hao xi xi
@@ -90519,7 +90540,7 @@
 东北薄荷=dong bei bo he
 清豁=qing huo
 薄比蝉翼=bao bi chan yi
-郭嵩焘=guo song dao
+郭嵩焘=guo song tao
 还原反应=huan yuan fan ying
 恶缘=e yuan
 恶肉=e rou
@@ -99659,7 +99680,7 @@
 丽景花园=li jing hua yuan
 深巷横街=shen xiang heng jie
 三十八度=san shi ba du
-张僧繇=zhang seng yao
+张僧繇=zhang seng you
 幽门前的=you men qian de
 发行费用=fa xing fei yong
 金丝酥雀=jin si su que
@@ -106628,7 +106649,7 @@
 梅溪镇=mei xi zhen
 柯尼塞格=ke ni sai ge
 女葾=nv yuan
-妙着=miao zhe
+妙着=miao zhao
 翠屏山庄=cui ping shan zhuang
 役车其休=yi che qi xiu
 工业景观=gong ye jing guan
@@ -134598,7 +134619,7 @@
 重庆万福=chong qing wan fu
 会泽朋子=hui ze peng zi
 寡将=gua jiang
-车马炮=che ma pao
+车马炮=ju ma pao
 寒信=han xin
 王应麟著=wang ying lin zhu
 大你=da ni
@@ -140678,7 +140699,7 @@
 大名江景=da ming jiang jing
 校园短波=xiao yuan duan bo
 纳兹维安=na zi wei an
-堰塞湖=yan sai hu
+堰塞湖=yan se hu
 簡泓茜=jian hong qian
 退子弹=tui zi dan
 险恶之海=xian e zhi hai
@@ -156854,7 +156875,7 @@
 外耳壳=wai er ke
 乐于清贫=le yu qing pin
 竹儿垭=zhu er ya
-曾荫权=ceng yin quan
+曾荫权=zeng yin quan
 迅足皮靴=xun zu pi xue
 三模冗余=san mo rong yu
 信和大厦=xin he da sha
@@ -180434,7 +180455,7 @@
 水鼓=shui gu
 大帐子=da zhang zi
 港乾=gang qian
-沈约=chen yue
+沈约=shen yue
 梵澄译=fan cheng yi
 洞底=dong di
 润乾=run qian
@@ -187545,7 +187566,7 @@
 蛇客=she ke
 薄莹=bao ying
 南方少年=nan fang shao nian
-茄科=jia ke
+茄科=qie ke
 刘家山乡=liu jia shan xiang
 国盛大厦=guo sheng da sha
 伺瑕抵隙=ci xia di xi
@@ -187599,7 +187620,7 @@
 禽畜=qin chu
 虚拟风暴=xu ni feng bao
 大鄣山乡=da zhang shan xiang
-秦都=qin dou
+秦都=qin du
 天下溺=tian xia ni
 椎定义=zhui ding yi
 精胖=jing pang
@@ -203915,7 +203936,7 @@
 翠清酒家=cui qing jiu jia
 丝光沸石=si guang fei shi
 欢乐屋=huan le wu
-巴尔的摩=ba er de mo
+巴尔的摩=ba er di mo
 郑还古撰=zheng hai gu zhuan
 品馨鸣=pin xin ming
 行政解释=xing zheng jie shi
@@ -222533,7 +222554,7 @@
 瘤果越桔=liu guo yue jie
 双反射=shuang fan she
 鲍家排骨=bao jia pai gu
-雾都=wu dou
+雾都=wu du
 集藏=ji cang
 文地镇=wen di zhen
 降贬=jiang bian
@@ -239700,7 +239721,7 @@
 区分区域=qu fen qu yu
 成型模注=cheng xing mo zhu
 获罪於天=huo zui yu tian
-脑栓塞=nao shuan sai
+脑栓塞=nao shuan se
 当顿阶=dang dun jie
 汗流夹背=han liu jia bei
 健康必读=jian kang bi du
@@ -247771,7 +247792,7 @@
 玺萌大厦=xi meng da sha
 波委云集=bo wei yun ji
 选择集成=xuan ze ji cheng
-芥兰=jie lan
+芥兰=gai lan
 灵祐禅师=ling you chan shi
 古堡灰=gu bao hui
 行走湖湘=xing zou hu xiang
@@ -249112,7 +249133,7 @@
 李会亮=li hui liang
 李伏伽=li fu jia
 毁契买义=hui qi mai yi
-痴痴地=chi chi di
+痴痴地=chi chi de
 那氟沙星=na fu sha xing
 联合全宗=lian he quan zong
 雷殛佛婆=lei ji fo po
@@ -258108,7 +258129,7 @@
 孝经中契=xiao jing zhong qi
 金不换泰=jin bu huan tai
 顿足捩耳=dun zu lie er
-破甲弹=po jia tan
+破甲弹=po jia dan
 夏侯令=xia hou ling
 维奇=wei qi
 黎虹饭庄=li hong fan zhuang
@@ -262579,7 +262600,7 @@
 近百倍=jin bai bei
 降神恶俗=jiang shen e su
 曾涛=ceng tao
-朝歌=chao ge
+朝歌=zhao ge
 大换血=da huan xue
 查桥=cha qiao
 朝花=chao hua
@@ -272876,7 +272897,7 @@
 金牌橱柜=jin pai chu gui
 這時鍾=zhe shi zhong
 纤阿=xian a
-曾都区=ceng dou qu
+曾都区=zeng du qu
 大点波鱼=da dian bo yu
 牛仔裹胸=niu zai guo xiong
 重游洛川=chong you luo chuan
@@ -286373,7 +286394,7 @@
 低强焦炭=di qiang jiao tan
 受理银行=shou li yin hang
 脈衝=mai chong
-脚色=jiao se
+脚色=jue se
 刻象徵=ke xiang zheng
 运敞=yun chang
 吴伯方=wu bo fang
@@ -294009,7 +294030,7 @@
 菌的=jun de
 烟波无际=yan bo wu ji
 连横合纵=lian heng he zong
-芍陂=shao bei
+芍陂=que bei
 耀龙=yao long
 叶文光=ye wen guang
 脊桁=ji heng
@@ -308864,7 +308885,7 @@
 搜索区=sou suo qu
 双重绝缘=shuang chong jue yuan
 率尔成章=shuai er cheng zhang
-疗养地=liao yang de
+疗养地=liao yang di
 审查结论=shen cha jie lun
 薄言追之=bao yan zhui zhi
 战术指示=zhan shu zhi shi
@@ -310781,7 +310802,7 @@
 县区=xian qu
 兵长=bing chang
 佛特=fo te
-乐都=le dou
+乐都=le du
 不迷=bu mi
 昌盛东街=chang sheng dong jie
 价角=jia jiao
@@ -323482,7 +323503,7 @@
 望京大厦=wang jing da sha
 南洛平村=nan luo ping cun
 缪阳春=miu yang chun
-便宜从事=pian yi cong shi
+便宜从事=bian yi cong shi
 卡尔内尔=ka er nei er
 养虎巷西=yang hu xiang xi
 提琴形的=ti qin xing de
@@ -335071,7 +335092,7 @@
 琥珀种子=hu po zhong zi
 石顺军=shi shun jun
 卷轴活力=juan zhou huo li
-校场口=xiao chang kou
+校场口=jiao chang kou
 違約者=wei yao zhe
 宿戒=su jie
 杰氏鲶=jie shi nian
@@ -335773,7 +335794,7 @@
 活血接骨=huo xue jie gu
 冒险推理=mao xian tui li
 直港大道=zhi gang da dao
-佩鲁贾=pei lu gu
+佩鲁贾=pei lu jia
 予且谈命=yu qie tan ming
 文氏海泉=wen shi hai quan
 易经传说=yi jing chuan shuo
@@ -346137,7 +346158,7 @@
 齐齐火锅=qi qi huo guo
 海西期=hai xi qi
 清如会=qing ru hui
-褚遂良=zhu sui liang
+褚遂良=chu sui liang
 塔材被盗=ta cai bei dao
 细螯虾=xi ao xia
 露天矿场=lu tian kuang chang
@@ -354571,7 +354592,7 @@
 柏枧山=bai jian shan
 高炉鼓风=gao lu gu feng
 兰港大厦=lan gang da sha
-曾纪泽=ceng ji ze
+曾纪泽=zeng ji ze
 石炉墓地=shi lu mu di
 曹红霞=cao hong xia
 曹红星=cao hong xing
@@ -355728,7 +355749,7 @@
 魔法玉石=mo fa yu shi
 穆棱街道=mu leng jie dao
 卡多什=ka duo shen
-旅团长=lv tuan chang
+旅团长=lv tuan zhang
 黑爪=hei zhao
 鼓泡=gu pao
 凝血破=ning xue po
@@ -358879,7 +358900,7 @@
 容量血管=rong liang xue guan
 满大=man da
 愿度=yuan du
-征辟=zheng pi
+征辟=zheng bi
 邓家寺=deng jia si
 折丹=zhe dan
 扭合=niu he
@@ -372097,7 +372118,7 @@
 撞裂锥=zhuang lie zhui
 南方增利=nan fang zeng li
 节角=jie jiao
-萧乾=xiao gan
+萧乾=xiao qian
 黄脚黄手=huang jiao huang shou
 暂停的=zan ting de
 新村屯=xin cun tun
@@ -376334,7 +376355,7 @@
 弧矢算术=hu shi suan shu
 王长海=wang chang hai
 大地之壳=da di zhi ke
-乌尔都语=wu er dou yu
+乌尔都语=wu er du yu
 混合配置=hun he pei zhi
 钟石生=zhong shi sheng
 拳术装=quan shu zhuang
@@ -383760,7 +383781,7 @@
 卷不起眼=juan bu qi yan
 换棒术=huan bang shu
 陆启民=lu qi min
-塞万提斯=se wan ti si
+塞万提斯=sai wan ti si
 米家山水=mi jia shan shui
 陆大献=lu da xian
 硅胶胃管=gui jiao wei guan
@@ -388392,7 +388413,7 @@
 古之奇=gu zhi qi
 无实法=wu shi fa
 白茄根=bai jia gen
-加的斯=jia de si
+加的斯=jia di si
 石坡镇=shi po zhen
 南张村=nan zhang cun
 题识=ti shi
@@ -390053,7 +390074,7 @@
 池谷和美=chi gu he mei
 郭卫娜=guo wei na
 六洞弹唱=liu dong tan chang
-抱厦=bao xia
+抱厦=bao sha
 复合多酶=fu he duo mei
 我给=wo gei
 大杉涟=da shan lian
@@ -399818,7 +399839,7 @@
 三期贤佞=san qi xian ning
 旱芹属=han qin shu
 卡到阴=ka dao yin
-印古什=yin gu shen
+印古什=yin gu shi
 解聚作用=jie ju zuo yong
 玉筩吹谷=yu tong chui gu
 十一卷=shi yi juan
@@ -408699,7 +408720,7 @@
 文盛庄路=wen sheng zhuang lu
 巩固阵地=gong gu zhen di
 配风系统=pei feng xi tong
-金桔=jin jie
+金桔=jin ju
 省港流莺=sheng gang liu ying
 达氏胡鲶=da shi hu nian
 民不安枕=min bu an zhen
@@ -413740,7 +413761,7 @@
 宽带发射=kuan dai fa she
 诗评一卷=shi ping yi juan
 背底金属=bei di jin shu
-波塞冬=bo se dong
+波塞冬=bo sai dong
 综合卷=zong he juan
 樱花盛开=ying hua sheng kai
 小剥裂处=xiao bo lie chu
@@ -415963,7 +415984,7 @@
 白万泉=bai wan quan
 陈国俊=chen guo jun
 阿坤排=a kun pai
-卫生局长=wei sheng ju chang
+卫生局长=wei sheng ju zhang
 混合肾管=hun he shen guan
 陆向华=lu xiang hua
 海参纲的=hai shen gang de
@@ -424760,7 +424781,7 @@
 伯伊尔=bo yi er
 猫儿子=mao er zi
 客不悦曰=ke bu yue yue
-莎草科=sha cao ke
+莎草科=suo cao ke
 青叶台=qing ye tai
 三射的=san she de
 中央区=zhong yang qu
@@ -426603,7 +426624,7 @@
 圣人不出=sheng ren bu chu
 石尚岩=shi shang yan
 元长厚西=yuan chang hou xi
-印地语=yin de yu
+印地语=yin di yu
 兴隆区=xing long qu
 盛维君=sheng wei jun
 和德园林=he de yuan lin
@@ -430287,7 +430308,7 @@
 酒余人散=jiu yu ren san
 怎么解释=zen me jie shi
 深度剖析=shen du pou xi
-奇蹄目=qi ti mu
+奇蹄目=ji ti mu
 酸洗订面=suan xi ding mian
 字伯敬=zi bo jing
 溱潼镇=qin tong zhen
@@ -432772,7 +432793,7 @@
 居邻=ju lin
 风云市长=feng yun shi zhang
 测距精度=ce ju jing du
-宜都=yi dou
+宜都=yi du
 崖桑=ya sang
 冯欢=feng huan
 百环花园=bai huan hua yuan
@@ -434985,7 +435006,7 @@
 广河县=guang he xian
 常用句=chang yong ju
 佚名纂=yi ming zuan
-塞维利亚=se wei li ya
+塞维利亚=sai wei li ya
 除虫脲=chu chong niao
 宋家川镇=song jia chuan zhen
 余嘉宽=yu jia kuan
@@ -443225,7 +443246,7 @@
 大冢安里=da zhong an li
 剪得太短=jian de tai duan
 林盖尔=lin gai er
-柳毅传=liu yi chuan
+柳毅传=liu yi zhuan
 零六十五=ling liu shi wu
 李约瑟=li yue se
 建设摩托=jian she mo tuo
@@ -455990,7 +456011,7 @@
 叶树生=ye shu sheng
 卡穆斯=ka mu si
 吃新节=chi xin jie
-铅山县=qian shan xian
+铅山县=yan shan xian
 谈天雪地=tan tian xue di
 射流系统=she liu xi tong
 北大经管=bei da jing guan
@@ -459402,7 +459423,7 @@
 达那乡=da na xiang
 转入休整=zhuan ru xiu zheng
 好调=hao tiao
-太阿=tai a
+太阿=tai e
 外鞘=wai qiao
 稳唔到=wen wu dao
 新齐谐=xin qi xie
